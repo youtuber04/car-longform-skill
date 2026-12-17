@@ -1,0 +1,23 @@
+{
+  "name": "news-video-remotion",
+  "version": "1.0.0",
+  "description": "뉴스영상자동화ai — 편집 가능한 Remotion 프로젝트",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render NewsVideo out/news.mp4 --codec=h264",
+    "still": "remotion still NewsVideo out/frame.png"
+  },
+  "dependencies": {
+    "@remotion/google-fonts": "^4.0.0",
+    "@remotion/layout-utils": "4.0.537",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.4.0"
+  }
+}

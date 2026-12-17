@@ -1,0 +1,224 @@
+<!doctype html>
+<!--
+  news-bars: 뉴스영상자동화ai 전용 비교 막대 차트 블록.
+  registry 의 data-chart(NYT 스타일 막대 차트) 연출을 따라 데이터만 변수로 받게 만든 사본.
+
+  Variables (data-variable-values 로 장면마다 지정):
+    title        (string)   차트 제목. 예: "39세 이하 채무조정 신청자"
+    subtitle     (string)   작은 설명. 예: "단위: 명"
+    labels       (string[]) 막대 아래 이름. 예: ["2021년", "지난해"]
+    values       (number[]) 막대 값(높이 계산용). 예: [40979, 67540]
+    valueLabels  (string[]) 막대 위에 보일 값 글자(없으면 values 를 콤마 표기). 예: ["4만 979명", "6만 7540명"]
+    highlight    (number)   강조할 막대 index(주황). 기본 = 마지막 막대
+    source       (string)   출처 한 줄. 예: "자료: 신용회복위원회"
+
+  Envelope: 제목 0~0.6s, 격자 0.5s~, 막대 0.8s 부터 0.18s 간격으로 성장(0.9s, power3.out),
+  값 라벨은 막대가 다 자란 뒤 팝. 이후 마지막 프레임까지 정지(HOLD). 타임라인은 늘리거나 줄이지 않음.
+-->
+<html
+  lang="ko"
+  data-composition-id="news-bars"
+  data-composition-duration="6"
+  data-composition-variables='[
+    { "id": "title", "type": "string", "role": "content", "label": "제목", "default": "제목" },
+    { "id": "subtitle", "type": "string", "role": "content", "label": "부제", "default": "" },
+    { "id": "labels", "type": "json", "role": "content", "label": "막대 이름", "default": ["A", "B"] },
+    { "id": "values", "type": "json", "role": "content", "label": "막대 값", "default": [40, 70] },
+    { "id": "valueLabels", "type": "json", "role": "content", "label": "값 글자", "default": [] },
+    { "id": "highlight", "type": "number", "role": "style", "label": "강조 막대", "default": -1, "step": 1 },
+    { "id": "source", "type": "string", "role": "content", "label": "출처", "default": "" }
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <title>News Bars</title>
+  </head>
+  <body>
+    <template>
+      <div id="root" data-composition-id="news-bars" data-duration="6" data-fps="30">
+        <style>
+          @font-face { font-family: "Black Han Sans"; src: url("assets/fonts/BlackHanSans-Regular.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 700; src: url("assets/fonts/GothicA1-Bold.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 900; src: url("assets/fonts/GothicA1-Black.ttf"); }
+          #root {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            color: var(--fg, #f3f7f4);
+            font-family: var(--font-body, "Gothic A1", sans-serif);
+            overflow: hidden;
+          }
+          /* 아래 ~25% 는 Remotion 하단 자막 자리라 비워 둔다 */
+          #root .nb-wrap {
+            position: absolute;
+            left: 10%;
+            right: 10%;
+            top: 7%;
+            bottom: 26%;
+          }
+          #root .nb-title {
+            font-family: var(--font-display, "Black Han Sans", sans-serif);
+            font-size: 76px;
+            line-height: 1.1;
+            white-space: nowrap;
+            clip-path: inset(0 100% 0 0);
+          }
+          #root .nb-sub {
+            margin-top: 14px;
+            font-size: 34px;
+            font-weight: 700;
+            color: #a9c2b5;
+            opacity: 0;
+          }
+          #root .nb-svg {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 190px;
+            bottom: 60px;
+            width: 100%;
+            height: calc(100% - 250px);
+            overflow: visible;
+          }
+          #root .nb-grid {
+            stroke: rgba(255, 255, 255, 0.12);
+            stroke-width: 1.5;
+            opacity: 0;
+          }
+          #root .nb-base {
+            stroke: rgba(255, 255, 255, 0.55);
+            stroke-width: 3;
+          }
+          #root .nb-bar {
+            fill: #6f8a7d;
+          }
+          #root .nb-bar.hl {
+            fill: var(--brand, #ff9b2f);
+          }
+          #root .nb-axis {
+            font-size: 40px;
+            font-weight: 700;
+            fill: #d9e6df;
+            text-anchor: middle;
+          }
+          #root .nb-val {
+            font-family: var(--font-display, "Black Han Sans", sans-serif);
+            font-size: 64px;
+            fill: #ffffff;
+            text-anchor: middle;
+            opacity: 0;
+          }
+          #root .nb-val.hl {
+            fill: var(--brand, #ff9b2f);
+          }
+          #root .nb-source {
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            font-size: 26px;
+            color: #86a294;
+            opacity: 0;
+          }
+        </style>
+
+        <div class="nb-wrap">
+          <div class="nb-title"></div>
+          <div class="nb-sub"></div>
+          <svg class="nb-svg" viewBox="0 0 1536 560" preserveAspectRatio="xMidYMid meet">
+            <g class="nb-grids"></g>
+            <g class="nb-bars"></g>
+            <g class="nb-axes"></g>
+            <g class="nb-vals"></g>
+            <line class="nb-base" x1="0" y1="500" x2="1536" y2="500" />
+          </svg>
+          <div class="nb-source"></div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+        <script>
+          (function () {
+            "use strict";
+            var root = document.getElementById("root");
+            var vars =
+              window.__hyperframes && window.__hyperframes.getVariables
+                ? window.__hyperframes.getVariables()
+                : {};
+            var asArray = function (v) {
+              if (Array.isArray(v)) return v;
+              if (typeof v === "string") {
+                try { var p = JSON.parse(v); return Array.isArray(p) ? p : []; } catch (e) { return []; }
+              }
+              return [];
+            };
+            var labels = asArray(vars.labels);
+            var values = asArray(vars.values).map(Number);
+            var valueLabels = asArray(vars.valueLabels);
+            var n = Math.min(labels.length, values.length) || 1;
+            var hl = Number.isFinite(vars.highlight) && vars.highlight >= 0 ? vars.highlight : n - 1;
+
+            root.querySelector(".nb-title").textContent = vars.title || "";
+            root.querySelector(".nb-sub").textContent = vars.subtitle || "";
+            root.querySelector(".nb-source").textContent = vars.source || "";
+
+            var NS = "http://www.w3.org/2000/svg";
+            var W = 1536, BASE = 500, TOP = 60;
+            var maxV = Math.max.apply(null, values.concat([1]));
+            var barW = Math.min(260, (W / n) * 0.48);
+            var slot = W / n;
+            var grids = root.querySelector(".nb-grids");
+            for (var g = 1; g <= 4; g++) {
+              var gy = BASE - (g * (BASE - TOP)) / 4;
+              var gl = document.createElementNS(NS, "line");
+              gl.setAttribute("x1", 0); gl.setAttribute("x2", W);
+              gl.setAttribute("y1", gy); gl.setAttribute("y2", gy);
+              gl.setAttribute("class", "nb-grid");
+              grids.appendChild(gl);
+            }
+            var barsG = root.querySelector(".nb-bars");
+            var axesG = root.querySelector(".nb-axes");
+            var valsG = root.querySelector(".nb-vals");
+            var bars = [], vals = [], heights = [];
+            for (var i = 0; i < n; i++) {
+              var cx = slot * i + slot / 2;
+              var h = (values[i] / maxV) * (BASE - TOP);
+              heights.push(h);
+              var r = document.createElementNS(NS, "rect");
+              r.setAttribute("x", cx - barW / 2); r.setAttribute("width", barW);
+              r.setAttribute("y", BASE); r.setAttribute("height", 0);
+              r.setAttribute("class", "nb-bar" + (i === hl ? " hl" : ""));
+              barsG.appendChild(r); bars.push(r);
+              var ax = document.createElementNS(NS, "text");
+              ax.setAttribute("x", cx); ax.setAttribute("y", BASE + 52);
+              ax.setAttribute("class", "nb-axis");
+              ax.textContent = labels[i] == null ? "" : String(labels[i]);
+              axesG.appendChild(ax);
+              var vt = document.createElementNS(NS, "text");
+              vt.setAttribute("x", cx); vt.setAttribute("y", BASE - h - 22);
+              vt.setAttribute("class", "nb-val" + (i === hl ? " hl" : ""));
+              vt.textContent = valueLabels[i] != null && valueLabels[i] !== ""
+                ? String(valueLabels[i]) : Math.round(values[i]).toLocaleString("en-US");
+              valsG.appendChild(vt); vals.push(vt);
+            }
+
+            var tl = gsap.timeline({ paused: true });
+            tl.to(root.querySelector(".nb-title"), { clipPath: "inset(0 0% 0 0)", duration: 0.6, ease: "power2.inOut" }, 0.05);
+            tl.to(root.querySelector(".nb-sub"), { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.45);
+            tl.to(root.querySelectorAll(".nb-grid"), { opacity: 1, duration: 0.5, stagger: 0.06, ease: "power1.out" }, 0.5);
+            var BAR_AT = 0.8, STAG = 0.18, GROW = 0.9;
+            bars.forEach(function (b, k) {
+              tl.to(b, { attr: { y: BASE - heights[k], height: heights[k] }, duration: GROW, ease: "power3.out" }, BAR_AT + k * STAG);
+            });
+            var VAL_AT = BAR_AT + (n - 1) * STAG + GROW * 0.75;
+            vals.forEach(function (v, k) {
+              tl.fromTo(v, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, VAL_AT + k * 0.12);
+            });
+            tl.to(root.querySelector(".nb-source"), { opacity: 1, duration: 0.4 }, VAL_AT + 0.3);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["news-bars"] = tl;
+            tl.seek(0);
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

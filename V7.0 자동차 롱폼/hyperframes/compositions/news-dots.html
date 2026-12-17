@@ -1,0 +1,118 @@
+<!doctype html>
+<!--
+  news-dots: 점(단위) 비율 차트(뉴스영상자동화ai). 점 100개가 가운데서 퍼지며 깔리고, 해당 비율만큼 읽는 순서로
+  강조색으로 바뀐 뒤 큰 숫자가 착지한다. "57.3%가 변동금리" 처럼 '전체 중 얼마' 를 몸으로 느끼게.
+  revid.ai 갤러리 "An AI support agent explainer" 의 '구슬이 모였다 흩어지는 수량 표현' 을 단위 차트로 옮김.
+
+  Variables: title(제목 한 줄), total(점 개수, 기본 100·최대 100), filled(강조할 점 수, 소수면 반올림),
+             value(큰 숫자 표기, 기사 그대로 예 "57.3%"), label(숫자 아래 설명), note(작은 주석), dur(장면 길이 초)
+  Envelope: 제목 와이프 0.05~0.65s → 점 0.4s 부터 1.0s 동안 가운데서 퍼짐 → 강조 1.5s 부터 1.1s 동안
+            → 숫자 착지 2.4s(1.25→1 expo.out) → 라벨·주석 → HOLD(강조 점이 아주 약하게 숨쉼)
+-->
+<html
+  lang="ko"
+  data-composition-id="news-dots"
+  data-composition-duration="6"
+  data-composition-variables='[
+    { "id": "title", "type": "string", "role": "content", "label": "제목", "default": "제목" },
+    { "id": "total", "type": "number", "role": "content", "label": "전체 점", "default": 100 },
+    { "id": "filled", "type": "number", "role": "content", "label": "강조 점", "default": 50 },
+    { "id": "value", "type": "string", "role": "content", "label": "큰 숫자", "default": "50%" },
+    { "id": "label", "type": "string", "role": "content", "label": "설명", "default": "" },
+    { "id": "note", "type": "string", "role": "content", "label": "주석", "default": "" },
+    { "id": "dur", "type": "number", "role": "content", "label": "길이(초)", "default": 6 }
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <title>News Dots</title>
+  </head>
+  <body>
+    <template>
+      <div id="root" data-composition-id="news-dots" data-duration="6" data-fps="30">
+        <style>
+          @font-face { font-family: "Black Han Sans"; src: url("assets/fonts/BlackHanSans-Regular.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 700; src: url("assets/fonts/GothicA1-Bold.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 900; src: url("assets/fonts/GothicA1-Black.ttf"); }
+          #root { position: relative; width: 100%; height: 100%; color: var(--fg, #f3f7f4); overflow: hidden;
+            font-family: var(--font-body, "Gothic A1", sans-serif); }
+          #root .nd-title { position: absolute; left: 0; right: 0; top: 70px; text-align: center; white-space: nowrap;
+            font-family: var(--font-display, "Black Han Sans", sans-serif); font-size: 70px; clip-path: inset(0 100% 0 0); }
+          /* 점 격자: y 190~770(아래 25% 자막 자리 비움) */
+          #root .nd-grid { position: absolute; left: 250px; top: 190px; width: 580px; height: 580px;
+            display: grid; grid-template-columns: repeat(10, 1fr); gap: 14px;
+            align-content: start; align-items: start; }
+          #root .nd-dot { width: 100%; aspect-ratio: 1 / 1; border-radius: 50%; background: rgba(243, 247, 244, 0.22); opacity: 0; }
+          #root .nd-fill { position: absolute; inset: 0; border-radius: 50%; background: var(--brand, #ff9b2f);
+            box-shadow: 0 0 18px rgba(255, 155, 47, 0.55); opacity: 0; }
+          #root .nd-cell { position: relative; }
+          #root .nd-side { position: absolute; left: 960px; right: 120px; top: 250px; }
+          #root .nd-value { font-family: var(--font-display, "Black Han Sans", sans-serif); font-size: 210px; line-height: 1;
+            color: var(--brand, #ff9b2f); white-space: nowrap; opacity: 0; transform-origin: left center; }
+          #root .nd-label { margin-top: 26px; font-size: 56px; font-weight: 900; white-space: nowrap; opacity: 0; }
+          #root .nd-note { margin-top: 18px; font-size: 38px; font-weight: 700; color: #a9c2b5; white-space: nowrap; opacity: 0; }
+        </style>
+        <div class="nd-title"></div>
+        <div class="nd-grid"></div>
+        <div class="nd-side"><div class="nd-value"></div><div class="nd-label"></div><div class="nd-note"></div></div>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+        <script>
+          (function () {
+            "use strict";
+            var root = document.getElementById("root");
+            var v = window.__hyperframes && window.__hyperframes.getVariables ? window.__hyperframes.getVariables() : {};
+            var D = Number(v.dur) || Number(root.dataset.duration) || 6;
+            var q = function (s) { return root.querySelector(s); };
+            var total = Math.max(1, Math.min(100, Math.round(Number(v.total) || 100)));
+            var filled = Math.max(0, Math.min(total, Math.round(Number(v.filled) || 0)));
+            q(".nd-title").textContent = v.title || "";
+            q(".nd-value").textContent = v.value || "";
+            q(".nd-label").textContent = v.label || "";
+            q(".nd-note").textContent = v.note || "";
+            var grid = q(".nd-grid");
+            var cols = total <= 50 ? Math.ceil(Math.sqrt(total * 2)) : 10;
+            grid.style.gridTemplateColumns = "repeat(" + cols + ", 1fr)";
+            // 점이 적으면(예: 10개 중 7) 칸이 커져 점이 세로로 늘어나 보였다 → 점 한 개 최대 96px, 격자를 세로 가운데로
+            var cell = Math.min(96, (580 - 14 * (cols - 1)) / cols);
+            var gw = cell * cols + 14 * (cols - 1), gh = cell * Math.ceil(total / cols) + 14 * (Math.ceil(total / cols) - 1);
+            grid.style.width = gw + "px"; grid.style.height = gh + "px";
+            grid.style.left = (250 + (580 - gw) / 2) + "px"; grid.style.top = (190 + (580 - gh) / 2) + "px";
+            var fills = [], dots = [];
+            for (var i = 0; i < total; i++) {
+              var cell = document.createElement("div"); cell.className = "nd-cell";
+              var d = document.createElement("div"); d.className = "nd-dot";
+              var f = document.createElement("div"); f.className = "nd-fill";
+              cell.appendChild(d); cell.appendChild(f); grid.appendChild(cell);
+              dots.push(d); fills.push(f);
+            }
+            var rows = Math.ceil(total / cols);
+            var tl = gsap.timeline({ paused: true });
+            tl.to(q(".nd-title"), { clipPath: "inset(0 0% 0 0)", duration: 0.6, ease: "power2.inOut" }, 0.05);
+            // 가운데서 바깥으로 퍼지며 깔림
+            dots.forEach(function (d, i) {
+              var r = Math.floor(i / cols), c = i % cols;
+              var dist = Math.hypot(r - (rows - 1) / 2, c - (cols - 1) / 2) / Math.hypot(rows / 2, cols / 2);
+              tl.fromTo(d, { opacity: 0, scale: 0 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 0.4 + dist * 0.65);
+            });
+            // 읽는 순서(왼→오, 위→아래)로 강조
+            var step = filled > 0 ? 1.1 / filled : 0;
+            for (var k = 0; k < filled; k++) {
+              tl.fromTo(fills[k], { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power3.out" }, 1.5 + k * step);
+            }
+            tl.fromTo(q(".nd-value"), { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.55, ease: "expo.out" }, 2.4);
+            tl.fromTo(q(".nd-label"), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 2.7);
+            tl.fromTo(q(".nd-note"), { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 2.95);
+            // HOLD 동안 강조 점이 아주 약하게 숨쉼(정지 화면 방지, 횟수는 길이에서 계산 — 무한 반복 금지)
+            var holdFrom = 3.4, cycles = Math.floor(Math.max(0, D - holdFrom - 0.2) / 1.6);
+            if (filled > 0 && cycles > 0) {
+              tl.to(fills.slice(0, filled), { scale: 0.86, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: cycles * 2 - 1 }, holdFrom);
+            }
+            window.__timelines = window.__timelines || {};
+            window.__timelines["news-dots"] = tl;
+            tl.seek(0);
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

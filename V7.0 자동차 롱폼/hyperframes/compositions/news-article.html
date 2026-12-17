@@ -1,0 +1,114 @@
+<!doctype html>
+<!--
+  news-article: 기사 원문 하이라이트(뉴스영상자동화ai). 종이 기사 카드가 비스듬히 들어와 천천히 정면으로 다가오고,
+  본문 속 핵심 구절에 형광펜이 읽는 순서대로 칠해진다.
+  revid.ai 갤러리 "DistilBook: the water cycle" 의 '원문 위 형광펜 스윕 + 느린 푸시인' 기법을 뉴스 출처 화면용으로 옮김.
+
+  Variables: outlet(언론사), date(날짜), headline(기사 제목), body(본문 2~4문장, 기사 원문 그대로),
+             highlights(json string[] — body 안에 그대로 있는 구절 1~3개), dur(장면 길이 초)
+  Envelope: 카드 0.1~0.7s → 제목 0.45s → 본문 0.8s → 형광펜 1.4s 부터 차례로(마지막이 장면 65% 전에 끝남)
+            → 카드는 끝까지 아주 느리게 정면으로 다가옴(정지 화면 방지)
+-->
+<html
+  lang="ko"
+  data-composition-id="news-article"
+  data-composition-duration="6"
+  data-composition-variables='[
+    { "id": "outlet", "type": "string", "role": "content", "label": "언론사", "default": "언론사" },
+    { "id": "date", "type": "string", "role": "content", "label": "날짜", "default": "" },
+    { "id": "headline", "type": "string", "role": "content", "label": "기사 제목", "default": "기사 제목" },
+    { "id": "body", "type": "string", "role": "content", "label": "본문", "default": "본문" },
+    { "id": "highlights", "type": "json", "role": "content", "label": "형광펜 구절", "default": [] },
+    { "id": "dur", "type": "number", "role": "content", "label": "길이(초)", "default": 6 }
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <title>News Article</title>
+  </head>
+  <body>
+    <template>
+      <div id="root" data-composition-id="news-article" data-duration="6" data-fps="30">
+        <style>
+          @font-face { font-family: "Black Han Sans"; src: url("assets/fonts/BlackHanSans-Regular.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 700; src: url("assets/fonts/GothicA1-Bold.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 900; src: url("assets/fonts/GothicA1-Black.ttf"); }
+          #root { position: relative; width: 100%; height: 100%; overflow: hidden; perspective: 1800px;
+            font-family: var(--font-body, "Gothic A1", sans-serif); }
+          /* 아래 25%(자막 자리)를 비우도록 카드는 y 60~770 영역의 세로 가운데(415px)에 둔다(yPercent -50) */
+          #root .na-card { position: absolute; left: 330px; top: 415px; width: 1260px; min-height: 420px; max-height: 710px; padding: 54px 72px 64px;
+            background: #f7f4ec; color: #1d1d1b; border-radius: 14px; opacity: 0;
+            box-shadow: 0 40px 90px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(0, 0, 0, 0.06); }
+          #root .na-meta { display: flex; justify-content: space-between; align-items: center; font-size: 30px;
+            font-weight: 900; color: #6b6458; letter-spacing: 1px; opacity: 0; }
+          #root .na-outlet { display: flex; align-items: center; gap: 16px; color: #1d1d1b; }
+          #root .na-outlet i { display: block; width: 12px; height: 34px; background: var(--brand, #ff9b2f); }
+          #root .na-head { margin-top: 26px; font-family: var(--font-display, "Black Han Sans", sans-serif);
+            font-size: 60px; line-height: 1.22; word-break: keep-all; clip-path: inset(0 100% 0 0); }
+          #root .na-rule { margin: 30px 0 28px; height: 3px; background: #1d1d1b; transform-origin: left center; }
+          #root .na-body { font-size: 38px; font-weight: 700; line-height: 1.75; color: #3a3833; word-break: keep-all; opacity: 0; }
+          #root .na-hl { color: #1d1d1b; font-weight: 900; padding: 0 4px; border-radius: 4px;
+            background-image: linear-gradient(transparent 12%, rgba(255, 196, 61, 0.85) 12%, rgba(255, 196, 61, 0.85) 92%, transparent 92%);
+            background-repeat: no-repeat; background-size: 0% 100%;
+            -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+        </style>
+        <div class="na-card">
+          <div class="na-meta"><div class="na-outlet"><i></i><span class="na-outlet-t"></span></div><div class="na-date"></div></div>
+          <div class="na-head"></div>
+          <div class="na-rule"></div>
+          <div class="na-body"></div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+        <script>
+          (function () {
+            "use strict";
+            var root = document.getElementById("root");
+            var v = window.__hyperframes && window.__hyperframes.getVariables ? window.__hyperframes.getVariables() : {};
+            var D = Number(v.dur) || Number(root.dataset.duration) || 6;
+            var q = function (s) { return root.querySelector(s); };
+            q(".na-outlet-t").textContent = v.outlet || "";
+            q(".na-date").textContent = v.date || "";
+            q(".na-head").textContent = v.headline || "";
+            // 본문에 형광펜 구절을 <span class="na-hl"> 로 감싼다(본문에 그대로 있는 구절만, 앞에서부터 순서대로)
+            var body = String(v.body || "");
+            var hls = (Array.isArray(v.highlights) ? v.highlights : []).filter(function (h) { return h && body.indexOf(h) >= 0; });
+            var esc = function (s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); };
+            var marks = hls.map(function (h) { return { h: h, at: body.indexOf(h) }; }).sort(function (a, b) { return a.at - b.at; });
+            var htmlOut = "", pos = 0;
+            marks.forEach(function (m) {
+              if (m.at < pos) return;
+              htmlOut += esc(body.slice(pos, m.at)) + '<span class="na-hl">' + esc(m.h) + "</span>";
+              pos = m.at + m.h.length;
+            });
+            htmlOut += esc(body.slice(pos));
+            q(".na-body").innerHTML = htmlOut;
+            // 글이 길면 본문 글자를 줄여 카드 안에 넣는다
+            var len = body.length;
+            if (len > 110) q(".na-body").style.fontSize = Math.max(28, Math.floor(38 * 110 / len)) + "px";
+            if ((v.headline || "").length > 34) q(".na-head").style.fontSize = "48px";
+
+            var card = q(".na-card");
+            var tl = gsap.timeline({ paused: true });
+            gsap.set(card, { yPercent: -50, rotationX: 14, rotationY: -16, rotationZ: 2, scale: 0.86, y: 40, transformOrigin: "50% 50%" });
+            tl.to(card, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 0.1);
+            // 느린 푸시인: 끝까지 계속 정면으로(revid 의 '정지 구간에도 카메라는 움직인다')
+            tl.to(card, { rotationX: 3, rotationY: -4, rotationZ: 0, scale: 1.0, duration: Math.max(1, D - 0.15), ease: "sine.inOut" }, 0.1);
+            tl.to(q(".na-meta"), { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.35);
+            tl.to(q(".na-head"), { clipPath: "inset(0 0% 0 0)", duration: 0.6, ease: "power2.inOut" }, 0.45);
+            tl.fromTo(q(".na-rule"), { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.7);
+            tl.fromTo(q(".na-body"), { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.85);
+            var spans = root.querySelectorAll(".na-hl");
+            var t0 = 1.4, end = Math.max(t0 + 0.6, D * 0.65);
+            var gap = spans.length > 1 ? Math.min(1.0, (end - t0 - 0.55) / (spans.length - 1)) : 0;
+            spans.forEach(function (s, i) {
+              tl.to(s, { backgroundSize: "100% 100%", duration: 0.55, ease: "power2.inOut" }, t0 + i * gap);
+            });
+            window.__timelines = window.__timelines || {};
+            window.__timelines["news-article"] = tl;
+            tl.seek(0);
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

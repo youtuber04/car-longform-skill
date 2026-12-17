@@ -1,0 +1,97 @@
+<!doctype html>
+<!--
+  news-chips: 핵심 문장 + 주변 키워드 칩(뉴스영상자동화ai). 첫 줄은 흐린 글자(고스트)로 먼저 깔리고 말하는 순서대로
+  단어가 밝아지며, 둘째 줄이 강조색으로 올라온다. 문장 둘레로 관련 키워드 알약(칩)들이 하나씩 떠올라 천천히 떠다닌다.
+  revid.ai 갤러리 "AI Superpowers: a newsletter explainer"(키워드 칩이 핵심 문장을 둘러쌈) +
+  "A cinematic essay in motion type"(흐린 글자가 단어 단위로 켜지는 고스트 리빌) 기법을 합침.
+
+  Variables: line1(첫 줄, 16자 안팎), line2(둘째 줄·강조색, 16자 안팎), chips(json string[] 3~6개, 각 8자 안팎), dur(초)
+  Envelope: 고스트 0.1s → 단어 켜짐 0.3s 부터(전체 최대 1.2s) → 둘째 줄 직후 → 칩 0.15s 간격 → HOLD(칩이 떠다님)
+-->
+<html
+  lang="ko"
+  data-composition-id="news-chips"
+  data-composition-duration="6"
+  data-composition-variables='[
+    { "id": "line1", "type": "string", "role": "content", "label": "첫 줄", "default": "첫 줄" },
+    { "id": "line2", "type": "string", "role": "content", "label": "둘째 줄", "default": "" },
+    { "id": "chips", "type": "json", "role": "content", "label": "키워드", "default": [] },
+    { "id": "dur", "type": "number", "role": "content", "label": "길이(초)", "default": 6 }
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <title>News Chips</title>
+  </head>
+  <body>
+    <template>
+      <div id="root" data-composition-id="news-chips" data-duration="6" data-fps="30">
+        <style>
+          @font-face { font-family: "Black Han Sans"; src: url("assets/fonts/BlackHanSans-Regular.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 700; src: url("assets/fonts/GothicA1-Bold.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 900; src: url("assets/fonts/GothicA1-Black.ttf"); }
+          #root { position: relative; width: 100%; height: 100%; color: var(--fg, #f3f7f4); overflow: hidden;
+            font-family: var(--font-body, "Gothic A1", sans-serif); }
+          #root .nc-center { position: absolute; left: 0; right: 0; top: 300px; text-align: center; }
+          #root .nc-l1, #root .nc-l2 { font-family: var(--font-display, "Black Han Sans", sans-serif); line-height: 1.25; white-space: nowrap; }
+          #root .nc-l1 { font-size: 92px; }
+          #root .nc-l2 { font-size: 92px; color: var(--brand, #ff9b2f); opacity: 0; }
+          #root .nc-w { display: inline-block; margin: 0 0.14em; opacity: 0.16; }
+          /* 칩: 위 70~250px, 문장 좌우, 아래는 770px 위까지만(자막 자리 비움) */
+          #root .nc-chip { position: absolute; padding: 14px 30px; border-radius: 999px; white-space: nowrap;
+            font-size: 38px; font-weight: 900; color: #e9f2ed; background: rgba(255, 255, 255, 0.09);
+            border: 2px solid rgba(255, 255, 255, 0.22); opacity: 0; }
+          #root .nc-chip b { color: var(--brand, #ff9b2f); margin-right: 10px; }
+        </style>
+        <div class="nc-center"><div class="nc-l1"></div><div class="nc-l2"></div></div>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+        <script>
+          (function () {
+            "use strict";
+            var root = document.getElementById("root");
+            var v = window.__hyperframes && window.__hyperframes.getVariables ? window.__hyperframes.getVariables() : {};
+            var D = Number(v.dur) || Number(root.dataset.duration) || 6;
+            var q = function (s) { return root.querySelector(s); };
+            var l1 = q(".nc-l1"), l2 = q(".nc-l2");
+            var words = String(v.line1 || "").split(/\s+/).filter(Boolean);
+            words.forEach(function (w) { var s = document.createElement("span"); s.className = "nc-w"; s.textContent = w; l1.appendChild(s); });
+            l2.textContent = v.line2 || "";
+            var longest = Math.max(String(v.line1 || "").length, String(v.line2 || "").length, 1);
+            var size = Math.min(92, Math.floor(1500 / longest));
+            l1.style.fontSize = size + "px"; l2.style.fontSize = size + "px";
+            if (!v.line2) q(".nc-center").style.top = "360px";
+            // 칩 자리(중심 기준 좌상단 좌표). 문장 위·좌우에 흩어 두고 아래 자막 자리는 피한다
+            var SLOTS = [[180, 110], [1430, 90], [820, 70], [110, 600], [1450, 620], [560, 690], [1130, 700]];
+            var chips = (Array.isArray(v.chips) ? v.chips : []).slice(0, SLOTS.length);
+            var els = chips.map(function (c, i) {
+              var e = document.createElement("div"); e.className = "nc-chip";
+              e.innerHTML = "<b>#</b>"; e.appendChild(document.createTextNode(String(c)));
+              e.style.left = SLOTS[i][0] + "px"; e.style.top = SLOTS[i][1] + "px";
+              root.appendChild(e); return e;
+            });
+            var tl = gsap.timeline({ paused: true });
+            var spans = root.querySelectorAll(".nc-w");
+            tl.fromTo(l1, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 0.1);
+            var step = Math.min(0.22, 1.2 / Math.max(1, spans.length));
+            spans.forEach(function (s, i) {
+              tl.to(s, { opacity: 1, duration: 0.28, ease: "power2.out" }, 0.3 + i * step);
+            });
+            var l2At = 0.3 + spans.length * step + 0.1;
+            tl.fromTo(l2, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, l2At);
+            var chipAt = l2At + 0.35;
+            els.forEach(function (e, i) {
+              tl.fromTo(e, { opacity: 0, scale: 0.6, y: 26 }, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.8)" }, chipAt + i * 0.15);
+              // 떠다님: 길이에서 반복 횟수 계산(무한 반복 금지)
+              var start = chipAt + i * 0.15 + 0.45, per = 1.4 + (i % 3) * 0.3;
+              var n = Math.floor(Math.max(0, D - start - 0.1) / per);
+              if (n > 0) tl.to(e, { y: (i % 2 ? 12 : -12), duration: per / 2, ease: "sine.inOut", yoyo: true, repeat: n * 2 - 1 }, start);
+            });
+            window.__timelines = window.__timelines || {};
+            window.__timelines["news-chips"] = tl;
+            tl.seek(0);
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<!--
+  news-quote: 인용문/발언(뉴스영상자동화ai). 큰 따옴표가 내려앉고, 발언이 단어 단위로 떠오른 뒤 발언자 띠가 열린다.
+  registry kinetic-center-build 의 단어 단위 빌드를 줄바꿈 가능한 인용문용으로 단순화.
+
+  Variables (string): quote(발언, 기사 원문 그대로), speaker(이름), role(소속·직함)
+  줄바꿈: 한 줄 약 20자 기준으로 자동 줄바꿈(최대 3줄). 길면 글자 크기를 줄인다.
+  Envelope: 따옴표 0.1s → 단어 0.5s 부터 (단어당 0.07s, 전체 최대 1.8s) → 발언자 띠 직후 → HOLD
+-->
+<html
+  lang="ko"
+  data-composition-id="news-quote"
+  data-composition-duration="6"
+  data-composition-variables='[
+    { "id": "quote", "type": "string", "role": "content", "label": "발언", "default": "발언 내용" },
+    { "id": "speaker", "type": "string", "role": "content", "label": "이름", "default": "" },
+    { "id": "role", "type": "string", "role": "content", "label": "직함", "default": "" }
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <title>News Quote</title>
+  </head>
+  <body>
+    <template>
+      <div id="root" data-composition-id="news-quote" data-duration="6" data-fps="30">
+        <style>
+          @font-face { font-family: "Black Han Sans"; src: url("assets/fonts/BlackHanSans-Regular.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 700; src: url("assets/fonts/GothicA1-Bold.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 900; src: url("assets/fonts/GothicA1-Black.ttf"); }
+          #root { position: relative; width: 100%; height: 100%; color: var(--fg, #f3f7f4);
+            font-family: var(--font-body, "Gothic A1", sans-serif); overflow: hidden; }
+          #root .nq-mark { position: absolute; left: 11%; top: 70px; font-family: var(--font-display, "Black Han Sans", sans-serif);
+            font-size: 260px; line-height: 1; color: var(--brand, #ff9b2f); opacity: 0; }
+          #root .nq-text { position: absolute; left: 14%; right: 10%; top: 250px; font-weight: 900; line-height: 1.32; }
+          #root .nq-line { display: block; white-space: nowrap; }
+          #root .nq-w { display: inline-block; margin-right: 0.28em; opacity: 0; }
+          #root .nq-by { position: absolute; left: 14%; top: 700px; display: flex; align-items: center; gap: 22px;
+            clip-path: inset(0 100% 0 0); }
+          #root .nq-bar { width: 10px; height: 64px; background: var(--brand, #ff9b2f); }
+          #root .nq-name { font-size: 48px; font-weight: 900; }
+          #root .nq-role { font-size: 38px; font-weight: 700; color: #a9c2b5; }
+        </style>
+        <div class="nq-mark">“</div>
+        <div class="nq-text"></div>
+        <div class="nq-by"><div class="nq-bar"></div><div class="nq-name"></div><div class="nq-role"></div></div>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+        <script>
+          (function () {
+            "use strict";
+            var root = document.getElementById("root");
+            var v = window.__hyperframes && window.__hyperframes.getVariables ? window.__hyperframes.getVariables() : {};
+            var words = String(v.quote || "").split(/\s+/).filter(Boolean);
+            // 한 줄 약 20자로 줄바꿈(공백 포함), 최대 3줄
+            var lines = [[]], cur = 0, MAX = 20;
+            words.forEach(function (w) {
+              var add = (lines[lines.length - 1].length ? 1 : 0) + w.length;
+              if (lines[lines.length - 1].length && cur + add > MAX) { lines.push([]); cur = 0; add = w.length; }
+              lines[lines.length - 1].push(w); cur += add;
+            });
+            var longest = Math.max.apply(null, lines.map(function (l) { return l.join(" ").length; }).concat([1]));
+            var size = Math.min(78, Math.floor(1300 / longest));
+            if (lines.length > 3) size = Math.min(size, 60);
+            var box = root.querySelector(".nq-text");
+            box.style.fontSize = size + "px";
+            var spans = [];
+            lines.forEach(function (ln) {
+              var row = document.createElement("span"); row.className = "nq-line";
+              ln.forEach(function (w) { var s = document.createElement("span"); s.className = "nq-w"; s.textContent = w; row.appendChild(s); spans.push(s); });
+              box.appendChild(row);
+            });
+            root.querySelector(".nq-name").textContent = v.speaker || "";
+            root.querySelector(".nq-role").textContent = v.role || "";
+            var tl = gsap.timeline({ paused: true });
+            tl.fromTo(root.querySelector(".nq-mark"), { opacity: 0, scale: 1.6, y: -30 }, { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.1);
+            var step = Math.min(0.07, 1.8 / Math.max(1, spans.length));
+            spans.forEach(function (s, i) {
+              tl.fromTo(s, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.32, ease: "power3.out" }, 0.5 + i * step);
+            });
+            var byAt = 0.5 + spans.length * step + 0.2;
+            tl.to(root.querySelector(".nq-by"), { clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power2.inOut" }, byAt);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["news-quote"] = tl;
+            tl.seek(0);
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

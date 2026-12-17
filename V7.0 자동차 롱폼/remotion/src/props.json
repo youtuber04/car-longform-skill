@@ -1,0 +1,8288 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationInFrames": 21355,
+  "title": "유럽 경제는 왜 미국에 뒤처졌나 — 사라진 부의 원천 4가지",
+  "subtitles": true,
+  "subtitleMaxChars": 22,
+  "scenes": [
+    {
+      "id": 1,
+      "start": 0,
+      "dur": 138,
+      "media": {
+        "type": "motion",
+        "src": "media/01_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/01.wav",
+      "narration": "한때 세계에서 가장 부유한 동네로 불리던 곳이 있습니다. 유럽입니다.",
+      "words": [
+        {
+          "text": "한때",
+          "start": 0.0,
+          "end": 0.302
+        },
+        {
+          "text": "세계에서",
+          "start": 0.302,
+          "end": 0.906
+        },
+        {
+          "text": "가장",
+          "start": 0.906,
+          "end": 1.208
+        },
+        {
+          "text": "부유한",
+          "start": 1.208,
+          "end": 1.661
+        },
+        {
+          "text": "동네로",
+          "start": 1.661,
+          "end": 2.114
+        },
+        {
+          "text": "불리던",
+          "start": 2.114,
+          "end": 2.567
+        },
+        {
+          "text": "곳이",
+          "start": 2.567,
+          "end": 2.869
+        },
+        {
+          "text": "있습니다.",
+          "start": 2.869,
+          "end": 3.624
+        },
+        {
+          "text": "유럽입니다.",
+          "start": 3.624,
+          "end": 4.53
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.4,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 138,
+      "dur": 384,
+      "media": {
+        "type": "motion",
+        "src": "media/02_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/02.wav",
+      "narration": "그런데 요즘 유럽에서 들려오는 소식은 어둡습니다. 독일 경제는 두 해 연속 뒷걸음질했고, 프랑스는 국가신용등급이 깎였고, 영국은 유럽연합을 떠난 뒤 비용을 치르고 있습니다.",
+      "words": [
+        {
+          "text": "그런데",
+          "start": 0.0,
+          "end": 0.482
+        },
+        {
+          "text": "요즘",
+          "start": 0.482,
+          "end": 0.804
+        },
+        {
+          "text": "유럽에서",
+          "start": 0.804,
+          "end": 1.447
+        },
+        {
+          "text": "들려오는",
+          "start": 1.447,
+          "end": 2.09
+        },
+        {
+          "text": "소식은",
+          "start": 2.09,
+          "end": 2.573
+        },
+        {
+          "text": "어둡습니다.",
+          "start": 2.573,
+          "end": 3.538
+        },
+        {
+          "text": "독일",
+          "start": 3.538,
+          "end": 3.859
+        },
+        {
+          "text": "경제는",
+          "start": 3.859,
+          "end": 4.342
+        },
+        {
+          "text": "두",
+          "start": 4.342,
+          "end": 4.502
+        },
+        {
+          "text": "해",
+          "start": 4.502,
+          "end": 4.663
+        },
+        {
+          "text": "연속",
+          "start": 4.663,
+          "end": 4.985
+        },
+        {
+          "text": "뒷걸음질했고,",
+          "start": 4.985,
+          "end": 6.11
+        },
+        {
+          "text": "프랑스는",
+          "start": 6.11,
+          "end": 6.754
+        },
+        {
+          "text": "국가신용등급이",
+          "start": 6.754,
+          "end": 7.879
+        },
+        {
+          "text": "깎였고,",
+          "start": 7.879,
+          "end": 8.522
+        },
+        {
+          "text": "영국은",
+          "start": 8.522,
+          "end": 9.005
+        },
+        {
+          "text": "유럽연합을",
+          "start": 9.005,
+          "end": 9.809
+        },
+        {
+          "text": "떠난",
+          "start": 9.809,
+          "end": 10.13
+        },
+        {
+          "text": "뒤",
+          "start": 10.13,
+          "end": 10.291
+        },
+        {
+          "text": "비용을",
+          "start": 10.291,
+          "end": 10.774
+        },
+        {
+          "text": "치르고",
+          "start": 10.774,
+          "end": 11.256
+        },
+        {
+          "text": "있습니다.",
+          "start": 11.256,
+          "end": 12.06
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.16,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.44,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.72,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 522,
+      "dur": 276,
+      "media": {
+        "type": "motion",
+        "src": "media/03_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/03.wav",
+      "narration": "2008년만 해도 유럽연합 경제는 달러로 따지면 미국보다 컸습니다. 그런데 지금은 미국의 3분의 2를 조금 넘는 수준입니다.",
+      "words": [
+        {
+          "text": "2008년만",
+          "start": 0.0,
+          "end": 0.953
+        },
+        {
+          "text": "해도",
+          "start": 0.953,
+          "end": 1.271
+        },
+        {
+          "text": "유럽연합",
+          "start": 1.271,
+          "end": 1.907
+        },
+        {
+          "text": "경제는",
+          "start": 1.907,
+          "end": 2.383
+        },
+        {
+          "text": "달러로",
+          "start": 2.383,
+          "end": 2.86
+        },
+        {
+          "text": "따지면",
+          "start": 2.86,
+          "end": 3.337
+        },
+        {
+          "text": "미국보다",
+          "start": 3.337,
+          "end": 3.972
+        },
+        {
+          "text": "컸습니다.",
+          "start": 3.972,
+          "end": 4.767
+        },
+        {
+          "text": "그런데",
+          "start": 4.767,
+          "end": 5.243
+        },
+        {
+          "text": "지금은",
+          "start": 5.243,
+          "end": 5.72
+        },
+        {
+          "text": "미국의",
+          "start": 5.72,
+          "end": 6.197
+        },
+        {
+          "text": "3분의",
+          "start": 6.197,
+          "end": 6.673
+        },
+        {
+          "text": "2를",
+          "start": 6.673,
+          "end": 6.991
+        },
+        {
+          "text": "조금",
+          "start": 6.991,
+          "end": 7.309
+        },
+        {
+          "text": "넘는",
+          "start": 7.309,
+          "end": 7.627
+        },
+        {
+          "text": "수준입니다.",
+          "start": 7.627,
+          "end": 8.58
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 798,
+      "dur": 271,
+      "media": {
+        "type": "motion",
+        "src": "media/04_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/04.wav",
+      "narration": "무엇이 이 차이를 만들었을까요. 오늘은 유럽의 부가 어디서 왔고, 그 원천이 어떻게 하나씩 마르고 있는지 따라가 보겠습니다.",
+      "words": [
+        {
+          "text": "무엇이",
+          "start": 0.0,
+          "end": 0.469
+        },
+        {
+          "text": "이",
+          "start": 0.469,
+          "end": 0.625
+        },
+        {
+          "text": "차이를",
+          "start": 0.625,
+          "end": 1.094
+        },
+        {
+          "text": "만들었을까요.",
+          "start": 1.094,
+          "end": 2.187
+        },
+        {
+          "text": "오늘은",
+          "start": 2.187,
+          "end": 2.656
+        },
+        {
+          "text": "유럽의",
+          "start": 2.656,
+          "end": 3.125
+        },
+        {
+          "text": "부가",
+          "start": 3.125,
+          "end": 3.437
+        },
+        {
+          "text": "어디서",
+          "start": 3.437,
+          "end": 3.906
+        },
+        {
+          "text": "왔고,",
+          "start": 3.906,
+          "end": 4.374
+        },
+        {
+          "text": "그",
+          "start": 4.374,
+          "end": 4.531
+        },
+        {
+          "text": "원천이",
+          "start": 4.531,
+          "end": 4.999
+        },
+        {
+          "text": "어떻게",
+          "start": 4.999,
+          "end": 5.468
+        },
+        {
+          "text": "하나씩",
+          "start": 5.468,
+          "end": 5.937
+        },
+        {
+          "text": "마르고",
+          "start": 5.937,
+          "end": 6.405
+        },
+        {
+          "text": "있는지",
+          "start": 6.405,
+          "end": 6.874
+        },
+        {
+          "text": "따라가",
+          "start": 6.874,
+          "end": 7.343
+        },
+        {
+          "text": "보겠습니다.",
+          "start": 7.343,
+          "end": 8.28
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.34,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.66,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.98,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 1069,
+      "dur": 358,
+      "media": {
+        "type": "motion",
+        "src": "media/05_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/05.wav",
+      "narration": "이야기는 네 갈래로 나눠 보겠습니다. 숫자로 본 격차, 시대마다 바뀐 부의 원천, 독일과 프랑스와 영국이 맞은 바람, 그리고 유럽이 내놓은 처방입니다.",
+      "words": [
+        {
+          "text": "이야기는",
+          "start": 0.0,
+          "end": 0.714
+        },
+        {
+          "text": "네",
+          "start": 0.714,
+          "end": 0.893
+        },
+        {
+          "text": "갈래로",
+          "start": 0.893,
+          "end": 1.429
+        },
+        {
+          "text": "나눠",
+          "start": 1.429,
+          "end": 1.786
+        },
+        {
+          "text": "보겠습니다.",
+          "start": 1.786,
+          "end": 2.857
+        },
+        {
+          "text": "숫자로",
+          "start": 2.857,
+          "end": 3.393
+        },
+        {
+          "text": "본",
+          "start": 3.393,
+          "end": 3.572
+        },
+        {
+          "text": "격차,",
+          "start": 3.572,
+          "end": 4.108
+        },
+        {
+          "text": "시대마다",
+          "start": 4.108,
+          "end": 4.822
+        },
+        {
+          "text": "바뀐",
+          "start": 4.822,
+          "end": 5.179
+        },
+        {
+          "text": "부의",
+          "start": 5.179,
+          "end": 5.536
+        },
+        {
+          "text": "원천,",
+          "start": 5.536,
+          "end": 6.072
+        },
+        {
+          "text": "독일과",
+          "start": 6.072,
+          "end": 6.608
+        },
+        {
+          "text": "프랑스와",
+          "start": 6.608,
+          "end": 7.322
+        },
+        {
+          "text": "영국이",
+          "start": 7.322,
+          "end": 7.858
+        },
+        {
+          "text": "맞은",
+          "start": 7.858,
+          "end": 8.215
+        },
+        {
+          "text": "바람,",
+          "start": 8.215,
+          "end": 8.751
+        },
+        {
+          "text": "그리고",
+          "start": 8.751,
+          "end": 9.287
+        },
+        {
+          "text": "유럽이",
+          "start": 9.287,
+          "end": 9.823
+        },
+        {
+          "text": "내놓은",
+          "start": 9.823,
+          "end": 10.358
+        },
+        {
+          "text": "처방입니다.",
+          "start": 10.358,
+          "end": 11.43
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.16,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.44,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.72,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 1.0,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 1427,
+      "dur": 70,
+      "media": {
+        "type": "motion",
+        "src": "media/06_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/06.wav",
+      "narration": "먼저 숫자부터 보겠습니다.",
+      "words": [
+        {
+          "text": "먼저",
+          "start": 0.0,
+          "end": 0.295
+        },
+        {
+          "text": "숫자부터",
+          "start": 0.295,
+          "end": 0.885
+        },
+        {
+          "text": "보겠습니다.",
+          "start": 0.885,
+          "end": 1.77
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.34,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.66,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 1497,
+      "dur": 352,
+      "media": {
+        "type": "motion",
+        "src": "media/07_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/07.wav",
+      "narration": "국제통화기금 자료를 바탕으로 한 집계에서 2025년 유럽연합의 명목 국내총생산은 약 21조 2천억 달러, 미국은 약 30조 8천억 달러입니다.",
+      "words": [
+        {
+          "text": "국제통화기금",
+          "start": 0.0,
+          "end": 1.077
+        },
+        {
+          "text": "자료를",
+          "start": 1.077,
+          "end": 1.616
+        },
+        {
+          "text": "바탕으로",
+          "start": 1.616,
+          "end": 2.334
+        },
+        {
+          "text": "한",
+          "start": 2.334,
+          "end": 2.513
+        },
+        {
+          "text": "집계에서",
+          "start": 2.513,
+          "end": 3.231
+        },
+        {
+          "text": "2025년",
+          "start": 3.231,
+          "end": 4.129
+        },
+        {
+          "text": "유럽연합의",
+          "start": 4.129,
+          "end": 5.026
+        },
+        {
+          "text": "명목",
+          "start": 5.026,
+          "end": 5.385
+        },
+        {
+          "text": "국내총생산은",
+          "start": 5.385,
+          "end": 6.463
+        },
+        {
+          "text": "약",
+          "start": 6.463,
+          "end": 6.642
+        },
+        {
+          "text": "21조",
+          "start": 6.642,
+          "end": 7.181
+        },
+        {
+          "text": "2천억",
+          "start": 7.181,
+          "end": 7.719
+        },
+        {
+          "text": "달러,",
+          "start": 7.719,
+          "end": 8.258
+        },
+        {
+          "text": "미국은",
+          "start": 8.258,
+          "end": 8.796
+        },
+        {
+          "text": "약",
+          "start": 8.796,
+          "end": 8.976
+        },
+        {
+          "text": "30조",
+          "start": 8.976,
+          "end": 9.514
+        },
+        {
+          "text": "8천억",
+          "start": 9.514,
+          "end": 10.053
+        },
+        {
+          "text": "달러입니다.",
+          "start": 10.053,
+          "end": 11.13
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 8,
+      "start": 1849,
+      "dur": 134,
+      "media": {
+        "type": "motion",
+        "src": "media/08_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/08.wav",
+      "narration": "비율로 보면 유럽연합은 미국의 약 69퍼센트입니다.",
+      "words": [
+        {
+          "text": "비율로",
+          "start": 0.0,
+          "end": 0.501
+        },
+        {
+          "text": "보면",
+          "start": 0.501,
+          "end": 0.835
+        },
+        {
+          "text": "유럽연합은",
+          "start": 0.835,
+          "end": 1.67
+        },
+        {
+          "text": "미국의",
+          "start": 1.67,
+          "end": 2.17
+        },
+        {
+          "text": "약",
+          "start": 2.17,
+          "end": 2.337
+        },
+        {
+          "text": "69퍼센트입니다.",
+          "start": 2.337,
+          "end": 3.84
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 9,
+      "start": 1983,
+      "dur": 348,
+      "media": {
+        "type": "motion",
+        "src": "media/09_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/09.wav",
+      "narration": "물론 반론도 있습니다. 환율 효과를 빼고 물가 수준을 맞춘 구매력 기준으로 보면, 2022년 유럽연합은 미국보다 약 4퍼센트 작을 뿐이라는 분석입니다.",
+      "words": [
+        {
+          "text": "물론",
+          "start": 0.0,
+          "end": 0.334
+        },
+        {
+          "text": "반론도",
+          "start": 0.334,
+          "end": 0.835
+        },
+        {
+          "text": "있습니다.",
+          "start": 0.835,
+          "end": 1.671
+        },
+        {
+          "text": "환율",
+          "start": 1.671,
+          "end": 2.005
+        },
+        {
+          "text": "효과를",
+          "start": 2.005,
+          "end": 2.506
+        },
+        {
+          "text": "빼고",
+          "start": 2.506,
+          "end": 2.84
+        },
+        {
+          "text": "물가",
+          "start": 2.84,
+          "end": 3.174
+        },
+        {
+          "text": "수준을",
+          "start": 3.174,
+          "end": 3.676
+        },
+        {
+          "text": "맞춘",
+          "start": 3.676,
+          "end": 4.01
+        },
+        {
+          "text": "구매력",
+          "start": 4.01,
+          "end": 4.511
+        },
+        {
+          "text": "기준으로",
+          "start": 4.511,
+          "end": 5.179
+        },
+        {
+          "text": "보면,",
+          "start": 5.179,
+          "end": 5.681
+        },
+        {
+          "text": "2022년",
+          "start": 5.681,
+          "end": 6.516
+        },
+        {
+          "text": "유럽연합은",
+          "start": 6.516,
+          "end": 7.351
+        },
+        {
+          "text": "미국보다",
+          "start": 7.351,
+          "end": 8.02
+        },
+        {
+          "text": "약",
+          "start": 8.02,
+          "end": 8.187
+        },
+        {
+          "text": "4퍼센트",
+          "start": 8.187,
+          "end": 8.855
+        },
+        {
+          "text": "작을",
+          "start": 8.855,
+          "end": 9.189
+        },
+        {
+          "text": "뿐이라는",
+          "start": 9.189,
+          "end": 9.858
+        },
+        {
+          "text": "분석입니다.",
+          "start": 9.858,
+          "end": 10.86
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 2331,
+      "dur": 304,
+      "media": {
+        "type": "footage",
+        "src": "footage/paris.mp4",
+        "motion": "zoom_in"
+      },
+      "audio": "audio/10.wav",
+      "narration": "그래서 유럽이 갑자기 가난해졌다고 단정할 수는 없습니다. 하지만 성장 속도가 미국에 뒤처지고 있다는 점은 여러 지표가 함께 가리킵니다.",
+      "words": [
+        {
+          "text": "그래서",
+          "start": 0.0,
+          "end": 0.486
+        },
+        {
+          "text": "유럽이",
+          "start": 0.486,
+          "end": 0.971
+        },
+        {
+          "text": "갑자기",
+          "start": 0.971,
+          "end": 1.457
+        },
+        {
+          "text": "가난해졌다고",
+          "start": 1.457,
+          "end": 2.428
+        },
+        {
+          "text": "단정할",
+          "start": 2.428,
+          "end": 2.914
+        },
+        {
+          "text": "수는",
+          "start": 2.914,
+          "end": 3.238
+        },
+        {
+          "text": "없습니다.",
+          "start": 3.238,
+          "end": 4.047
+        },
+        {
+          "text": "하지만",
+          "start": 4.047,
+          "end": 4.533
+        },
+        {
+          "text": "성장",
+          "start": 4.533,
+          "end": 4.857
+        },
+        {
+          "text": "속도가",
+          "start": 4.857,
+          "end": 5.343
+        },
+        {
+          "text": "미국에",
+          "start": 5.343,
+          "end": 5.828
+        },
+        {
+          "text": "뒤처지고",
+          "start": 5.828,
+          "end": 6.476
+        },
+        {
+          "text": "있다는",
+          "start": 6.476,
+          "end": 6.962
+        },
+        {
+          "text": "점은",
+          "start": 6.962,
+          "end": 7.285
+        },
+        {
+          "text": "여러",
+          "start": 7.285,
+          "end": 7.609
+        },
+        {
+          "text": "지표가",
+          "start": 7.609,
+          "end": 8.095
+        },
+        {
+          "text": "함께",
+          "start": 8.095,
+          "end": 8.419
+        },
+        {
+          "text": "가리킵니다.",
+          "start": 8.419,
+          "end": 9.39
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 11,
+      "start": 2635,
+      "dur": 190,
+      "media": {
+        "type": "motion",
+        "src": "media/11_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/11.wav",
+      "narration": "성장 속도의 차이는 어디서 날까요. 드라기 보고서가 짚은 첫 번째 답은 기술입니다.",
+      "words": [
+        {
+          "text": "성장",
+          "start": 0.0,
+          "end": 0.327
+        },
+        {
+          "text": "속도의",
+          "start": 0.327,
+          "end": 0.819
+        },
+        {
+          "text": "차이는",
+          "start": 0.819,
+          "end": 1.31
+        },
+        {
+          "text": "어디서",
+          "start": 1.31,
+          "end": 1.801
+        },
+        {
+          "text": "날까요.",
+          "start": 1.801,
+          "end": 2.456
+        },
+        {
+          "text": "드라기",
+          "start": 2.456,
+          "end": 2.947
+        },
+        {
+          "text": "보고서가",
+          "start": 2.947,
+          "end": 3.602
+        },
+        {
+          "text": "짚은",
+          "start": 3.602,
+          "end": 3.929
+        },
+        {
+          "text": "첫",
+          "start": 3.929,
+          "end": 4.093
+        },
+        {
+          "text": "번째",
+          "start": 4.093,
+          "end": 4.42
+        },
+        {
+          "text": "답은",
+          "start": 4.42,
+          "end": 4.748
+        },
+        {
+          "text": "기술입니다.",
+          "start": 4.748,
+          "end": 5.73
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.34,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.66,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 2825,
+      "dur": 166,
+      "media": {
+        "type": "motion",
+        "src": "media/12_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/12.wav",
+      "narration": "보고서에 따르면 세계 50대 기술 기업 가운데 유럽 기업은 네 곳뿐입니다.",
+      "words": [
+        {
+          "text": "보고서에",
+          "start": 0.0,
+          "end": 0.623
+        },
+        {
+          "text": "따르면",
+          "start": 0.623,
+          "end": 1.091
+        },
+        {
+          "text": "세계",
+          "start": 1.091,
+          "end": 1.402
+        },
+        {
+          "text": "50대",
+          "start": 1.402,
+          "end": 1.87
+        },
+        {
+          "text": "기술",
+          "start": 1.87,
+          "end": 2.181
+        },
+        {
+          "text": "기업",
+          "start": 2.181,
+          "end": 2.493
+        },
+        {
+          "text": "가운데",
+          "start": 2.493,
+          "end": 2.96
+        },
+        {
+          "text": "유럽",
+          "start": 2.96,
+          "end": 3.272
+        },
+        {
+          "text": "기업은",
+          "start": 3.272,
+          "end": 3.739
+        },
+        {
+          "text": "네",
+          "start": 3.739,
+          "end": 3.895
+        },
+        {
+          "text": "곳뿐입니다.",
+          "start": 3.895,
+          "end": 4.83
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 13,
+      "start": 2991,
+      "dur": 185,
+      "media": {
+        "type": "motion",
+        "src": "media/13_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/13.wav",
+      "narration": "새로운 산업에서 큰 기업이 나오지 않으니, 생산성이 오르는 속도도 미국보다 느립니다.",
+      "words": [
+        {
+          "text": "새로운",
+          "start": 0.0,
+          "end": 0.438
+        },
+        {
+          "text": "산업에서",
+          "start": 0.438,
+          "end": 1.022
+        },
+        {
+          "text": "큰",
+          "start": 1.022,
+          "end": 1.168
+        },
+        {
+          "text": "기업이",
+          "start": 1.168,
+          "end": 1.605
+        },
+        {
+          "text": "나오지",
+          "start": 1.605,
+          "end": 2.043
+        },
+        {
+          "text": "않으니,",
+          "start": 2.043,
+          "end": 2.627
+        },
+        {
+          "text": "생산성이",
+          "start": 2.627,
+          "end": 3.211
+        },
+        {
+          "text": "오르는",
+          "start": 3.211,
+          "end": 3.649
+        },
+        {
+          "text": "속도도",
+          "start": 3.649,
+          "end": 4.086
+        },
+        {
+          "text": "미국보다",
+          "start": 4.086,
+          "end": 4.67
+        },
+        {
+          "text": "느립니다.",
+          "start": 4.67,
+          "end": 5.4
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.4,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 3176,
+      "dur": 324,
+      "media": {
+        "type": "motion",
+        "src": "media/14_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/14.wav",
+      "narration": "두 번째 답은 에너지입니다. 보고서는 유럽 기업이 미국보다 전기는 2배에서 3배, 천연가스는 4배에서 5배 비싸게 쓰고 있다고 짚었습니다.",
+      "words": [
+        {
+          "text": "두",
+          "start": 0.0,
+          "end": 0.172
+        },
+        {
+          "text": "번째",
+          "start": 0.172,
+          "end": 0.517
+        },
+        {
+          "text": "답은",
+          "start": 0.517,
+          "end": 0.862
+        },
+        {
+          "text": "에너지입니다.",
+          "start": 0.862,
+          "end": 2.07
+        },
+        {
+          "text": "보고서는",
+          "start": 2.07,
+          "end": 2.76
+        },
+        {
+          "text": "유럽",
+          "start": 2.76,
+          "end": 3.105
+        },
+        {
+          "text": "기업이",
+          "start": 3.105,
+          "end": 3.622
+        },
+        {
+          "text": "미국보다",
+          "start": 3.622,
+          "end": 4.312
+        },
+        {
+          "text": "전기는",
+          "start": 4.312,
+          "end": 4.83
+        },
+        {
+          "text": "2배에서",
+          "start": 4.83,
+          "end": 5.52
+        },
+        {
+          "text": "3배,",
+          "start": 5.52,
+          "end": 6.037
+        },
+        {
+          "text": "천연가스는",
+          "start": 6.037,
+          "end": 6.9
+        },
+        {
+          "text": "4배에서",
+          "start": 6.9,
+          "end": 7.59
+        },
+        {
+          "text": "5배",
+          "start": 7.59,
+          "end": 7.935
+        },
+        {
+          "text": "비싸게",
+          "start": 7.935,
+          "end": 8.452
+        },
+        {
+          "text": "쓰고",
+          "start": 8.452,
+          "end": 8.797
+        },
+        {
+          "text": "있다고",
+          "start": 8.797,
+          "end": 9.315
+        },
+        {
+          "text": "짚었습니다.",
+          "start": 9.315,
+          "end": 10.35
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 15,
+      "start": 3500,
+      "dur": 180,
+      "media": {
+        "type": "footage",
+        "src": "footage/basf.mp4",
+        "motion": "zoom_in"
+      },
+      "audio": "audio/15.wav",
+      "narration": "공장을 돌리는 비용이 몇 배씩 차이 나면, 같은 물건을 만들어도 이기기 어렵습니다.",
+      "words": [
+        {
+          "text": "공장을",
+          "start": 0.0,
+          "end": 0.432
+        },
+        {
+          "text": "돌리는",
+          "start": 0.432,
+          "end": 0.864
+        },
+        {
+          "text": "비용이",
+          "start": 0.864,
+          "end": 1.296
+        },
+        {
+          "text": "몇",
+          "start": 1.296,
+          "end": 1.44
+        },
+        {
+          "text": "배씩",
+          "start": 1.44,
+          "end": 1.728
+        },
+        {
+          "text": "차이",
+          "start": 1.728,
+          "end": 2.016
+        },
+        {
+          "text": "나면,",
+          "start": 2.016,
+          "end": 2.448
+        },
+        {
+          "text": "같은",
+          "start": 2.448,
+          "end": 2.736
+        },
+        {
+          "text": "물건을",
+          "start": 2.736,
+          "end": 3.168
+        },
+        {
+          "text": "만들어도",
+          "start": 3.168,
+          "end": 3.744
+        },
+        {
+          "text": "이기기",
+          "start": 3.744,
+          "end": 4.176
+        },
+        {
+          "text": "어렵습니다.",
+          "start": 4.176,
+          "end": 5.04
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 16,
+      "start": 3680,
+      "dur": 96,
+      "media": {
+        "type": "motion",
+        "src": "media/16_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/16.wav",
+      "narration": "유럽의 부는 시대마다 다른 곳에서 왔습니다.",
+      "words": [
+        {
+          "text": "유럽의",
+          "start": 0.0,
+          "end": 0.426
+        },
+        {
+          "text": "부는",
+          "start": 0.426,
+          "end": 0.711
+        },
+        {
+          "text": "시대마다",
+          "start": 0.711,
+          "end": 1.279
+        },
+        {
+          "text": "다른",
+          "start": 1.279,
+          "end": 1.563
+        },
+        {
+          "text": "곳에서",
+          "start": 1.563,
+          "end": 1.989
+        },
+        {
+          "text": "왔습니다.",
+          "start": 1.989,
+          "end": 2.7
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.34,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.66,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.98,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 3776,
+      "dur": 397,
+      "media": {
+        "type": "motion",
+        "src": "media/17_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/17.wav",
+      "narration": "19세기와 20세기 초에는 식민지가 큰 몫을 했습니다. 대영제국은 전성기에 세계 인구의 약 4분의 1을 다스렸고, 네덜란드는 동인도 식민지에서 거둔 흑자로 국가 재정을 채웠습니다.",
+      "words": [
+        {
+          "text": "19세기와",
+          "start": 0.0,
+          "end": 0.798
+        },
+        {
+          "text": "20세기",
+          "start": 0.798,
+          "end": 1.437
+        },
+        {
+          "text": "초에는",
+          "start": 1.437,
+          "end": 1.915
+        },
+        {
+          "text": "식민지가",
+          "start": 1.915,
+          "end": 2.554
+        },
+        {
+          "text": "큰",
+          "start": 2.554,
+          "end": 2.713
+        },
+        {
+          "text": "몫을",
+          "start": 2.713,
+          "end": 3.033
+        },
+        {
+          "text": "했습니다.",
+          "start": 3.033,
+          "end": 3.831
+        },
+        {
+          "text": "대영제국은",
+          "start": 3.831,
+          "end": 4.629
+        },
+        {
+          "text": "전성기에",
+          "start": 4.629,
+          "end": 5.267
+        },
+        {
+          "text": "세계",
+          "start": 5.267,
+          "end": 5.587
+        },
+        {
+          "text": "인구의",
+          "start": 5.587,
+          "end": 6.065
+        },
+        {
+          "text": "약",
+          "start": 6.065,
+          "end": 6.225
+        },
+        {
+          "text": "4분의",
+          "start": 6.225,
+          "end": 6.704
+        },
+        {
+          "text": "1을",
+          "start": 6.704,
+          "end": 7.023
+        },
+        {
+          "text": "다스렸고,",
+          "start": 7.023,
+          "end": 7.821
+        },
+        {
+          "text": "네덜란드는",
+          "start": 7.821,
+          "end": 8.619
+        },
+        {
+          "text": "동인도",
+          "start": 8.619,
+          "end": 9.098
+        },
+        {
+          "text": "식민지에서",
+          "start": 9.098,
+          "end": 9.896
+        },
+        {
+          "text": "거둔",
+          "start": 9.896,
+          "end": 10.215
+        },
+        {
+          "text": "흑자로",
+          "start": 10.215,
+          "end": 10.694
+        },
+        {
+          "text": "국가",
+          "start": 10.694,
+          "end": 11.013
+        },
+        {
+          "text": "재정을",
+          "start": 11.013,
+          "end": 11.492
+        },
+        {
+          "text": "채웠습니다.",
+          "start": 11.492,
+          "end": 12.45
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.16,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.44,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.72,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 4173,
+      "dur": 154,
+      "media": {
+        "type": "motion",
+        "src": "media/18_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/18.wav",
+      "narration": "두 차례 세계대전으로 그 질서가 무너진 뒤에는 미국의 원조가 버팀목이 됐습니다.",
+      "words": [
+        {
+          "text": "두",
+          "start": 0.0,
+          "end": 0.148
+        },
+        {
+          "text": "차례",
+          "start": 0.148,
+          "end": 0.445
+        },
+        {
+          "text": "세계대전으로",
+          "start": 0.445,
+          "end": 1.334
+        },
+        {
+          "text": "그",
+          "start": 1.334,
+          "end": 1.482
+        },
+        {
+          "text": "질서가",
+          "start": 1.482,
+          "end": 1.927
+        },
+        {
+          "text": "무너진",
+          "start": 1.927,
+          "end": 2.372
+        },
+        {
+          "text": "뒤에는",
+          "start": 2.372,
+          "end": 2.816
+        },
+        {
+          "text": "미국의",
+          "start": 2.816,
+          "end": 3.261
+        },
+        {
+          "text": "원조가",
+          "start": 3.261,
+          "end": 3.706
+        },
+        {
+          "text": "버팀목이",
+          "start": 3.706,
+          "end": 4.299
+        },
+        {
+          "text": "됐습니다.",
+          "start": 4.299,
+          "end": 5.04
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.33,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 4327,
+      "dur": 250,
+      "media": {
+        "type": "motion",
+        "src": "media/19_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/19.wav",
+      "narration": "1948년부터 1952년까지 이어진 마셜플랜으로 미국은 서유럽에 약 133억 달러를 지원했습니다.",
+      "words": [
+        {
+          "text": "1948년부터",
+          "start": 0.0,
+          "end": 1.237
+        },
+        {
+          "text": "1952년까지",
+          "start": 1.237,
+          "end": 2.473
+        },
+        {
+          "text": "이어진",
+          "start": 2.473,
+          "end": 3.003
+        },
+        {
+          "text": "마셜플랜으로",
+          "start": 3.003,
+          "end": 4.063
+        },
+        {
+          "text": "미국은",
+          "start": 4.063,
+          "end": 4.593
+        },
+        {
+          "text": "서유럽에",
+          "start": 4.593,
+          "end": 5.3
+        },
+        {
+          "text": "약",
+          "start": 5.3,
+          "end": 5.477
+        },
+        {
+          "text": "133억",
+          "start": 5.477,
+          "end": 6.183
+        },
+        {
+          "text": "달러를",
+          "start": 6.183,
+          "end": 6.713
+        },
+        {
+          "text": "지원했습니다.",
+          "start": 6.713,
+          "end": 7.95
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/tick.mp3",
+          "at": 0.12,
+          "volume": 0.26,
+          "name": "tick"
+        },
+        {
+          "src": "sfx/ding.mp3",
+          "at": 1.22,
+          "volume": 0.38,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 4577,
+      "dur": 428,
+      "media": {
+        "type": "motion",
+        "src": "media/20_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/20.wav",
+      "narration": "그 위에서 유럽은 하나로 묶이기 시작합니다. 1950년 슈만 선언, 1957년 로마 조약, 1992년 마스트리흐트 조약, 그리고 단일 통화 유로까지 이어졌습니다.",
+      "words": [
+        {
+          "text": "그",
+          "start": 0.03,
+          "end": 0.221
+        },
+        {
+          "text": "위에서",
+          "start": 0.221,
+          "end": 0.792
+        },
+        {
+          "text": "유럽은",
+          "start": 0.792,
+          "end": 1.364
+        },
+        {
+          "text": "하나로",
+          "start": 1.364,
+          "end": 1.936
+        },
+        {
+          "text": "묶이기",
+          "start": 1.936,
+          "end": 2.507
+        },
+        {
+          "text": "시작합니다.",
+          "start": 2.507,
+          "end": 3.651
+        },
+        {
+          "text": "1950년",
+          "start": 3.651,
+          "end": 4.604
+        },
+        {
+          "text": "슈만",
+          "start": 4.604,
+          "end": 4.985
+        },
+        {
+          "text": "선언,",
+          "start": 4.985,
+          "end": 5.556
+        },
+        {
+          "text": "1957년",
+          "start": 5.556,
+          "end": 6.509
+        },
+        {
+          "text": "로마",
+          "start": 6.509,
+          "end": 6.89
+        },
+        {
+          "text": "조약,",
+          "start": 6.89,
+          "end": 7.462
+        },
+        {
+          "text": "1992년",
+          "start": 7.462,
+          "end": 8.415
+        },
+        {
+          "text": "마스트리흐트",
+          "start": 8.415,
+          "end": 9.558
+        },
+        {
+          "text": "조약,",
+          "start": 9.558,
+          "end": 10.13
+        },
+        {
+          "text": "그리고",
+          "start": 10.13,
+          "end": 10.702
+        },
+        {
+          "text": "단일",
+          "start": 10.702,
+          "end": 11.083
+        },
+        {
+          "text": "통화",
+          "start": 11.083,
+          "end": 11.464
+        },
+        {
+          "text": "유로까지",
+          "start": 11.464,
+          "end": 12.226
+        },
+        {
+          "text": "이어졌습니다.",
+          "start": 12.226,
+          "end": 13.56
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.16,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.44,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.72,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 1.0,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 5005,
+      "dur": 448,
+      "media": {
+        "type": "motion",
+        "src": "media/21_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/21.wav",
+      "narration": "1993년에는 상품과 사람, 돈과 서비스가 국경 없이 오가는 단일시장이 문을 열었습니다. 1999년에는 유로가 출범했고, 2002년부터는 유로 지폐와 동전이 실제로 쓰이기 시작했습니다.",
+      "words": [
+        {
+          "text": "1993년에는",
+          "start": 0.0,
+          "end": 1.202
+        },
+        {
+          "text": "상품과",
+          "start": 1.202,
+          "end": 1.717
+        },
+        {
+          "text": "사람,",
+          "start": 1.717,
+          "end": 2.232
+        },
+        {
+          "text": "돈과",
+          "start": 2.232,
+          "end": 2.575
+        },
+        {
+          "text": "서비스가",
+          "start": 2.575,
+          "end": 3.262
+        },
+        {
+          "text": "국경",
+          "start": 3.262,
+          "end": 3.605
+        },
+        {
+          "text": "없이",
+          "start": 3.605,
+          "end": 3.949
+        },
+        {
+          "text": "오가는",
+          "start": 3.949,
+          "end": 4.464
+        },
+        {
+          "text": "단일시장이",
+          "start": 4.464,
+          "end": 5.322
+        },
+        {
+          "text": "문을",
+          "start": 5.322,
+          "end": 5.666
+        },
+        {
+          "text": "열었습니다.",
+          "start": 5.666,
+          "end": 6.696
+        },
+        {
+          "text": "1999년에는",
+          "start": 6.696,
+          "end": 7.898
+        },
+        {
+          "text": "유로가",
+          "start": 7.898,
+          "end": 8.413
+        },
+        {
+          "text": "출범했고,",
+          "start": 8.413,
+          "end": 9.271
+        },
+        {
+          "text": "2002년부터는",
+          "start": 9.271,
+          "end": 10.645
+        },
+        {
+          "text": "유로",
+          "start": 10.645,
+          "end": 10.988
+        },
+        {
+          "text": "지폐와",
+          "start": 10.988,
+          "end": 11.503
+        },
+        {
+          "text": "동전이",
+          "start": 11.503,
+          "end": 12.018
+        },
+        {
+          "text": "실제로",
+          "start": 12.018,
+          "end": 12.533
+        },
+        {
+          "text": "쓰이기",
+          "start": 12.533,
+          "end": 13.048
+        },
+        {
+          "text": "시작했습니다.",
+          "start": 13.048,
+          "end": 14.25
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.16,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.44,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.72,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 5453,
+      "dur": 229,
+      "media": {
+        "type": "footage",
+        "src": "footage/brussels.mp4",
+        "motion": "zoom_in"
+      },
+      "audio": "audio/22.wav",
+      "narration": "국경을 넘는 관세가 사라지고 하나의 거대한 시장이 생기면서, 유럽은 다시 부자 대륙의 자리를 되찾았습니다.",
+      "words": [
+        {
+          "text": "국경을",
+          "start": 0.0,
+          "end": 0.448
+        },
+        {
+          "text": "넘는",
+          "start": 0.448,
+          "end": 0.747
+        },
+        {
+          "text": "관세가",
+          "start": 0.747,
+          "end": 1.195
+        },
+        {
+          "text": "사라지고",
+          "start": 1.195,
+          "end": 1.792
+        },
+        {
+          "text": "하나의",
+          "start": 1.792,
+          "end": 2.24
+        },
+        {
+          "text": "거대한",
+          "start": 2.24,
+          "end": 2.688
+        },
+        {
+          "text": "시장이",
+          "start": 2.688,
+          "end": 3.136
+        },
+        {
+          "text": "생기면서,",
+          "start": 3.136,
+          "end": 3.883
+        },
+        {
+          "text": "유럽은",
+          "start": 3.883,
+          "end": 4.331
+        },
+        {
+          "text": "다시",
+          "start": 4.331,
+          "end": 4.63
+        },
+        {
+          "text": "부자",
+          "start": 4.63,
+          "end": 4.928
+        },
+        {
+          "text": "대륙의",
+          "start": 4.928,
+          "end": 5.377
+        },
+        {
+          "text": "자리를",
+          "start": 5.377,
+          "end": 5.825
+        },
+        {
+          "text": "되찾았습니다.",
+          "start": 5.825,
+          "end": 6.87
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 23,
+      "start": 5682,
+      "dur": 256,
+      "media": {
+        "type": "motion",
+        "src": "media/23_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/23.wav",
+      "narration": "하지만 하나의 통화에는 대가도 있었습니다. 2008년 세계 금융위기 뒤, 유럽에는 나라 빚 위기가 번졌습니다.",
+      "words": [
+        {
+          "text": "하지만",
+          "start": 0.0,
+          "end": 0.495
+        },
+        {
+          "text": "하나의",
+          "start": 0.495,
+          "end": 0.99
+        },
+        {
+          "text": "통화에는",
+          "start": 0.99,
+          "end": 1.65
+        },
+        {
+          "text": "대가도",
+          "start": 1.65,
+          "end": 2.145
+        },
+        {
+          "text": "있었습니다.",
+          "start": 2.145,
+          "end": 3.135
+        },
+        {
+          "text": "2008년",
+          "start": 3.135,
+          "end": 3.96
+        },
+        {
+          "text": "세계",
+          "start": 3.96,
+          "end": 4.29
+        },
+        {
+          "text": "금융위기",
+          "start": 4.29,
+          "end": 4.95
+        },
+        {
+          "text": "뒤,",
+          "start": 4.95,
+          "end": 5.28
+        },
+        {
+          "text": "유럽에는",
+          "start": 5.28,
+          "end": 5.94
+        },
+        {
+          "text": "나라",
+          "start": 5.94,
+          "end": 6.27
+        },
+        {
+          "text": "빚",
+          "start": 6.27,
+          "end": 6.435
+        },
+        {
+          "text": "위기가",
+          "start": 6.435,
+          "end": 6.93
+        },
+        {
+          "text": "번졌습니다.",
+          "start": 6.93,
+          "end": 7.92
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.47,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 5938,
+      "dur": 268,
+      "media": {
+        "type": "motion",
+        "src": "media/24_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/24.wav",
+      "narration": "2010년 그리스가 처음으로 구제금융을 받았고, 아일랜드와 포르투갈, 스페인, 키프로스가 차례로 지원을 받았습니다.",
+      "words": [
+        {
+          "text": "2010년",
+          "start": 0.0,
+          "end": 0.77
+        },
+        {
+          "text": "그리스가",
+          "start": 0.77,
+          "end": 1.386
+        },
+        {
+          "text": "처음으로",
+          "start": 1.386,
+          "end": 2.002
+        },
+        {
+          "text": "구제금융을",
+          "start": 2.002,
+          "end": 2.771
+        },
+        {
+          "text": "받았고,",
+          "start": 2.771,
+          "end": 3.387
+        },
+        {
+          "text": "아일랜드와",
+          "start": 3.387,
+          "end": 4.157
+        },
+        {
+          "text": "포르투갈,",
+          "start": 4.157,
+          "end": 4.927
+        },
+        {
+          "text": "스페인,",
+          "start": 4.927,
+          "end": 5.543
+        },
+        {
+          "text": "키프로스가",
+          "start": 5.543,
+          "end": 6.312
+        },
+        {
+          "text": "차례로",
+          "start": 6.312,
+          "end": 6.774
+        },
+        {
+          "text": "지원을",
+          "start": 6.774,
+          "end": 7.236
+        },
+        {
+          "text": "받았습니다.",
+          "start": 7.236,
+          "end": 8.16
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.16,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.44,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.72,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 1.0,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 6206,
+      "dur": 274,
+      "media": {
+        "type": "motion",
+        "src": "media/25_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/25.wav",
+      "narration": "2012년 7월, 당시 유럽중앙은행 총재였던 드라기가 유로를 지키기 위해 무엇이든 하겠다고 말하고 나서야 불길이 잡혔습니다.",
+      "words": [
+        {
+          "text": "2012년",
+          "start": 0.0,
+          "end": 0.775
+        },
+        {
+          "text": "7월,",
+          "start": 0.775,
+          "end": 1.239
+        },
+        {
+          "text": "당시",
+          "start": 1.239,
+          "end": 1.549
+        },
+        {
+          "text": "유럽중앙은행",
+          "start": 1.549,
+          "end": 2.479
+        },
+        {
+          "text": "총재였던",
+          "start": 2.479,
+          "end": 3.098
+        },
+        {
+          "text": "드라기가",
+          "start": 3.098,
+          "end": 3.718
+        },
+        {
+          "text": "유로를",
+          "start": 3.718,
+          "end": 4.183
+        },
+        {
+          "text": "지키기",
+          "start": 4.183,
+          "end": 4.647
+        },
+        {
+          "text": "위해",
+          "start": 4.647,
+          "end": 4.957
+        },
+        {
+          "text": "무엇이든",
+          "start": 4.957,
+          "end": 5.577
+        },
+        {
+          "text": "하겠다고",
+          "start": 5.577,
+          "end": 6.196
+        },
+        {
+          "text": "말하고",
+          "start": 6.196,
+          "end": 6.661
+        },
+        {
+          "text": "나서야",
+          "start": 6.661,
+          "end": 7.126
+        },
+        {
+          "text": "불길이",
+          "start": 7.126,
+          "end": 7.591
+        },
+        {
+          "text": "잡혔습니다.",
+          "start": 7.591,
+          "end": 8.52
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/type.mp3",
+          "at": 0.16,
+          "volume": 0.26,
+          "name": "type"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 6480,
+      "dur": 300,
+      "media": {
+        "type": "motion",
+        "src": "media/26_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/26.wav",
+      "narration": "이 위기를 수습하는 동안 유럽은 허리띠를 졸라맸고, 미국보다 회복이 더뎠습니다. 2008년 이후 격차가 벌어진 이유로 자주 꼽히는 대목입니다.",
+      "words": [
+        {
+          "text": "이",
+          "start": 0.0,
+          "end": 0.151
+        },
+        {
+          "text": "위기를",
+          "start": 0.151,
+          "end": 0.604
+        },
+        {
+          "text": "수습하는",
+          "start": 0.604,
+          "end": 1.208
+        },
+        {
+          "text": "동안",
+          "start": 1.208,
+          "end": 1.51
+        },
+        {
+          "text": "유럽은",
+          "start": 1.51,
+          "end": 1.963
+        },
+        {
+          "text": "허리띠를",
+          "start": 1.963,
+          "end": 2.566
+        },
+        {
+          "text": "졸라맸고,",
+          "start": 2.566,
+          "end": 3.321
+        },
+        {
+          "text": "미국보다",
+          "start": 3.321,
+          "end": 3.925
+        },
+        {
+          "text": "회복이",
+          "start": 3.925,
+          "end": 4.378
+        },
+        {
+          "text": "더뎠습니다.",
+          "start": 4.378,
+          "end": 5.284
+        },
+        {
+          "text": "2008년",
+          "start": 5.284,
+          "end": 6.039
+        },
+        {
+          "text": "이후",
+          "start": 6.039,
+          "end": 6.341
+        },
+        {
+          "text": "격차가",
+          "start": 6.341,
+          "end": 6.794
+        },
+        {
+          "text": "벌어진",
+          "start": 6.794,
+          "end": 7.246
+        },
+        {
+          "text": "이유로",
+          "start": 7.246,
+          "end": 7.699
+        },
+        {
+          "text": "자주",
+          "start": 7.699,
+          "end": 8.001
+        },
+        {
+          "text": "꼽히는",
+          "start": 8.001,
+          "end": 8.454
+        },
+        {
+          "text": "대목입니다.",
+          "start": 8.454,
+          "end": 9.36
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 6780,
+      "dur": 170,
+      "media": {
+        "type": "motion",
+        "src": "media/27_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/27.wav",
+      "narration": "그리고 2000년대 들어 유럽, 특히 독일은 새로운 성장 공식을 찾았습니다.",
+      "words": [
+        {
+          "text": "그리고",
+          "start": 0.0,
+          "end": 0.458
+        },
+        {
+          "text": "2000년대",
+          "start": 0.458,
+          "end": 1.375
+        },
+        {
+          "text": "들어",
+          "start": 1.375,
+          "end": 1.68
+        },
+        {
+          "text": "유럽,",
+          "start": 1.68,
+          "end": 2.138
+        },
+        {
+          "text": "특히",
+          "start": 2.138,
+          "end": 2.444
+        },
+        {
+          "text": "독일은",
+          "start": 2.444,
+          "end": 2.902
+        },
+        {
+          "text": "새로운",
+          "start": 2.902,
+          "end": 3.36
+        },
+        {
+          "text": "성장",
+          "start": 3.36,
+          "end": 3.665
+        },
+        {
+          "text": "공식을",
+          "start": 3.665,
+          "end": 4.124
+        },
+        {
+          "text": "찾았습니다.",
+          "start": 4.124,
+          "end": 5.04
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.34,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.66,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.98,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 6950,
+      "dur": 219,
+      "media": {
+        "type": "motion",
+        "src": "media/28_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/28.wav",
+      "narration": "러시아에서 들여오는 값싼 가스로 공장을 돌리고, 빠르게 커지는 중국 시장에 자동차와 기계를 파는 방식입니다.",
+      "words": [
+        {
+          "text": "러시아에서",
+          "start": 0.03,
+          "end": 0.761
+        },
+        {
+          "text": "들여오는",
+          "start": 0.761,
+          "end": 1.346
+        },
+        {
+          "text": "값싼",
+          "start": 1.346,
+          "end": 1.638
+        },
+        {
+          "text": "가스로",
+          "start": 1.638,
+          "end": 2.076
+        },
+        {
+          "text": "공장을",
+          "start": 2.076,
+          "end": 2.515
+        },
+        {
+          "text": "돌리고,",
+          "start": 2.515,
+          "end": 3.1
+        },
+        {
+          "text": "빠르게",
+          "start": 3.1,
+          "end": 3.538
+        },
+        {
+          "text": "커지는",
+          "start": 3.538,
+          "end": 3.977
+        },
+        {
+          "text": "중국",
+          "start": 3.977,
+          "end": 4.269
+        },
+        {
+          "text": "시장에",
+          "start": 4.269,
+          "end": 4.707
+        },
+        {
+          "text": "자동차와",
+          "start": 4.707,
+          "end": 5.292
+        },
+        {
+          "text": "기계를",
+          "start": 5.292,
+          "end": 5.731
+        },
+        {
+          "text": "파는",
+          "start": 5.731,
+          "end": 6.023
+        },
+        {
+          "text": "방식입니다.",
+          "start": 6.023,
+          "end": 6.9
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 7169,
+      "dur": 236,
+      "media": {
+        "type": "motion",
+        "src": "media/29_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/29.wav",
+      "narration": "2021년 독일이 쓴 가스의 절반 이상을 러시아 가스프롬이 공급했다는 분석이 있을 만큼, 의존도는 컸습니다.",
+      "words": [
+        {
+          "text": "2021년",
+          "start": 0.0,
+          "end": 0.766
+        },
+        {
+          "text": "독일이",
+          "start": 0.766,
+          "end": 1.226
+        },
+        {
+          "text": "쓴",
+          "start": 1.226,
+          "end": 1.379
+        },
+        {
+          "text": "가스의",
+          "start": 1.379,
+          "end": 1.838
+        },
+        {
+          "text": "절반",
+          "start": 1.838,
+          "end": 2.145
+        },
+        {
+          "text": "이상을",
+          "start": 2.145,
+          "end": 2.604
+        },
+        {
+          "text": "러시아",
+          "start": 2.604,
+          "end": 3.064
+        },
+        {
+          "text": "가스프롬이",
+          "start": 3.064,
+          "end": 3.83
+        },
+        {
+          "text": "공급했다는",
+          "start": 3.83,
+          "end": 4.596
+        },
+        {
+          "text": "분석이",
+          "start": 4.596,
+          "end": 5.055
+        },
+        {
+          "text": "있을",
+          "start": 5.055,
+          "end": 5.362
+        },
+        {
+          "text": "만큼,",
+          "start": 5.362,
+          "end": 5.821
+        },
+        {
+          "text": "의존도는",
+          "start": 5.821,
+          "end": 6.434
+        },
+        {
+          "text": "컸습니다.",
+          "start": 6.434,
+          "end": 7.2
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 30,
+      "start": 7405,
+      "dur": 220,
+      "media": {
+        "type": "motion",
+        "src": "media/30_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/30.wav",
+      "narration": "세계 최대 화학기업 가운데 하나인 바스프의 루트비히스하펜 공장도 이 값싼 가스 위에서 돌아갔습니다.",
+      "words": [
+        {
+          "text": "세계",
+          "start": 0.0,
+          "end": 0.308
+        },
+        {
+          "text": "최대",
+          "start": 0.308,
+          "end": 0.617
+        },
+        {
+          "text": "화학기업",
+          "start": 0.617,
+          "end": 1.233
+        },
+        {
+          "text": "가운데",
+          "start": 1.233,
+          "end": 1.696
+        },
+        {
+          "text": "하나인",
+          "start": 1.696,
+          "end": 2.159
+        },
+        {
+          "text": "바스프의",
+          "start": 2.159,
+          "end": 2.775
+        },
+        {
+          "text": "루트비히스하펜",
+          "start": 2.775,
+          "end": 3.855
+        },
+        {
+          "text": "공장도",
+          "start": 3.855,
+          "end": 4.317
+        },
+        {
+          "text": "이",
+          "start": 4.317,
+          "end": 4.471
+        },
+        {
+          "text": "값싼",
+          "start": 4.471,
+          "end": 4.78
+        },
+        {
+          "text": "가스",
+          "start": 4.78,
+          "end": 5.088
+        },
+        {
+          "text": "위에서",
+          "start": 5.088,
+          "end": 5.551
+        },
+        {
+          "text": "돌아갔습니다.",
+          "start": 5.551,
+          "end": 6.63
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.47,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 7625,
+      "dur": 212,
+      "media": {
+        "type": "footage",
+        "src": "footage/carship.mp4",
+        "motion": "zoom_in"
+      },
+      "audio": "audio/31.wav",
+      "narration": "이 공식은 오랫동안 잘 작동했습니다. 문제는 두 기둥이 거의 동시에 흔들렸다는 겁니다.",
+      "words": [
+        {
+          "text": "이",
+          "start": 0.0,
+          "end": 0.174
+        },
+        {
+          "text": "공식은",
+          "start": 0.174,
+          "end": 0.697
+        },
+        {
+          "text": "오랫동안",
+          "start": 0.697,
+          "end": 1.395
+        },
+        {
+          "text": "잘",
+          "start": 1.395,
+          "end": 1.569
+        },
+        {
+          "text": "작동했습니다.",
+          "start": 1.569,
+          "end": 2.789
+        },
+        {
+          "text": "문제는",
+          "start": 2.789,
+          "end": 3.312
+        },
+        {
+          "text": "두",
+          "start": 3.312,
+          "end": 3.486
+        },
+        {
+          "text": "기둥이",
+          "start": 3.486,
+          "end": 4.009
+        },
+        {
+          "text": "거의",
+          "start": 4.009,
+          "end": 4.358
+        },
+        {
+          "text": "동시에",
+          "start": 4.358,
+          "end": 4.881
+        },
+        {
+          "text": "흔들렸다는",
+          "start": 4.881,
+          "end": 5.753
+        },
+        {
+          "text": "겁니다.",
+          "start": 5.753,
+          "end": 6.45
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 32,
+      "start": 7837,
+      "dur": 84,
+      "media": {
+        "type": "motion",
+        "src": "media/32_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/32.wav",
+      "narration": "첫 번째 기둥, 에너지부터 무너졌습니다.",
+      "words": [
+        {
+          "text": "첫",
+          "start": 0.0,
+          "end": 0.152
+        },
+        {
+          "text": "번째",
+          "start": 0.152,
+          "end": 0.455
+        },
+        {
+          "text": "기둥,",
+          "start": 0.455,
+          "end": 0.91
+        },
+        {
+          "text": "에너지부터",
+          "start": 0.91,
+          "end": 1.668
+        },
+        {
+          "text": "무너졌습니다.",
+          "start": 1.668,
+          "end": 2.73
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.34,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.66,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.98,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 7921,
+      "dur": 246,
+      "media": {
+        "type": "motion",
+        "src": "media/33_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/33.wav",
+      "narration": "2022년 러시아의 우크라이나 침공 이후, 독일은 그해 9월 러시아 파이프라인 가스 공급을 모두 잃었습니다.",
+      "words": [
+        {
+          "text": "2022년",
+          "start": 0.0,
+          "end": 0.801
+        },
+        {
+          "text": "러시아의",
+          "start": 0.801,
+          "end": 1.442
+        },
+        {
+          "text": "우크라이나",
+          "start": 1.442,
+          "end": 2.243
+        },
+        {
+          "text": "침공",
+          "start": 2.243,
+          "end": 2.563
+        },
+        {
+          "text": "이후,",
+          "start": 2.563,
+          "end": 3.044
+        },
+        {
+          "text": "독일은",
+          "start": 3.044,
+          "end": 3.525
+        },
+        {
+          "text": "그해",
+          "start": 3.525,
+          "end": 3.845
+        },
+        {
+          "text": "9월",
+          "start": 3.845,
+          "end": 4.166
+        },
+        {
+          "text": "러시아",
+          "start": 4.166,
+          "end": 4.646
+        },
+        {
+          "text": "파이프라인",
+          "start": 4.646,
+          "end": 5.447
+        },
+        {
+          "text": "가스",
+          "start": 5.447,
+          "end": 5.768
+        },
+        {
+          "text": "공급을",
+          "start": 5.768,
+          "end": 6.248
+        },
+        {
+          "text": "모두",
+          "start": 6.248,
+          "end": 6.569
+        },
+        {
+          "text": "잃었습니다.",
+          "start": 6.569,
+          "end": 7.53
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.33,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 8167,
+      "dur": 200,
+      "media": {
+        "type": "motion",
+        "src": "media/34_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/34.wav",
+      "narration": "같은 달 발트해 해저의 노르트스트림 가스관에서는 잇따른 폭발로 큰 누출이 일어났습니다.",
+      "words": [
+        {
+          "text": "같은",
+          "start": 0.124,
+          "end": 0.427
+        },
+        {
+          "text": "달",
+          "start": 0.427,
+          "end": 0.579
+        },
+        {
+          "text": "발트해",
+          "start": 0.579,
+          "end": 1.033
+        },
+        {
+          "text": "해저의",
+          "start": 1.033,
+          "end": 1.487
+        },
+        {
+          "text": "노르트스트림",
+          "start": 1.487,
+          "end": 2.396
+        },
+        {
+          "text": "가스관에서는",
+          "start": 2.396,
+          "end": 3.305
+        },
+        {
+          "text": "잇따른",
+          "start": 3.305,
+          "end": 3.759
+        },
+        {
+          "text": "폭발로",
+          "start": 3.759,
+          "end": 4.214
+        },
+        {
+          "text": "큰",
+          "start": 4.214,
+          "end": 4.365
+        },
+        {
+          "text": "누출이",
+          "start": 4.365,
+          "end": 4.82
+        },
+        {
+          "text": "일어났습니다.",
+          "start": 4.82,
+          "end": 5.88
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 35,
+      "start": 8367,
+      "dur": 342,
+      "media": {
+        "type": "motion",
+        "src": "media/35_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/35.wav",
+      "narration": "독일은 급하게 대안을 찾았습니다. 2022년 12월, 1년이 채 안 걸려 북해 연안 빌헬름스하펜에 첫 액화천연가스 수입 터미널을 열었습니다.",
+      "words": [
+        {
+          "text": "독일은",
+          "start": 0.0,
+          "end": 0.522
+        },
+        {
+          "text": "급하게",
+          "start": 0.522,
+          "end": 1.045
+        },
+        {
+          "text": "대안을",
+          "start": 1.045,
+          "end": 1.567
+        },
+        {
+          "text": "찾았습니다.",
+          "start": 1.567,
+          "end": 2.611
+        },
+        {
+          "text": "2022년",
+          "start": 2.611,
+          "end": 3.482
+        },
+        {
+          "text": "12월,",
+          "start": 3.482,
+          "end": 4.178
+        },
+        {
+          "text": "1년이",
+          "start": 4.178,
+          "end": 4.701
+        },
+        {
+          "text": "채",
+          "start": 4.701,
+          "end": 4.875
+        },
+        {
+          "text": "안",
+          "start": 4.875,
+          "end": 5.049
+        },
+        {
+          "text": "걸려",
+          "start": 5.049,
+          "end": 5.397
+        },
+        {
+          "text": "북해",
+          "start": 5.397,
+          "end": 5.745
+        },
+        {
+          "text": "연안",
+          "start": 5.745,
+          "end": 6.093
+        },
+        {
+          "text": "빌헬름스하펜에",
+          "start": 6.093,
+          "end": 7.312
+        },
+        {
+          "text": "첫",
+          "start": 7.312,
+          "end": 7.486
+        },
+        {
+          "text": "액화천연가스",
+          "start": 7.486,
+          "end": 8.531
+        },
+        {
+          "text": "수입",
+          "start": 8.531,
+          "end": 8.879
+        },
+        {
+          "text": "터미널을",
+          "start": 8.879,
+          "end": 9.575
+        },
+        {
+          "text": "열었습니다.",
+          "start": 9.575,
+          "end": 10.62
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.47,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 8709,
+      "dur": 270,
+      "media": {
+        "type": "motion",
+        "src": "media/36_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/36.wav",
+      "narration": "하지만 배로 실어 오는 액화가스는 파이프라인 가스보다 비쌉니다. 공장들이 느끼는 에너지값 부담은 쉽게 내려가지 않았습니다.",
+      "words": [
+        {
+          "text": "하지만",
+          "start": 0.0,
+          "end": 0.455
+        },
+        {
+          "text": "배로",
+          "start": 0.455,
+          "end": 0.758
+        },
+        {
+          "text": "실어",
+          "start": 0.758,
+          "end": 1.062
+        },
+        {
+          "text": "오는",
+          "start": 1.062,
+          "end": 1.365
+        },
+        {
+          "text": "액화가스는",
+          "start": 1.365,
+          "end": 2.123
+        },
+        {
+          "text": "파이프라인",
+          "start": 2.123,
+          "end": 2.882
+        },
+        {
+          "text": "가스보다",
+          "start": 2.882,
+          "end": 3.488
+        },
+        {
+          "text": "비쌉니다.",
+          "start": 3.488,
+          "end": 4.247
+        },
+        {
+          "text": "공장들이",
+          "start": 4.247,
+          "end": 4.853
+        },
+        {
+          "text": "느끼는",
+          "start": 4.853,
+          "end": 5.308
+        },
+        {
+          "text": "에너지값",
+          "start": 5.308,
+          "end": 5.915
+        },
+        {
+          "text": "부담은",
+          "start": 5.915,
+          "end": 6.37
+        },
+        {
+          "text": "쉽게",
+          "start": 6.37,
+          "end": 6.673
+        },
+        {
+          "text": "내려가지",
+          "start": 6.673,
+          "end": 7.28
+        },
+        {
+          "text": "않았습니다.",
+          "start": 7.28,
+          "end": 8.19
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 8979,
+      "dur": 178,
+      "media": {
+        "type": "motion",
+        "src": "media/37_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/37.wav",
+      "narration": "에너지값이 뛰자 바스프는 독일 공장의 암모니아 생산 설비 일부를 닫기로 했습니다.",
+      "words": [
+        {
+          "text": "에너지값이",
+          "start": 0.03,
+          "end": 0.78
+        },
+        {
+          "text": "뛰자",
+          "start": 0.78,
+          "end": 1.08
+        },
+        {
+          "text": "바스프는",
+          "start": 1.08,
+          "end": 1.68
+        },
+        {
+          "text": "독일",
+          "start": 1.68,
+          "end": 1.98
+        },
+        {
+          "text": "공장의",
+          "start": 1.98,
+          "end": 2.43
+        },
+        {
+          "text": "암모니아",
+          "start": 2.43,
+          "end": 3.03
+        },
+        {
+          "text": "생산",
+          "start": 3.03,
+          "end": 3.33
+        },
+        {
+          "text": "설비",
+          "start": 3.33,
+          "end": 3.63
+        },
+        {
+          "text": "일부를",
+          "start": 3.63,
+          "end": 4.08
+        },
+        {
+          "text": "닫기로",
+          "start": 4.08,
+          "end": 4.53
+        },
+        {
+          "text": "했습니다.",
+          "start": 4.53,
+          "end": 5.28
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 38,
+      "start": 9157,
+      "dur": 232,
+      "media": {
+        "type": "motion",
+        "src": "media/38_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/38.wav",
+      "narration": "여기에 독일은 2023년 4월 15일, 남아 있던 마지막 원자력발전소 세 곳의 가동을 멈췄습니다.",
+      "words": [
+        {
+          "text": "여기에",
+          "start": 0.0,
+          "end": 0.501
+        },
+        {
+          "text": "독일은",
+          "start": 0.501,
+          "end": 1.003
+        },
+        {
+          "text": "2023년",
+          "start": 1.003,
+          "end": 1.839
+        },
+        {
+          "text": "4월",
+          "start": 1.839,
+          "end": 2.173
+        },
+        {
+          "text": "15일,",
+          "start": 2.173,
+          "end": 2.841
+        },
+        {
+          "text": "남아",
+          "start": 2.841,
+          "end": 3.176
+        },
+        {
+          "text": "있던",
+          "start": 3.176,
+          "end": 3.51
+        },
+        {
+          "text": "마지막",
+          "start": 3.51,
+          "end": 4.011
+        },
+        {
+          "text": "원자력발전소",
+          "start": 4.011,
+          "end": 5.014
+        },
+        {
+          "text": "세",
+          "start": 5.014,
+          "end": 5.181
+        },
+        {
+          "text": "곳의",
+          "start": 5.181,
+          "end": 5.516
+        },
+        {
+          "text": "가동을",
+          "start": 5.516,
+          "end": 6.017
+        },
+        {
+          "text": "멈췄습니다.",
+          "start": 6.017,
+          "end": 7.02
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/tick.mp3",
+          "at": 0.12,
+          "volume": 0.26,
+          "name": "tick"
+        },
+        {
+          "src": "sfx/ding.mp3",
+          "at": 1.22,
+          "volume": 0.38,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 9389,
+      "dur": 356,
+      "media": {
+        "type": "motion",
+        "src": "media/39_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/39.wav",
+      "narration": "결과는 숫자로 나타났습니다. 독일 연방통계청 집계로 2023년 국내총생산은 0.3퍼센트, 2024년에는 0.2퍼센트 줄었습니다.",
+      "words": [
+        {
+          "text": "결과는",
+          "start": 0.0,
+          "end": 0.562
+        },
+        {
+          "text": "숫자로",
+          "start": 0.562,
+          "end": 1.125
+        },
+        {
+          "text": "나타났습니다.",
+          "start": 1.125,
+          "end": 2.438
+        },
+        {
+          "text": "독일",
+          "start": 2.438,
+          "end": 2.812
+        },
+        {
+          "text": "연방통계청",
+          "start": 2.812,
+          "end": 3.75
+        },
+        {
+          "text": "집계로",
+          "start": 3.75,
+          "end": 4.312
+        },
+        {
+          "text": "2023년",
+          "start": 4.312,
+          "end": 5.25
+        },
+        {
+          "text": "국내총생산은",
+          "start": 5.25,
+          "end": 6.375
+        },
+        {
+          "text": "0.3퍼센트,",
+          "start": 6.375,
+          "end": 7.688
+        },
+        {
+          "text": "2024년에는",
+          "start": 7.688,
+          "end": 9.0
+        },
+        {
+          "text": "0.2퍼센트",
+          "start": 9.0,
+          "end": 10.125
+        },
+        {
+          "text": "줄었습니다.",
+          "start": 10.125,
+          "end": 11.25
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 9745,
+      "dur": 121,
+      "media": {
+        "type": "motion",
+        "src": "media/40_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/40.wav",
+      "narration": "유럽 최대 경제가 두 해 연속 역성장한 겁니다.",
+      "words": [
+        {
+          "text": "유럽",
+          "start": 0.0,
+          "end": 0.344
+        },
+        {
+          "text": "최대",
+          "start": 0.344,
+          "end": 0.688
+        },
+        {
+          "text": "경제가",
+          "start": 0.688,
+          "end": 1.205
+        },
+        {
+          "text": "두",
+          "start": 1.205,
+          "end": 1.377
+        },
+        {
+          "text": "해",
+          "start": 1.377,
+          "end": 1.549
+        },
+        {
+          "text": "연속",
+          "start": 1.549,
+          "end": 1.893
+        },
+        {
+          "text": "역성장한",
+          "start": 1.893,
+          "end": 2.582
+        },
+        {
+          "text": "겁니다.",
+          "start": 2.582,
+          "end": 3.27
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.33,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 9866,
+      "dur": 260,
+      "media": {
+        "type": "motion",
+        "src": "media/41_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/41.wav",
+      "narration": "제조업 비중이 큰 나라일수록 에너지 충격은 더 아프게 다가왔습니다. 공장이 많은 독일이 유독 크게 흔들린 이유입니다.",
+      "words": [
+        {
+          "text": "제조업",
+          "start": 0.0,
+          "end": 0.477
+        },
+        {
+          "text": "비중이",
+          "start": 0.477,
+          "end": 0.954
+        },
+        {
+          "text": "큰",
+          "start": 0.954,
+          "end": 1.113
+        },
+        {
+          "text": "나라일수록",
+          "start": 1.113,
+          "end": 1.908
+        },
+        {
+          "text": "에너지",
+          "start": 1.908,
+          "end": 2.385
+        },
+        {
+          "text": "충격은",
+          "start": 2.385,
+          "end": 2.862
+        },
+        {
+          "text": "더",
+          "start": 2.862,
+          "end": 3.021
+        },
+        {
+          "text": "아프게",
+          "start": 3.021,
+          "end": 3.498
+        },
+        {
+          "text": "다가왔습니다.",
+          "start": 3.498,
+          "end": 4.611
+        },
+        {
+          "text": "공장이",
+          "start": 4.611,
+          "end": 5.088
+        },
+        {
+          "text": "많은",
+          "start": 5.088,
+          "end": 5.406
+        },
+        {
+          "text": "독일이",
+          "start": 5.406,
+          "end": 5.883
+        },
+        {
+          "text": "유독",
+          "start": 5.883,
+          "end": 6.201
+        },
+        {
+          "text": "크게",
+          "start": 6.201,
+          "end": 6.519
+        },
+        {
+          "text": "흔들린",
+          "start": 6.519,
+          "end": 6.996
+        },
+        {
+          "text": "이유입니다.",
+          "start": 6.996,
+          "end": 7.95
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 42,
+      "start": 10126,
+      "dur": 107,
+      "media": {
+        "type": "motion",
+        "src": "media/42_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/42.wav",
+      "narration": "두 번째 기둥, 중국 시장도 흔들렸습니다.",
+      "words": [
+        {
+          "text": "두",
+          "start": 0.0,
+          "end": 0.45
+        },
+        {
+          "text": "번째",
+          "start": 0.45,
+          "end": 0.87
+        },
+        {
+          "text": "기둥,",
+          "start": 1.14,
+          "end": 1.83
+        },
+        {
+          "text": "중국",
+          "start": 1.83,
+          "end": 1.976
+        },
+        {
+          "text": "시장도",
+          "start": 1.976,
+          "end": 2.4
+        },
+        {
+          "text": "흔들렸습니다.",
+          "start": 2.4,
+          "end": 2.91
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.34,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.66,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.98,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "start": 10233,
+      "dur": 204,
+      "media": {
+        "type": "motion",
+        "src": "media/43_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/43.wav",
+      "narration": "중국은 이제 독일 차를 사 주는 시장이 아니라, 전기차를 직접 만들어 세계에 파는 경쟁자가 됐습니다.",
+      "words": [
+        {
+          "text": "중국은",
+          "start": 0.0,
+          "end": 0.463
+        },
+        {
+          "text": "이제",
+          "start": 0.463,
+          "end": 0.771
+        },
+        {
+          "text": "독일",
+          "start": 0.771,
+          "end": 1.08
+        },
+        {
+          "text": "차를",
+          "start": 1.08,
+          "end": 1.389
+        },
+        {
+          "text": "사",
+          "start": 1.389,
+          "end": 1.543
+        },
+        {
+          "text": "주는",
+          "start": 1.543,
+          "end": 1.851
+        },
+        {
+          "text": "시장이",
+          "start": 1.851,
+          "end": 2.314
+        },
+        {
+          "text": "아니라,",
+          "start": 2.314,
+          "end": 2.931
+        },
+        {
+          "text": "전기차를",
+          "start": 2.931,
+          "end": 3.549
+        },
+        {
+          "text": "직접",
+          "start": 3.549,
+          "end": 3.857
+        },
+        {
+          "text": "만들어",
+          "start": 3.857,
+          "end": 4.32
+        },
+        {
+          "text": "세계에",
+          "start": 4.32,
+          "end": 4.783
+        },
+        {
+          "text": "파는",
+          "start": 4.783,
+          "end": 5.091
+        },
+        {
+          "text": "경쟁자가",
+          "start": 5.091,
+          "end": 5.709
+        },
+        {
+          "text": "됐습니다.",
+          "start": 5.709,
+          "end": 6.48
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "start": 10437,
+      "dur": 208,
+      "media": {
+        "type": "motion",
+        "src": "media/44_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/44.wav",
+      "narration": "독일 자동차 산업이 중국 경쟁사에 밀리고 있다는 분석은 독일 경제 부진의 이유로 자주 꼽힙니다.",
+      "words": [
+        {
+          "text": "독일",
+          "start": 0.0,
+          "end": 0.31
+        },
+        {
+          "text": "자동차",
+          "start": 0.31,
+          "end": 0.776
+        },
+        {
+          "text": "산업이",
+          "start": 0.776,
+          "end": 1.242
+        },
+        {
+          "text": "중국",
+          "start": 1.242,
+          "end": 1.552
+        },
+        {
+          "text": "경쟁사에",
+          "start": 1.552,
+          "end": 2.173
+        },
+        {
+          "text": "밀리고",
+          "start": 2.173,
+          "end": 2.639
+        },
+        {
+          "text": "있다는",
+          "start": 2.639,
+          "end": 3.105
+        },
+        {
+          "text": "분석은",
+          "start": 3.105,
+          "end": 3.571
+        },
+        {
+          "text": "독일",
+          "start": 3.571,
+          "end": 3.881
+        },
+        {
+          "text": "경제",
+          "start": 3.881,
+          "end": 4.192
+        },
+        {
+          "text": "부진의",
+          "start": 4.192,
+          "end": 4.657
+        },
+        {
+          "text": "이유로",
+          "start": 4.657,
+          "end": 5.123
+        },
+        {
+          "text": "자주",
+          "start": 5.123,
+          "end": 5.434
+        },
+        {
+          "text": "꼽힙니다.",
+          "start": 5.434,
+          "end": 6.21
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.33,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "start": 10645,
+      "dur": 260,
+      "media": {
+        "type": "motion",
+        "src": "media/45_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/45.wav",
+      "narration": "2024년 12월 폭스바겐은 노조와 2030년까지 독일에서 3만 5천 개가 넘는 일자리를 줄이기로 합의했습니다.",
+      "words": [
+        {
+          "text": "2024년",
+          "start": 0.0,
+          "end": 0.798
+        },
+        {
+          "text": "12월",
+          "start": 0.798,
+          "end": 1.277
+        },
+        {
+          "text": "폭스바겐은",
+          "start": 1.277,
+          "end": 2.075
+        },
+        {
+          "text": "노조와",
+          "start": 2.075,
+          "end": 2.554
+        },
+        {
+          "text": "2030년까지",
+          "start": 2.554,
+          "end": 3.671
+        },
+        {
+          "text": "독일에서",
+          "start": 3.671,
+          "end": 4.309
+        },
+        {
+          "text": "3만",
+          "start": 4.309,
+          "end": 4.628
+        },
+        {
+          "text": "5천",
+          "start": 4.628,
+          "end": 4.948
+        },
+        {
+          "text": "개가",
+          "start": 4.948,
+          "end": 5.267
+        },
+        {
+          "text": "넘는",
+          "start": 5.267,
+          "end": 5.586
+        },
+        {
+          "text": "일자리를",
+          "start": 5.586,
+          "end": 6.224
+        },
+        {
+          "text": "줄이기로",
+          "start": 6.224,
+          "end": 6.863
+        },
+        {
+          "text": "합의했습니다.",
+          "start": 6.863,
+          "end": 7.98
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/tick.mp3",
+          "at": 0.12,
+          "volume": 0.26,
+          "name": "tick"
+        },
+        {
+          "src": "sfx/ding.mp3",
+          "at": 1.22,
+          "volume": 0.38,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "start": 10905,
+      "dur": 246,
+      "media": {
+        "type": "motion",
+        "src": "media/46_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/46.wav",
+      "narration": "유럽연합은 2024년 10월, 중국산 전기차에 최고 35.3퍼센트의 상계관세를 추가로 매기기로 했습니다.",
+      "words": [
+        {
+          "text": "유럽연합은",
+          "start": 0.0,
+          "end": 0.803
+        },
+        {
+          "text": "2024년",
+          "start": 0.803,
+          "end": 1.606
+        },
+        {
+          "text": "10월,",
+          "start": 1.606,
+          "end": 2.249
+        },
+        {
+          "text": "중국산",
+          "start": 2.249,
+          "end": 2.731
+        },
+        {
+          "text": "전기차에",
+          "start": 2.731,
+          "end": 3.373
+        },
+        {
+          "text": "최고",
+          "start": 3.373,
+          "end": 3.694
+        },
+        {
+          "text": "35.3퍼센트의",
+          "start": 3.694,
+          "end": 4.979
+        },
+        {
+          "text": "상계관세를",
+          "start": 4.979,
+          "end": 5.782
+        },
+        {
+          "text": "추가로",
+          "start": 5.782,
+          "end": 6.264
+        },
+        {
+          "text": "매기기로",
+          "start": 6.264,
+          "end": 6.907
+        },
+        {
+          "text": "했습니다.",
+          "start": 6.907,
+          "end": 7.71
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/tick.mp3",
+          "at": 0.12,
+          "volume": 0.26,
+          "name": "tick"
+        },
+        {
+          "src": "sfx/ding.mp3",
+          "at": 1.22,
+          "volume": 0.38,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "start": 11151,
+      "dur": 240,
+      "media": {
+        "type": "motion",
+        "src": "media/47_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/47.wav",
+      "narration": "이 표결에서 독일은 반대표를 던졌습니다. 중국의 보복이 자국 자동차 산업으로 돌아올까 걱정했기 때문입니다.",
+      "words": [
+        {
+          "text": "이",
+          "start": 0.0,
+          "end": 0.154
+        },
+        {
+          "text": "표결에서",
+          "start": 0.154,
+          "end": 0.772
+        },
+        {
+          "text": "독일은",
+          "start": 0.772,
+          "end": 1.236
+        },
+        {
+          "text": "반대표를",
+          "start": 1.236,
+          "end": 1.854
+        },
+        {
+          "text": "던졌습니다.",
+          "start": 1.854,
+          "end": 2.78
+        },
+        {
+          "text": "중국의",
+          "start": 2.78,
+          "end": 3.244
+        },
+        {
+          "text": "보복이",
+          "start": 3.244,
+          "end": 3.707
+        },
+        {
+          "text": "자국",
+          "start": 3.707,
+          "end": 4.016
+        },
+        {
+          "text": "자동차",
+          "start": 4.016,
+          "end": 4.48
+        },
+        {
+          "text": "산업으로",
+          "start": 4.48,
+          "end": 5.097
+        },
+        {
+          "text": "돌아올까",
+          "start": 5.097,
+          "end": 5.715
+        },
+        {
+          "text": "걱정했기",
+          "start": 5.715,
+          "end": 6.333
+        },
+        {
+          "text": "때문입니다.",
+          "start": 6.333,
+          "end": 7.26
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 48,
+      "start": 11391,
+      "dur": 170,
+      "media": {
+        "type": "motion",
+        "src": "media/48_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/48.wav",
+      "narration": "실제로 중국은 유럽산 브랜디와 돼지고기에 대한 반덤핑 조사로 맞섰습니다.",
+      "words": [
+        {
+          "text": "실제로",
+          "start": 0.0,
+          "end": 0.461
+        },
+        {
+          "text": "중국은",
+          "start": 0.461,
+          "end": 0.922
+        },
+        {
+          "text": "유럽산",
+          "start": 0.922,
+          "end": 1.384
+        },
+        {
+          "text": "브랜디와",
+          "start": 1.384,
+          "end": 1.999
+        },
+        {
+          "text": "돼지고기에",
+          "start": 1.999,
+          "end": 2.768
+        },
+        {
+          "text": "대한",
+          "start": 2.768,
+          "end": 3.075
+        },
+        {
+          "text": "반덤핑",
+          "start": 3.075,
+          "end": 3.536
+        },
+        {
+          "text": "조사로",
+          "start": 3.536,
+          "end": 3.998
+        },
+        {
+          "text": "맞섰습니다.",
+          "start": 3.998,
+          "end": 4.92
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.16,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.44,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "start": 11561,
+      "dur": 220,
+      "media": {
+        "type": "footage",
+        "src": "footage/frankfurt.mp4",
+        "motion": "zoom_in"
+      },
+      "audio": "audio/49.wav",
+      "narration": "값싼 에너지와 커지는 중국 시장, 독일을 받치던 두 기둥이 몇 년 사이에 함께 흔들린 셈입니다.",
+      "words": [
+        {
+          "text": "값싼",
+          "start": 0.0,
+          "end": 0.338
+        },
+        {
+          "text": "에너지와",
+          "start": 0.338,
+          "end": 1.015
+        },
+        {
+          "text": "커지는",
+          "start": 1.015,
+          "end": 1.523
+        },
+        {
+          "text": "중국",
+          "start": 1.523,
+          "end": 1.862
+        },
+        {
+          "text": "시장,",
+          "start": 1.862,
+          "end": 2.369
+        },
+        {
+          "text": "독일을",
+          "start": 2.369,
+          "end": 2.877
+        },
+        {
+          "text": "받치던",
+          "start": 2.877,
+          "end": 3.385
+        },
+        {
+          "text": "두",
+          "start": 3.385,
+          "end": 3.554
+        },
+        {
+          "text": "기둥이",
+          "start": 3.554,
+          "end": 4.062
+        },
+        {
+          "text": "몇",
+          "start": 4.062,
+          "end": 4.231
+        },
+        {
+          "text": "년",
+          "start": 4.231,
+          "end": 4.4
+        },
+        {
+          "text": "사이에",
+          "start": 4.4,
+          "end": 4.908
+        },
+        {
+          "text": "함께",
+          "start": 4.908,
+          "end": 5.246
+        },
+        {
+          "text": "흔들린",
+          "start": 5.246,
+          "end": 5.754
+        },
+        {
+          "text": "셈입니다.",
+          "start": 5.754,
+          "end": 6.6
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/crowd.mp3",
+          "at": 0.0,
+          "volume": 0.13,
+          "name": "crowd"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "start": 11781,
+      "dur": 500,
+      "media": {
+        "type": "motion",
+        "src": "media/50_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/50.wav",
+      "narration": "그러자 독일은 오랫동안 지켜 온 원칙까지 바꿨습니다. 2025년 3월, 독일 의회는 빚을 엄격히 제한하던 헌법 조항을 고쳐 5천억 유로 규모의 인프라 기금을 만들고, 일정 수준을 넘는 국방비는 빚 한도에서 빼기로 했습니다.",
+      "words": [
+        {
+          "text": "그러자",
+          "start": 0.0,
+          "end": 0.507
+        },
+        {
+          "text": "독일은",
+          "start": 0.507,
+          "end": 1.015
+        },
+        {
+          "text": "오랫동안",
+          "start": 1.015,
+          "end": 1.691
+        },
+        {
+          "text": "지켜",
+          "start": 1.691,
+          "end": 2.03
+        },
+        {
+          "text": "온",
+          "start": 2.03,
+          "end": 2.199
+        },
+        {
+          "text": "원칙까지",
+          "start": 2.199,
+          "end": 2.876
+        },
+        {
+          "text": "바꿨습니다.",
+          "start": 2.876,
+          "end": 3.89
+        },
+        {
+          "text": "2025년",
+          "start": 3.89,
+          "end": 4.736
+        },
+        {
+          "text": "3월,",
+          "start": 4.736,
+          "end": 5.244
+        },
+        {
+          "text": "독일",
+          "start": 5.244,
+          "end": 5.582
+        },
+        {
+          "text": "의회는",
+          "start": 5.582,
+          "end": 6.089
+        },
+        {
+          "text": "빚을",
+          "start": 6.089,
+          "end": 6.428
+        },
+        {
+          "text": "엄격히",
+          "start": 6.428,
+          "end": 6.935
+        },
+        {
+          "text": "제한하던",
+          "start": 6.935,
+          "end": 7.612
+        },
+        {
+          "text": "헌법",
+          "start": 7.612,
+          "end": 7.95
+        },
+        {
+          "text": "조항을",
+          "start": 7.95,
+          "end": 8.457
+        },
+        {
+          "text": "고쳐",
+          "start": 8.457,
+          "end": 8.796
+        },
+        {
+          "text": "5천억",
+          "start": 8.796,
+          "end": 9.303
+        },
+        {
+          "text": "유로",
+          "start": 9.303,
+          "end": 9.641
+        },
+        {
+          "text": "규모의",
+          "start": 9.641,
+          "end": 10.149
+        },
+        {
+          "text": "인프라",
+          "start": 10.149,
+          "end": 10.656
+        },
+        {
+          "text": "기금을",
+          "start": 10.656,
+          "end": 11.164
+        },
+        {
+          "text": "만들고,",
+          "start": 11.164,
+          "end": 11.84
+        },
+        {
+          "text": "일정",
+          "start": 11.84,
+          "end": 12.179
+        },
+        {
+          "text": "수준을",
+          "start": 12.179,
+          "end": 12.686
+        },
+        {
+          "text": "넘는",
+          "start": 12.686,
+          "end": 13.024
+        },
+        {
+          "text": "국방비는",
+          "start": 13.024,
+          "end": 13.701
+        },
+        {
+          "text": "빚",
+          "start": 13.701,
+          "end": 13.87
+        },
+        {
+          "text": "한도에서",
+          "start": 13.87,
+          "end": 14.547
+        },
+        {
+          "text": "빼기로",
+          "start": 14.547,
+          "end": 15.054
+        },
+        {
+          "text": "했습니다.",
+          "start": 15.054,
+          "end": 15.9
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "start": 12281,
+      "dur": 58,
+      "media": {
+        "type": "motion",
+        "src": "media/51_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/51.wav",
+      "narration": "이번에는 프랑스입니다.",
+      "words": [
+        {
+          "text": "이번에는",
+          "start": 0.0,
+          "end": 0.535
+        },
+        {
+          "text": "프랑스입니다.",
+          "start": 0.535,
+          "end": 1.47
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.34,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "start": 12339,
+      "dur": 380,
+      "media": {
+        "type": "motion",
+        "src": "media/52_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/52.wav",
+      "narration": "2025년 9월, 신용평가사 피치는 프랑스의 국가신용등급을 AA마이너스에서 A플러스로 한 단계 내렸습니다. 피치 기준으로 프랑스 역대 최저 등급입니다.",
+      "words": [
+        {
+          "text": "2025년",
+          "start": 0.0,
+          "end": 0.878
+        },
+        {
+          "text": "9월,",
+          "start": 0.878,
+          "end": 1.405
+        },
+        {
+          "text": "신용평가사",
+          "start": 1.405,
+          "end": 2.283
+        },
+        {
+          "text": "피치는",
+          "start": 2.283,
+          "end": 2.809
+        },
+        {
+          "text": "프랑스의",
+          "start": 2.809,
+          "end": 3.512
+        },
+        {
+          "text": "국가신용등급을",
+          "start": 3.512,
+          "end": 4.741
+        },
+        {
+          "text": "AA마이너스에서",
+          "start": 4.741,
+          "end": 6.146
+        },
+        {
+          "text": "A플러스로",
+          "start": 6.146,
+          "end": 7.024
+        },
+        {
+          "text": "한",
+          "start": 7.024,
+          "end": 7.199
+        },
+        {
+          "text": "단계",
+          "start": 7.199,
+          "end": 7.55
+        },
+        {
+          "text": "내렸습니다.",
+          "start": 7.55,
+          "end": 8.604
+        },
+        {
+          "text": "피치",
+          "start": 8.604,
+          "end": 8.955
+        },
+        {
+          "text": "기준으로",
+          "start": 8.955,
+          "end": 9.657
+        },
+        {
+          "text": "프랑스",
+          "start": 9.657,
+          "end": 10.184
+        },
+        {
+          "text": "역대",
+          "start": 10.184,
+          "end": 10.535
+        },
+        {
+          "text": "최저",
+          "start": 10.535,
+          "end": 10.886
+        },
+        {
+          "text": "등급입니다.",
+          "start": 10.886,
+          "end": 11.94
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "start": 12719,
+      "dur": 416,
+      "media": {
+        "type": "motion",
+        "src": "media/53_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/53.wav",
+      "narration": "피치는 정치 불안과 늘어나는 나랏빚을 이유로 들었습니다. 국내총생산 대비 정부 부채는 2024년 113.2퍼센트에서 2027년 121퍼센트까지 오를 것으로 내다봤습니다.",
+      "words": [
+        {
+          "text": "피치는",
+          "start": 0.0,
+          "end": 0.511
+        },
+        {
+          "text": "정치",
+          "start": 0.511,
+          "end": 0.851
+        },
+        {
+          "text": "불안과",
+          "start": 0.851,
+          "end": 1.362
+        },
+        {
+          "text": "늘어나는",
+          "start": 1.362,
+          "end": 2.043
+        },
+        {
+          "text": "나랏빚을",
+          "start": 2.043,
+          "end": 2.724
+        },
+        {
+          "text": "이유로",
+          "start": 2.724,
+          "end": 3.235
+        },
+        {
+          "text": "들었습니다.",
+          "start": 3.235,
+          "end": 4.256
+        },
+        {
+          "text": "국내총생산",
+          "start": 4.256,
+          "end": 5.108
+        },
+        {
+          "text": "대비",
+          "start": 5.108,
+          "end": 5.448
+        },
+        {
+          "text": "정부",
+          "start": 5.448,
+          "end": 5.789
+        },
+        {
+          "text": "부채는",
+          "start": 5.789,
+          "end": 6.3
+        },
+        {
+          "text": "2024년",
+          "start": 6.3,
+          "end": 7.151
+        },
+        {
+          "text": "113.2퍼센트에서",
+          "start": 7.151,
+          "end": 8.854
+        },
+        {
+          "text": "2027년",
+          "start": 8.854,
+          "end": 9.705
+        },
+        {
+          "text": "121퍼센트까지",
+          "start": 9.705,
+          "end": 11.067
+        },
+        {
+          "text": "오를",
+          "start": 11.067,
+          "end": 11.407
+        },
+        {
+          "text": "것으로",
+          "start": 11.407,
+          "end": 11.918
+        },
+        {
+          "text": "내다봤습니다.",
+          "start": 11.918,
+          "end": 13.11
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 54,
+      "start": 13135,
+      "dur": 330,
+      "media": {
+        "type": "motion",
+        "src": "media/54_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/54.wav",
+      "narration": "강등 며칠 전 프랑수아 바이루 총리는 의회 신임투표에서 져 물러났습니다. 한 달 뒤에는 또 다른 신용평가사 S&P도 프랑스 등급을 내렸습니다.",
+      "words": [
+        {
+          "text": "강등",
+          "start": 0.0,
+          "end": 0.343
+        },
+        {
+          "text": "며칠",
+          "start": 0.343,
+          "end": 0.686
+        },
+        {
+          "text": "전",
+          "start": 0.686,
+          "end": 0.857
+        },
+        {
+          "text": "프랑수아",
+          "start": 0.857,
+          "end": 1.543
+        },
+        {
+          "text": "바이루",
+          "start": 1.543,
+          "end": 2.058
+        },
+        {
+          "text": "총리는",
+          "start": 2.058,
+          "end": 2.572
+        },
+        {
+          "text": "의회",
+          "start": 2.572,
+          "end": 2.915
+        },
+        {
+          "text": "신임투표에서",
+          "start": 2.915,
+          "end": 3.944
+        },
+        {
+          "text": "져",
+          "start": 3.944,
+          "end": 4.116
+        },
+        {
+          "text": "물러났습니다.",
+          "start": 4.116,
+          "end": 5.316
+        },
+        {
+          "text": "한",
+          "start": 5.316,
+          "end": 5.488
+        },
+        {
+          "text": "달",
+          "start": 5.488,
+          "end": 5.659
+        },
+        {
+          "text": "뒤에는",
+          "start": 5.659,
+          "end": 6.174
+        },
+        {
+          "text": "또",
+          "start": 6.174,
+          "end": 6.345
+        },
+        {
+          "text": "다른",
+          "start": 6.345,
+          "end": 6.688
+        },
+        {
+          "text": "신용평가사",
+          "start": 6.688,
+          "end": 7.546
+        },
+        {
+          "text": "S&P도",
+          "start": 7.546,
+          "end": 8.232
+        },
+        {
+          "text": "프랑스",
+          "start": 8.232,
+          "end": 8.746
+        },
+        {
+          "text": "등급을",
+          "start": 8.746,
+          "end": 9.261
+        },
+        {
+          "text": "내렸습니다.",
+          "start": 9.261,
+          "end": 10.29
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.16,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.44,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.72,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "start": 13465,
+      "dur": 384,
+      "media": {
+        "type": "motion",
+        "src": "media/55_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/55.wav",
+      "narration": "나라 살림의 구멍도 큽니다. 프랑스 통계청 집계로 2024년 재정적자는 국내총생산의 5.8퍼센트였습니다. 유럽연합이 권고하는 3퍼센트의 두 배에 가깝습니다.",
+      "words": [
+        {
+          "text": "나라",
+          "start": 0.0,
+          "end": 0.341
+        },
+        {
+          "text": "살림의",
+          "start": 0.341,
+          "end": 0.854
+        },
+        {
+          "text": "구멍도",
+          "start": 0.854,
+          "end": 1.366
+        },
+        {
+          "text": "큽니다.",
+          "start": 1.366,
+          "end": 2.048
+        },
+        {
+          "text": "프랑스",
+          "start": 2.048,
+          "end": 2.561
+        },
+        {
+          "text": "통계청",
+          "start": 2.561,
+          "end": 3.073
+        },
+        {
+          "text": "집계로",
+          "start": 3.073,
+          "end": 3.585
+        },
+        {
+          "text": "2024년",
+          "start": 3.585,
+          "end": 4.438
+        },
+        {
+          "text": "재정적자는",
+          "start": 4.438,
+          "end": 5.292
+        },
+        {
+          "text": "국내총생산의",
+          "start": 5.292,
+          "end": 6.316
+        },
+        {
+          "text": "5.8퍼센트였습니다.",
+          "start": 6.316,
+          "end": 8.194
+        },
+        {
+          "text": "유럽연합이",
+          "start": 8.194,
+          "end": 9.047
+        },
+        {
+          "text": "권고하는",
+          "start": 9.047,
+          "end": 9.73
+        },
+        {
+          "text": "3퍼센트의",
+          "start": 9.73,
+          "end": 10.584
+        },
+        {
+          "text": "두",
+          "start": 10.584,
+          "end": 10.754
+        },
+        {
+          "text": "배에",
+          "start": 10.754,
+          "end": 11.096
+        },
+        {
+          "text": "가깝습니다.",
+          "start": 11.096,
+          "end": 12.12
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "start": 13849,
+      "dur": 374,
+      "media": {
+        "type": "motion",
+        "src": "media/56_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/56.wav",
+      "narration": "허리띠를 졸라매려는 시도도 쉽지 않았습니다. 2023년 프랑스 정부가 연금 받는 나이를 62세에서 64세로 늦추자, 전국에서 대규모 반대 시위가 이어졌습니다.",
+      "words": [
+        {
+          "text": "허리띠를",
+          "start": 0.0,
+          "end": 0.674
+        },
+        {
+          "text": "졸라매려는",
+          "start": 0.674,
+          "end": 1.516
+        },
+        {
+          "text": "시도도",
+          "start": 1.516,
+          "end": 2.021
+        },
+        {
+          "text": "쉽지",
+          "start": 2.021,
+          "end": 2.358
+        },
+        {
+          "text": "않았습니다.",
+          "start": 2.358,
+          "end": 3.369
+        },
+        {
+          "text": "2023년",
+          "start": 3.369,
+          "end": 4.211
+        },
+        {
+          "text": "프랑스",
+          "start": 4.211,
+          "end": 4.716
+        },
+        {
+          "text": "정부가",
+          "start": 4.716,
+          "end": 5.221
+        },
+        {
+          "text": "연금",
+          "start": 5.221,
+          "end": 5.558
+        },
+        {
+          "text": "받는",
+          "start": 5.558,
+          "end": 5.895
+        },
+        {
+          "text": "나이를",
+          "start": 5.895,
+          "end": 6.4
+        },
+        {
+          "text": "62세에서",
+          "start": 6.4,
+          "end": 7.242
+        },
+        {
+          "text": "64세로",
+          "start": 7.242,
+          "end": 7.916
+        },
+        {
+          "text": "늦추자,",
+          "start": 7.916,
+          "end": 8.59
+        },
+        {
+          "text": "전국에서",
+          "start": 8.59,
+          "end": 9.264
+        },
+        {
+          "text": "대규모",
+          "start": 9.264,
+          "end": 9.769
+        },
+        {
+          "text": "반대",
+          "start": 9.769,
+          "end": 10.106
+        },
+        {
+          "text": "시위가",
+          "start": 10.106,
+          "end": 10.611
+        },
+        {
+          "text": "이어졌습니다.",
+          "start": 10.611,
+          "end": 11.79
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "start": 14223,
+      "dur": 244,
+      "media": {
+        "type": "footage",
+        "src": "footage/brussels.mp4",
+        "motion": "zoom_in",
+        "startFrom": 229
+      },
+      "audio": "audio/57.wav",
+      "narration": "등급이 내려가면 나라가 빚을 낼 때 내는 이자도 오를 수 있습니다. 실제로 강등 뒤 프랑스 국채 금리는 올랐습니다.",
+      "words": [
+        {
+          "text": "등급이",
+          "start": 0.0,
+          "end": 0.473
+        },
+        {
+          "text": "내려가면",
+          "start": 0.473,
+          "end": 1.104
+        },
+        {
+          "text": "나라가",
+          "start": 1.104,
+          "end": 1.577
+        },
+        {
+          "text": "빚을",
+          "start": 1.577,
+          "end": 1.892
+        },
+        {
+          "text": "낼",
+          "start": 1.892,
+          "end": 2.05
+        },
+        {
+          "text": "때",
+          "start": 2.05,
+          "end": 2.207
+        },
+        {
+          "text": "내는",
+          "start": 2.207,
+          "end": 2.523
+        },
+        {
+          "text": "이자도",
+          "start": 2.523,
+          "end": 2.996
+        },
+        {
+          "text": "오를",
+          "start": 2.996,
+          "end": 3.311
+        },
+        {
+          "text": "수",
+          "start": 3.311,
+          "end": 3.469
+        },
+        {
+          "text": "있습니다.",
+          "start": 3.469,
+          "end": 4.257
+        },
+        {
+          "text": "실제로",
+          "start": 4.257,
+          "end": 4.73
+        },
+        {
+          "text": "강등",
+          "start": 4.73,
+          "end": 5.045
+        },
+        {
+          "text": "뒤",
+          "start": 5.045,
+          "end": 5.203
+        },
+        {
+          "text": "프랑스",
+          "start": 5.203,
+          "end": 5.676
+        },
+        {
+          "text": "국채",
+          "start": 5.676,
+          "end": 5.991
+        },
+        {
+          "text": "금리는",
+          "start": 5.991,
+          "end": 6.464
+        },
+        {
+          "text": "올랐습니다.",
+          "start": 6.464,
+          "end": 7.41
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 58,
+      "start": 14467,
+      "dur": 118,
+      "media": {
+        "type": "motion",
+        "src": "media/58_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/58.wav",
+      "narration": "그리고 아예 유럽연합을 떠난 나라, 영국입니다.",
+      "words": [
+        {
+          "text": "그리고",
+          "start": 0.03,
+          "end": 0.493
+        },
+        {
+          "text": "아예",
+          "start": 0.493,
+          "end": 0.801
+        },
+        {
+          "text": "유럽연합을",
+          "start": 0.801,
+          "end": 1.573
+        },
+        {
+          "text": "떠난",
+          "start": 1.573,
+          "end": 1.881
+        },
+        {
+          "text": "나라,",
+          "start": 1.881,
+          "end": 2.344
+        },
+        {
+          "text": "영국입니다.",
+          "start": 2.344,
+          "end": 3.27
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.34,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.66,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "start": 14585,
+      "dur": 264,
+      "media": {
+        "type": "motion",
+        "src": "media/59_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/59.wav",
+      "narration": "2016년 6월 23일 국민투표에서 영국은 51.9퍼센트 대 48.1퍼센트로 탈퇴를 택했습니다.",
+      "words": [
+        {
+          "text": "2016년",
+          "start": 0.0,
+          "end": 0.92
+        },
+        {
+          "text": "6월",
+          "start": 0.92,
+          "end": 1.289
+        },
+        {
+          "text": "23일",
+          "start": 1.289,
+          "end": 1.841
+        },
+        {
+          "text": "국민투표에서",
+          "start": 1.841,
+          "end": 2.945
+        },
+        {
+          "text": "영국은",
+          "start": 2.945,
+          "end": 3.498
+        },
+        {
+          "text": "51.9퍼센트",
+          "start": 3.498,
+          "end": 4.786
+        },
+        {
+          "text": "대",
+          "start": 4.786,
+          "end": 4.97
+        },
+        {
+          "text": "48.1퍼센트로",
+          "start": 4.97,
+          "end": 6.443
+        },
+        {
+          "text": "탈퇴를",
+          "start": 6.443,
+          "end": 6.995
+        },
+        {
+          "text": "택했습니다.",
+          "start": 6.995,
+          "end": 8.1
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 60,
+      "start": 14849,
+      "dur": 304,
+      "media": {
+        "type": "motion",
+        "src": "media/60_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/60.wav",
+      "narration": "당시 탈퇴 진영은 유럽연합에 매주 3억 5천만 파운드를 보낸다고 주장했는데, 영국 통계청은 이 숫자가 오해를 부른다고 공식적으로 지적했습니다.",
+      "words": [
+        {
+          "text": "당시",
+          "start": 0.03,
+          "end": 0.336
+        },
+        {
+          "text": "탈퇴",
+          "start": 0.336,
+          "end": 0.642
+        },
+        {
+          "text": "진영은",
+          "start": 0.642,
+          "end": 1.1
+        },
+        {
+          "text": "유럽연합에",
+          "start": 1.1,
+          "end": 1.865
+        },
+        {
+          "text": "매주",
+          "start": 1.865,
+          "end": 2.171
+        },
+        {
+          "text": "3억",
+          "start": 2.171,
+          "end": 2.476
+        },
+        {
+          "text": "5천만",
+          "start": 2.476,
+          "end": 2.935
+        },
+        {
+          "text": "파운드를",
+          "start": 2.935,
+          "end": 3.547
+        },
+        {
+          "text": "보낸다고",
+          "start": 3.547,
+          "end": 4.158
+        },
+        {
+          "text": "주장했는데,",
+          "start": 4.158,
+          "end": 5.076
+        },
+        {
+          "text": "영국",
+          "start": 5.076,
+          "end": 5.382
+        },
+        {
+          "text": "통계청은",
+          "start": 5.382,
+          "end": 5.993
+        },
+        {
+          "text": "이",
+          "start": 5.993,
+          "end": 6.146
+        },
+        {
+          "text": "숫자가",
+          "start": 6.146,
+          "end": 6.605
+        },
+        {
+          "text": "오해를",
+          "start": 6.605,
+          "end": 7.064
+        },
+        {
+          "text": "부른다고",
+          "start": 7.064,
+          "end": 7.675
+        },
+        {
+          "text": "공식적으로",
+          "start": 7.675,
+          "end": 8.44
+        },
+        {
+          "text": "지적했습니다.",
+          "start": 8.44,
+          "end": 9.51
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/type.mp3",
+          "at": 0.16,
+          "volume": 0.26,
+          "name": "type"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "start": 15153,
+      "dur": 290,
+      "media": {
+        "type": "motion",
+        "src": "media/61_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/61.wav",
+      "narration": "국민투표 뒤에도 영국은 4년 가까이 협상과 정치 혼란을 겪었고, 2020년 1월 31일에야 공식적으로 유럽연합을 떠났습니다.",
+      "words": [
+        {
+          "text": "국민투표",
+          "start": 0.0,
+          "end": 0.652
+        },
+        {
+          "text": "뒤에도",
+          "start": 0.652,
+          "end": 1.142
+        },
+        {
+          "text": "영국은",
+          "start": 1.142,
+          "end": 1.631
+        },
+        {
+          "text": "4년",
+          "start": 1.631,
+          "end": 1.957
+        },
+        {
+          "text": "가까이",
+          "start": 1.957,
+          "end": 2.446
+        },
+        {
+          "text": "협상과",
+          "start": 2.446,
+          "end": 2.936
+        },
+        {
+          "text": "정치",
+          "start": 2.936,
+          "end": 3.262
+        },
+        {
+          "text": "혼란을",
+          "start": 3.262,
+          "end": 3.751
+        },
+        {
+          "text": "겪었고,",
+          "start": 3.751,
+          "end": 4.403
+        },
+        {
+          "text": "2020년",
+          "start": 4.403,
+          "end": 5.219
+        },
+        {
+          "text": "1월",
+          "start": 5.219,
+          "end": 5.545
+        },
+        {
+          "text": "31일에야",
+          "start": 5.545,
+          "end": 6.361
+        },
+        {
+          "text": "공식적으로",
+          "start": 6.361,
+          "end": 7.176
+        },
+        {
+          "text": "유럽연합을",
+          "start": 7.176,
+          "end": 7.991
+        },
+        {
+          "text": "떠났습니다.",
+          "start": 7.991,
+          "end": 8.97
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.47,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "start": 15443,
+      "dur": 304,
+      "media": {
+        "type": "motion",
+        "src": "media/62_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/62.wav",
+      "narration": "2021년부터는 유럽연합과 맺은 무역협력협정이 적용됐습니다. 관세는 피했지만, 통관 서류와 검역 같은 새 절차가 생겼습니다.",
+      "words": [
+        {
+          "text": "2021년부터는",
+          "start": 0.0,
+          "end": 1.337
+        },
+        {
+          "text": "유럽연합과",
+          "start": 1.337,
+          "end": 2.173
+        },
+        {
+          "text": "맺은",
+          "start": 2.173,
+          "end": 2.507
+        },
+        {
+          "text": "무역협력협정이",
+          "start": 2.507,
+          "end": 3.677
+        },
+        {
+          "text": "적용됐습니다.",
+          "start": 3.677,
+          "end": 4.847
+        },
+        {
+          "text": "관세는",
+          "start": 4.847,
+          "end": 5.349
+        },
+        {
+          "text": "피했지만,",
+          "start": 5.349,
+          "end": 6.184
+        },
+        {
+          "text": "통관",
+          "start": 6.184,
+          "end": 6.519
+        },
+        {
+          "text": "서류와",
+          "start": 6.519,
+          "end": 7.02
+        },
+        {
+          "text": "검역",
+          "start": 7.02,
+          "end": 7.354
+        },
+        {
+          "text": "같은",
+          "start": 7.354,
+          "end": 7.689
+        },
+        {
+          "text": "새",
+          "start": 7.689,
+          "end": 7.856
+        },
+        {
+          "text": "절차가",
+          "start": 7.856,
+          "end": 8.357
+        },
+        {
+          "text": "생겼습니다.",
+          "start": 8.357,
+          "end": 9.36
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "start": 15747,
+      "dur": 294,
+      "media": {
+        "type": "motion",
+        "src": "media/63_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/63.wav",
+      "narration": "탈퇴 이후 무역 절차가 복잡해지면서, 런던정경대 연구진은 브렉시트가 영국 식료품 가격을 약 8퍼센트 끌어올렸다고 분석했습니다.",
+      "words": [
+        {
+          "text": "탈퇴",
+          "start": 0.0,
+          "end": 0.322
+        },
+        {
+          "text": "이후",
+          "start": 0.322,
+          "end": 0.645
+        },
+        {
+          "text": "무역",
+          "start": 0.645,
+          "end": 0.967
+        },
+        {
+          "text": "절차가",
+          "start": 0.967,
+          "end": 1.451
+        },
+        {
+          "text": "복잡해지면서,",
+          "start": 1.451,
+          "end": 2.58
+        },
+        {
+          "text": "런던정경대",
+          "start": 2.58,
+          "end": 3.386
+        },
+        {
+          "text": "연구진은",
+          "start": 3.386,
+          "end": 4.031
+        },
+        {
+          "text": "브렉시트가",
+          "start": 4.031,
+          "end": 4.837
+        },
+        {
+          "text": "영국",
+          "start": 4.837,
+          "end": 5.16
+        },
+        {
+          "text": "식료품",
+          "start": 5.16,
+          "end": 5.644
+        },
+        {
+          "text": "가격을",
+          "start": 5.644,
+          "end": 6.127
+        },
+        {
+          "text": "약",
+          "start": 6.127,
+          "end": 6.289
+        },
+        {
+          "text": "8퍼센트",
+          "start": 6.289,
+          "end": 6.934
+        },
+        {
+          "text": "끌어올렸다고",
+          "start": 6.934,
+          "end": 7.901
+        },
+        {
+          "text": "분석했습니다.",
+          "start": 7.901,
+          "end": 9.03
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/tick.mp3",
+          "at": 0.12,
+          "volume": 0.26,
+          "name": "tick"
+        },
+        {
+          "src": "sfx/ding.mp3",
+          "at": 1.22,
+          "volume": 0.38,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "start": 16041,
+      "dur": 163,
+      "media": {
+        "type": "footage",
+        "src": "footage/london.mp4",
+        "motion": "zoom_in"
+      },
+      "audio": "audio/64.wav",
+      "narration": "이별의 비용은 생각보다 컸고, 그 비용은 결국 가계가 나눠 내고 있습니다.",
+      "words": [
+        {
+          "text": "이별의",
+          "start": 0.0,
+          "end": 0.459
+        },
+        {
+          "text": "비용은",
+          "start": 0.459,
+          "end": 0.917
+        },
+        {
+          "text": "생각보다",
+          "start": 0.917,
+          "end": 1.529
+        },
+        {
+          "text": "컸고,",
+          "start": 1.529,
+          "end": 1.988
+        },
+        {
+          "text": "그",
+          "start": 1.988,
+          "end": 2.141
+        },
+        {
+          "text": "비용은",
+          "start": 2.141,
+          "end": 2.599
+        },
+        {
+          "text": "결국",
+          "start": 2.599,
+          "end": 2.905
+        },
+        {
+          "text": "가계가",
+          "start": 2.905,
+          "end": 3.364
+        },
+        {
+          "text": "나눠",
+          "start": 3.364,
+          "end": 3.67
+        },
+        {
+          "text": "내고",
+          "start": 3.67,
+          "end": 3.975
+        },
+        {
+          "text": "있습니다.",
+          "start": 3.975,
+          "end": 4.74
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 65,
+      "start": 16204,
+      "dur": 156,
+      "media": {
+        "type": "motion",
+        "src": "media/65_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/65.wav",
+      "narration": "유럽 전체를 누르는 더 긴 숙제도 있습니다. 바로 인구입니다.",
+      "words": [
+        {
+          "text": "유럽",
+          "start": 0.0,
+          "end": 0.348
+        },
+        {
+          "text": "전체를",
+          "start": 0.348,
+          "end": 0.871
+        },
+        {
+          "text": "누르는",
+          "start": 0.871,
+          "end": 1.394
+        },
+        {
+          "text": "더",
+          "start": 1.394,
+          "end": 1.568
+        },
+        {
+          "text": "긴",
+          "start": 1.568,
+          "end": 1.742
+        },
+        {
+          "text": "숙제도",
+          "start": 1.742,
+          "end": 2.265
+        },
+        {
+          "text": "있습니다.",
+          "start": 2.265,
+          "end": 3.136
+        },
+        {
+          "text": "바로",
+          "start": 3.136,
+          "end": 3.485
+        },
+        {
+          "text": "인구입니다.",
+          "start": 3.485,
+          "end": 4.53
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.34,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.66,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.98,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "start": 16360,
+      "dur": 316,
+      "media": {
+        "type": "motion",
+        "src": "media/66_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/66.wav",
+      "narration": "유럽통계청에 따르면 유럽연합의 합계출산율은 2023년 1.38명, 2024년에는 1.34명으로 더 내려갔습니다.",
+      "words": [
+        {
+          "text": "유럽통계청에",
+          "start": 0.0,
+          "end": 1.111
+        },
+        {
+          "text": "따르면",
+          "start": 1.111,
+          "end": 1.666
+        },
+        {
+          "text": "유럽연합의",
+          "start": 1.666,
+          "end": 2.591
+        },
+        {
+          "text": "합계출산율은",
+          "start": 2.591,
+          "end": 3.702
+        },
+        {
+          "text": "2023년",
+          "start": 3.702,
+          "end": 4.627
+        },
+        {
+          "text": "1.38명,",
+          "start": 4.627,
+          "end": 5.738
+        },
+        {
+          "text": "2024년에는",
+          "start": 5.738,
+          "end": 7.034
+        },
+        {
+          "text": "1.34명으로",
+          "start": 7.034,
+          "end": 8.329
+        },
+        {
+          "text": "더",
+          "start": 8.329,
+          "end": 8.514
+        },
+        {
+          "text": "내려갔습니다.",
+          "start": 8.514,
+          "end": 9.81
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 67,
+      "start": 16676,
+      "dur": 284,
+      "media": {
+        "type": "motion",
+        "src": "media/67_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/67.wav",
+      "narration": "인구가 줄지 않으려면 2.1명은 돼야 합니다. 일할 사람이 줄면 성장도, 세금도, 연금도 함께 압박을 받습니다.",
+      "words": [
+        {
+          "text": "인구가",
+          "start": 0.0,
+          "end": 0.547
+        },
+        {
+          "text": "줄지",
+          "start": 0.547,
+          "end": 0.912
+        },
+        {
+          "text": "않으려면",
+          "start": 0.912,
+          "end": 1.643
+        },
+        {
+          "text": "2.1명은",
+          "start": 1.643,
+          "end": 2.555
+        },
+        {
+          "text": "돼야",
+          "start": 2.555,
+          "end": 2.92
+        },
+        {
+          "text": "합니다.",
+          "start": 2.92,
+          "end": 3.65
+        },
+        {
+          "text": "일할",
+          "start": 3.65,
+          "end": 4.015
+        },
+        {
+          "text": "사람이",
+          "start": 4.015,
+          "end": 4.562
+        },
+        {
+          "text": "줄면",
+          "start": 4.562,
+          "end": 4.928
+        },
+        {
+          "text": "성장도,",
+          "start": 4.928,
+          "end": 5.658
+        },
+        {
+          "text": "세금도,",
+          "start": 5.658,
+          "end": 6.388
+        },
+        {
+          "text": "연금도",
+          "start": 6.388,
+          "end": 6.935
+        },
+        {
+          "text": "함께",
+          "start": 6.935,
+          "end": 7.3
+        },
+        {
+          "text": "압박을",
+          "start": 7.3,
+          "end": 7.848
+        },
+        {
+          "text": "받습니다.",
+          "start": 7.848,
+          "end": 8.76
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "start": 16960,
+      "dur": 274,
+      "media": {
+        "type": "motion",
+        "src": "media/68_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/68.wav",
+      "narration": "반대로 나이 든 인구는 늘고 있습니다. 유럽통계청 집계로 유럽연합 인구 다섯 명 가운데 한 명 이상이 65세 이상입니다.",
+      "words": [
+        {
+          "text": "반대로",
+          "start": 0.0,
+          "end": 0.506
+        },
+        {
+          "text": "나이",
+          "start": 0.506,
+          "end": 0.843
+        },
+        {
+          "text": "든",
+          "start": 0.843,
+          "end": 1.012
+        },
+        {
+          "text": "인구는",
+          "start": 1.012,
+          "end": 1.517
+        },
+        {
+          "text": "늘고",
+          "start": 1.517,
+          "end": 1.855
+        },
+        {
+          "text": "있습니다.",
+          "start": 1.855,
+          "end": 2.698
+        },
+        {
+          "text": "유럽통계청",
+          "start": 2.698,
+          "end": 3.541
+        },
+        {
+          "text": "집계로",
+          "start": 3.541,
+          "end": 4.046
+        },
+        {
+          "text": "유럽연합",
+          "start": 4.046,
+          "end": 4.721
+        },
+        {
+          "text": "인구",
+          "start": 4.721,
+          "end": 5.058
+        },
+        {
+          "text": "다섯",
+          "start": 5.058,
+          "end": 5.395
+        },
+        {
+          "text": "명",
+          "start": 5.395,
+          "end": 5.564
+        },
+        {
+          "text": "가운데",
+          "start": 5.564,
+          "end": 6.07
+        },
+        {
+          "text": "한",
+          "start": 6.07,
+          "end": 6.238
+        },
+        {
+          "text": "명",
+          "start": 6.238,
+          "end": 6.407
+        },
+        {
+          "text": "이상이",
+          "start": 6.407,
+          "end": 6.913
+        },
+        {
+          "text": "65세",
+          "start": 6.913,
+          "end": 7.418
+        },
+        {
+          "text": "이상입니다.",
+          "start": 7.418,
+          "end": 8.43
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 69,
+      "start": 17234,
+      "dur": 96,
+      "media": {
+        "type": "motion",
+        "src": "media/69_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/69.wav",
+      "narration": "그렇다면 유럽은 어떻게 하려는 걸까요.",
+      "words": [
+        {
+          "text": "그렇다면",
+          "start": 0.03,
+          "end": 0.616
+        },
+        {
+          "text": "유럽은",
+          "start": 0.616,
+          "end": 1.055
+        },
+        {
+          "text": "어떻게",
+          "start": 1.055,
+          "end": 1.495
+        },
+        {
+          "text": "하려는",
+          "start": 1.495,
+          "end": 1.934
+        },
+        {
+          "text": "걸까요.",
+          "start": 1.934,
+          "end": 2.52
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.34,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "start": 17330,
+      "dur": 230,
+      "media": {
+        "type": "motion",
+        "src": "media/70_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/70.wav",
+      "narration": "2024년 9월, 전 유럽중앙은행 총재 마리오 드라기는 유럽 경쟁력에 관한 보고서를 내놨습니다.",
+      "words": [
+        {
+          "text": "2024년",
+          "start": 0.0,
+          "end": 0.829
+        },
+        {
+          "text": "9월,",
+          "start": 0.829,
+          "end": 1.326
+        },
+        {
+          "text": "전",
+          "start": 1.326,
+          "end": 1.491
+        },
+        {
+          "text": "유럽중앙은행",
+          "start": 1.491,
+          "end": 2.486
+        },
+        {
+          "text": "총재",
+          "start": 2.486,
+          "end": 2.817
+        },
+        {
+          "text": "마리오",
+          "start": 2.817,
+          "end": 3.314
+        },
+        {
+          "text": "드라기는",
+          "start": 3.314,
+          "end": 3.977
+        },
+        {
+          "text": "유럽",
+          "start": 3.977,
+          "end": 4.309
+        },
+        {
+          "text": "경쟁력에",
+          "start": 4.309,
+          "end": 4.971
+        },
+        {
+          "text": "관한",
+          "start": 4.971,
+          "end": 5.303
+        },
+        {
+          "text": "보고서를",
+          "start": 5.303,
+          "end": 5.966
+        },
+        {
+          "text": "내놨습니다.",
+          "start": 5.966,
+          "end": 6.96
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.26,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "start": 17560,
+      "dur": 408,
+      "media": {
+        "type": "motion",
+        "src": "media/71_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/71.wav",
+      "narration": "보고서는 유럽이 경쟁력을 되찾으려면 해마다 7천5백억에서 8천억 유로를 추가로 투자해야 한다고 봤습니다. 유럽연합 국내총생산의 4.4에서 4.7퍼센트에 해당하는 돈입니다.",
+      "words": [
+        {
+          "text": "보고서는",
+          "start": 0.03,
+          "end": 0.681
+        },
+        {
+          "text": "유럽이",
+          "start": 0.681,
+          "end": 1.169
+        },
+        {
+          "text": "경쟁력을",
+          "start": 1.169,
+          "end": 1.82
+        },
+        {
+          "text": "되찾으려면",
+          "start": 1.82,
+          "end": 2.633
+        },
+        {
+          "text": "해마다",
+          "start": 2.633,
+          "end": 3.121
+        },
+        {
+          "text": "7천5백억에서",
+          "start": 3.121,
+          "end": 4.26
+        },
+        {
+          "text": "8천억",
+          "start": 4.26,
+          "end": 4.748
+        },
+        {
+          "text": "유로를",
+          "start": 4.748,
+          "end": 5.236
+        },
+        {
+          "text": "추가로",
+          "start": 5.236,
+          "end": 5.724
+        },
+        {
+          "text": "투자해야",
+          "start": 5.724,
+          "end": 6.375
+        },
+        {
+          "text": "한다고",
+          "start": 6.375,
+          "end": 6.863
+        },
+        {
+          "text": "봤습니다.",
+          "start": 6.863,
+          "end": 7.677
+        },
+        {
+          "text": "유럽연합",
+          "start": 7.677,
+          "end": 8.327
+        },
+        {
+          "text": "국내총생산의",
+          "start": 8.327,
+          "end": 9.303
+        },
+        {
+          "text": "4.4에서",
+          "start": 9.303,
+          "end": 10.117
+        },
+        {
+          "text": "4.7퍼센트에",
+          "start": 10.117,
+          "end": 11.256
+        },
+        {
+          "text": "해당하는",
+          "start": 11.256,
+          "end": 11.907
+        },
+        {
+          "text": "돈입니다.",
+          "start": 11.907,
+          "end": 12.72
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/tick.mp3",
+          "at": 0.12,
+          "volume": 0.26,
+          "name": "tick"
+        },
+        {
+          "src": "sfx/ding.mp3",
+          "at": 1.22,
+          "volume": 0.38,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "start": 17968,
+      "dur": 220,
+      "media": {
+        "type": "motion",
+        "src": "media/72_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/72.wav",
+      "narration": "제안은 170가지가 넘고, 그중 일부는 유럽연합이 함께 빚을 내 공동 투자하자는 내용이었습니다.",
+      "words": [
+        {
+          "text": "제안은",
+          "start": 0.03,
+          "end": 0.501
+        },
+        {
+          "text": "170가지가",
+          "start": 0.501,
+          "end": 1.444
+        },
+        {
+          "text": "넘고,",
+          "start": 1.444,
+          "end": 1.916
+        },
+        {
+          "text": "그중",
+          "start": 1.916,
+          "end": 2.23
+        },
+        {
+          "text": "일부는",
+          "start": 2.23,
+          "end": 2.701
+        },
+        {
+          "text": "유럽연합이",
+          "start": 2.701,
+          "end": 3.487
+        },
+        {
+          "text": "함께",
+          "start": 3.487,
+          "end": 3.801
+        },
+        {
+          "text": "빚을",
+          "start": 3.801,
+          "end": 4.116
+        },
+        {
+          "text": "내",
+          "start": 4.116,
+          "end": 4.273
+        },
+        {
+          "text": "공동",
+          "start": 4.273,
+          "end": 4.587
+        },
+        {
+          "text": "투자하자는",
+          "start": 4.587,
+          "end": 5.373
+        },
+        {
+          "text": "내용이었습니다.",
+          "start": 5.373,
+          "end": 6.63
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 73,
+      "start": 18188,
+      "dur": 300,
+      "media": {
+        "type": "motion",
+        "src": "media/73_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/73.wav",
+      "narration": "하지만 당시 독일 재무장관은 공동 차입에 곧바로 반대했습니다. 처방은 나왔지만, 누가 돈을 낼지를 두고는 여전히 의견이 갈립니다.",
+      "words": [
+        {
+          "text": "하지만",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "text": "당시",
+          "start": 0.5,
+          "end": 0.833
+        },
+        {
+          "text": "독일",
+          "start": 0.833,
+          "end": 1.166
+        },
+        {
+          "text": "재무장관은",
+          "start": 1.166,
+          "end": 1.999
+        },
+        {
+          "text": "공동",
+          "start": 1.999,
+          "end": 2.333
+        },
+        {
+          "text": "차입에",
+          "start": 2.333,
+          "end": 2.832
+        },
+        {
+          "text": "곧바로",
+          "start": 2.832,
+          "end": 3.332
+        },
+        {
+          "text": "반대했습니다.",
+          "start": 3.332,
+          "end": 4.498
+        },
+        {
+          "text": "처방은",
+          "start": 4.498,
+          "end": 4.998
+        },
+        {
+          "text": "나왔지만,",
+          "start": 4.998,
+          "end": 5.831
+        },
+        {
+          "text": "누가",
+          "start": 5.831,
+          "end": 6.164
+        },
+        {
+          "text": "돈을",
+          "start": 6.164,
+          "end": 6.498
+        },
+        {
+          "text": "낼지를",
+          "start": 6.498,
+          "end": 6.998
+        },
+        {
+          "text": "두고는",
+          "start": 6.998,
+          "end": 7.497
+        },
+        {
+          "text": "여전히",
+          "start": 7.497,
+          "end": 7.997
+        },
+        {
+          "text": "의견이",
+          "start": 7.997,
+          "end": 8.497
+        },
+        {
+          "text": "갈립니다.",
+          "start": 8.497,
+          "end": 9.33
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "start": 18488,
+      "dur": 320,
+      "media": {
+        "type": "motion",
+        "src": "media/74_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/74.wav",
+      "narration": "국방도 새로운 부담입니다. 나토 회원국들은 2025년, 2035년까지 국방 관련 지출을 국내총생산의 5퍼센트로 늘리기로 했습니다.",
+      "words": [
+        {
+          "text": "국방도",
+          "start": 0.03,
+          "end": 0.536
+        },
+        {
+          "text": "새로운",
+          "start": 0.536,
+          "end": 1.043
+        },
+        {
+          "text": "부담입니다.",
+          "start": 1.043,
+          "end": 2.056
+        },
+        {
+          "text": "나토",
+          "start": 2.056,
+          "end": 2.393
+        },
+        {
+          "text": "회원국들은",
+          "start": 2.393,
+          "end": 3.237
+        },
+        {
+          "text": "2025년,",
+          "start": 3.237,
+          "end": 4.25
+        },
+        {
+          "text": "2035년까지",
+          "start": 4.25,
+          "end": 5.432
+        },
+        {
+          "text": "국방",
+          "start": 5.432,
+          "end": 5.77
+        },
+        {
+          "text": "관련",
+          "start": 5.77,
+          "end": 6.107
+        },
+        {
+          "text": "지출을",
+          "start": 6.107,
+          "end": 6.614
+        },
+        {
+          "text": "국내총생산의",
+          "start": 6.614,
+          "end": 7.627
+        },
+        {
+          "text": "5퍼센트로",
+          "start": 7.627,
+          "end": 8.471
+        },
+        {
+          "text": "늘리기로",
+          "start": 8.471,
+          "end": 9.146
+        },
+        {
+          "text": "했습니다.",
+          "start": 9.146,
+          "end": 9.99
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/tick.mp3",
+          "at": 0.12,
+          "volume": 0.26,
+          "name": "tick"
+        },
+        {
+          "src": "sfx/ding.mp3",
+          "at": 1.22,
+          "volume": 0.38,
+          "name": "ding"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "start": 18808,
+      "dur": 304,
+      "media": {
+        "type": "motion",
+        "src": "media/75_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/75.wav",
+      "narration": "독일은 2024년에야 나토가 오래 요구해 온 국방비 2퍼센트 기준을 맞췄습니다. 그런데 목표는 이제 그보다 훨씬 높아졌습니다.",
+      "words": [
+        {
+          "text": "독일은",
+          "start": 0.0,
+          "end": 0.514
+        },
+        {
+          "text": "2024년에야",
+          "start": 0.514,
+          "end": 1.713
+        },
+        {
+          "text": "나토가",
+          "start": 1.713,
+          "end": 2.227
+        },
+        {
+          "text": "오래",
+          "start": 2.227,
+          "end": 2.569
+        },
+        {
+          "text": "요구해",
+          "start": 2.569,
+          "end": 3.083
+        },
+        {
+          "text": "온",
+          "start": 3.083,
+          "end": 3.254
+        },
+        {
+          "text": "국방비",
+          "start": 3.254,
+          "end": 3.768
+        },
+        {
+          "text": "2퍼센트",
+          "start": 3.768,
+          "end": 4.453
+        },
+        {
+          "text": "기준을",
+          "start": 4.453,
+          "end": 4.967
+        },
+        {
+          "text": "맞췄습니다.",
+          "start": 4.967,
+          "end": 5.995
+        },
+        {
+          "text": "그런데",
+          "start": 5.995,
+          "end": 6.508
+        },
+        {
+          "text": "목표는",
+          "start": 6.508,
+          "end": 7.022
+        },
+        {
+          "text": "이제",
+          "start": 7.022,
+          "end": 7.365
+        },
+        {
+          "text": "그보다",
+          "start": 7.365,
+          "end": 7.879
+        },
+        {
+          "text": "훨씬",
+          "start": 7.879,
+          "end": 8.221
+        },
+        {
+          "text": "높아졌습니다.",
+          "start": 8.221,
+          "end": 9.42
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "start": 19112,
+      "dur": 182,
+      "media": {
+        "type": "footage",
+        "src": "footage/vw.mp4",
+        "motion": "zoom_in"
+      },
+      "audio": "audio/76.wav",
+      "narration": "안보를 위해 써야 할 돈이 늘수록, 성장을 위해 쓸 수 있는 몫은 그만큼 줄어듭니다.",
+      "words": [
+        {
+          "text": "안보를",
+          "start": 0.0,
+          "end": 0.458
+        },
+        {
+          "text": "위해",
+          "start": 0.458,
+          "end": 0.763
+        },
+        {
+          "text": "써야",
+          "start": 0.763,
+          "end": 1.069
+        },
+        {
+          "text": "할",
+          "start": 1.069,
+          "end": 1.221
+        },
+        {
+          "text": "돈이",
+          "start": 1.221,
+          "end": 1.526
+        },
+        {
+          "text": "늘수록,",
+          "start": 1.526,
+          "end": 2.137
+        },
+        {
+          "text": "성장을",
+          "start": 2.137,
+          "end": 2.595
+        },
+        {
+          "text": "위해",
+          "start": 2.595,
+          "end": 2.9
+        },
+        {
+          "text": "쓸",
+          "start": 2.9,
+          "end": 3.053
+        },
+        {
+          "text": "수",
+          "start": 3.053,
+          "end": 3.206
+        },
+        {
+          "text": "있는",
+          "start": 3.206,
+          "end": 3.511
+        },
+        {
+          "text": "몫은",
+          "start": 3.511,
+          "end": 3.816
+        },
+        {
+          "text": "그만큼",
+          "start": 3.816,
+          "end": 4.274
+        },
+        {
+          "text": "줄어듭니다.",
+          "start": 4.274,
+          "end": 5.19
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 77,
+      "start": 19294,
+      "dur": 290,
+      "media": {
+        "type": "motion",
+        "src": "media/77_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/77.wav",
+      "narration": "지금까지 본 내용을 한 줄로 줄이면 이렇습니다. 유럽은 가난해진 게 아니라, 부자가 되는 방식이 바뀌는 속도를 따라가지 못하고 있습니다.",
+      "words": [
+        {
+          "text": "지금까지",
+          "start": 0.0,
+          "end": 0.614
+        },
+        {
+          "text": "본",
+          "start": 0.614,
+          "end": 0.768
+        },
+        {
+          "text": "내용을",
+          "start": 0.768,
+          "end": 1.229
+        },
+        {
+          "text": "한",
+          "start": 1.229,
+          "end": 1.383
+        },
+        {
+          "text": "줄로",
+          "start": 1.383,
+          "end": 1.69
+        },
+        {
+          "text": "줄이면",
+          "start": 1.69,
+          "end": 2.151
+        },
+        {
+          "text": "이렇습니다.",
+          "start": 2.151,
+          "end": 3.072
+        },
+        {
+          "text": "유럽은",
+          "start": 3.072,
+          "end": 3.533
+        },
+        {
+          "text": "가난해진",
+          "start": 3.533,
+          "end": 4.148
+        },
+        {
+          "text": "게",
+          "start": 4.148,
+          "end": 4.301
+        },
+        {
+          "text": "아니라,",
+          "start": 4.301,
+          "end": 4.916
+        },
+        {
+          "text": "부자가",
+          "start": 4.916,
+          "end": 5.377
+        },
+        {
+          "text": "되는",
+          "start": 5.377,
+          "end": 5.684
+        },
+        {
+          "text": "방식이",
+          "start": 5.684,
+          "end": 6.145
+        },
+        {
+          "text": "바뀌는",
+          "start": 6.145,
+          "end": 6.606
+        },
+        {
+          "text": "속도를",
+          "start": 6.606,
+          "end": 7.067
+        },
+        {
+          "text": "따라가지",
+          "start": 7.067,
+          "end": 7.681
+        },
+        {
+          "text": "못하고",
+          "start": 7.681,
+          "end": 8.142
+        },
+        {
+          "text": "있습니다.",
+          "start": 8.142,
+          "end": 8.91
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.4,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "start": 19584,
+      "dur": 297,
+      "media": {
+        "type": "footage",
+        "src": "footage/brussels.mp4",
+        "motion": "zoom_in",
+        "startFrom": 473
+      },
+      "audio": "audio/78.wav",
+      "narration": "미국은 기술과 자본으로, 중국은 제조와 규모로 달려가는 사이, 유럽은 규칙과 합의를 만드는 데 시간을 쓰고 있다는 지적도 나옵니다.",
+      "words": [
+        {
+          "text": "미국은",
+          "start": 0.0,
+          "end": 0.485
+        },
+        {
+          "text": "기술과",
+          "start": 0.485,
+          "end": 0.971
+        },
+        {
+          "text": "자본으로,",
+          "start": 0.971,
+          "end": 1.78
+        },
+        {
+          "text": "중국은",
+          "start": 1.78,
+          "end": 2.265
+        },
+        {
+          "text": "제조와",
+          "start": 2.265,
+          "end": 2.75
+        },
+        {
+          "text": "규모로",
+          "start": 2.75,
+          "end": 3.236
+        },
+        {
+          "text": "달려가는",
+          "start": 3.236,
+          "end": 3.883
+        },
+        {
+          "text": "사이,",
+          "start": 3.883,
+          "end": 4.368
+        },
+        {
+          "text": "유럽은",
+          "start": 4.368,
+          "end": 4.854
+        },
+        {
+          "text": "규칙과",
+          "start": 4.854,
+          "end": 5.339
+        },
+        {
+          "text": "합의를",
+          "start": 5.339,
+          "end": 5.824
+        },
+        {
+          "text": "만드는",
+          "start": 5.824,
+          "end": 6.31
+        },
+        {
+          "text": "데",
+          "start": 6.31,
+          "end": 6.471
+        },
+        {
+          "text": "시간을",
+          "start": 6.471,
+          "end": 6.957
+        },
+        {
+          "text": "쓰고",
+          "start": 6.957,
+          "end": 7.28
+        },
+        {
+          "text": "있다는",
+          "start": 7.28,
+          "end": 7.766
+        },
+        {
+          "text": "지적도",
+          "start": 7.766,
+          "end": 8.251
+        },
+        {
+          "text": "나옵니다.",
+          "start": 8.251,
+          "end": 9.06
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    },
+    {
+      "id": 79,
+      "start": 19881,
+      "dur": 47,
+      "media": {
+        "type": "motion",
+        "src": "media/79_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/79.wav",
+      "narration": "정리해 보겠습니다.",
+      "words": [
+        {
+          "text": "정리해",
+          "start": 0.0,
+          "end": 0.33
+        },
+        {
+          "text": "보겠습니다.",
+          "start": 0.33,
+          "end": 1.08
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.02,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.3,
+          "volume": 0.26,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.59,
+          "volume": 0.26,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "start": 19928,
+      "dur": 238,
+      "media": {
+        "type": "motion",
+        "src": "media/80_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/80.wav",
+      "narration": "유럽의 부는 제국에서, 전후 원조와 통합에서, 그리고 값싼 러시아 에너지와 중국 시장에서 왔습니다.",
+      "words": [
+        {
+          "text": "유럽의",
+          "start": 0.0,
+          "end": 0.509
+        },
+        {
+          "text": "부는",
+          "start": 0.509,
+          "end": 0.848
+        },
+        {
+          "text": "제국에서,",
+          "start": 0.848,
+          "end": 1.695
+        },
+        {
+          "text": "전후",
+          "start": 1.695,
+          "end": 2.034
+        },
+        {
+          "text": "원조와",
+          "start": 2.034,
+          "end": 2.543
+        },
+        {
+          "text": "통합에서,",
+          "start": 2.543,
+          "end": 3.391
+        },
+        {
+          "text": "그리고",
+          "start": 3.391,
+          "end": 3.899
+        },
+        {
+          "text": "값싼",
+          "start": 3.899,
+          "end": 4.238
+        },
+        {
+          "text": "러시아",
+          "start": 4.238,
+          "end": 4.747
+        },
+        {
+          "text": "에너지와",
+          "start": 4.747,
+          "end": 5.425
+        },
+        {
+          "text": "중국",
+          "start": 5.425,
+          "end": 5.764
+        },
+        {
+          "text": "시장에서",
+          "start": 5.764,
+          "end": 6.442
+        },
+        {
+          "text": "왔습니다.",
+          "start": 6.442,
+          "end": 7.29
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.16,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.44,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.72,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 1.0,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "start": 20166,
+      "dur": 251,
+      "media": {
+        "type": "motion",
+        "src": "media/81_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/81.wav",
+      "narration": "지금은 그 원천이 하나씩 마르는 동안, 에너지 충격과 나랏빚, 브렉시트, 인구 감소가 한꺼번에 겹쳐 있습니다.",
+      "words": [
+        {
+          "text": "지금은",
+          "start": 0.0,
+          "end": 0.49
+        },
+        {
+          "text": "그",
+          "start": 0.49,
+          "end": 0.654
+        },
+        {
+          "text": "원천이",
+          "start": 0.654,
+          "end": 1.144
+        },
+        {
+          "text": "하나씩",
+          "start": 1.144,
+          "end": 1.634
+        },
+        {
+          "text": "마르는",
+          "start": 1.634,
+          "end": 2.124
+        },
+        {
+          "text": "동안,",
+          "start": 2.124,
+          "end": 2.614
+        },
+        {
+          "text": "에너지",
+          "start": 2.614,
+          "end": 3.105
+        },
+        {
+          "text": "충격과",
+          "start": 3.105,
+          "end": 3.595
+        },
+        {
+          "text": "나랏빚,",
+          "start": 3.595,
+          "end": 4.249
+        },
+        {
+          "text": "브렉시트,",
+          "start": 4.249,
+          "end": 5.066
+        },
+        {
+          "text": "인구",
+          "start": 5.066,
+          "end": 5.392
+        },
+        {
+          "text": "감소가",
+          "start": 5.392,
+          "end": 5.883
+        },
+        {
+          "text": "한꺼번에",
+          "start": 5.883,
+          "end": 6.536
+        },
+        {
+          "text": "겹쳐",
+          "start": 6.536,
+          "end": 6.863
+        },
+        {
+          "text": "있습니다.",
+          "start": 6.863,
+          "end": 7.68
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.16,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.44,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.72,
+          "volume": 0.32,
+          "name": "pop"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 1.0,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "start": 20417,
+      "dur": 300,
+      "media": {
+        "type": "motion",
+        "src": "media/82_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/82.wav",
+      "narration": "그래도 유럽이 끝났다고 말하기는 이릅니다. 구매력 기준으로는 여전히 미국과 맞먹는 거대한 경제이고, 개혁의 설계도도 이미 나와 있습니다.",
+      "words": [
+        {
+          "text": "그래도",
+          "start": 0.03,
+          "end": 0.495
+        },
+        {
+          "text": "유럽이",
+          "start": 0.495,
+          "end": 0.96
+        },
+        {
+          "text": "끝났다고",
+          "start": 0.96,
+          "end": 1.58
+        },
+        {
+          "text": "말하기는",
+          "start": 1.58,
+          "end": 2.2
+        },
+        {
+          "text": "이릅니다.",
+          "start": 2.2,
+          "end": 2.975
+        },
+        {
+          "text": "구매력",
+          "start": 2.975,
+          "end": 3.44
+        },
+        {
+          "text": "기준으로는",
+          "start": 3.44,
+          "end": 4.215
+        },
+        {
+          "text": "여전히",
+          "start": 4.215,
+          "end": 4.68
+        },
+        {
+          "text": "미국과",
+          "start": 4.68,
+          "end": 5.145
+        },
+        {
+          "text": "맞먹는",
+          "start": 5.145,
+          "end": 5.61
+        },
+        {
+          "text": "거대한",
+          "start": 5.61,
+          "end": 6.075
+        },
+        {
+          "text": "경제이고,",
+          "start": 6.075,
+          "end": 6.85
+        },
+        {
+          "text": "개혁의",
+          "start": 6.85,
+          "end": 7.315
+        },
+        {
+          "text": "설계도도",
+          "start": 7.315,
+          "end": 7.935
+        },
+        {
+          "text": "이미",
+          "start": 7.935,
+          "end": 8.245
+        },
+        {
+          "text": "나와",
+          "start": 8.245,
+          "end": 8.555
+        },
+        {
+          "text": "있습니다.",
+          "start": 8.555,
+          "end": 9.33
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/whoosh.mp3",
+          "at": 0.0,
+          "volume": 0.42,
+          "name": "whoosh"
+        },
+        {
+          "src": "sfx/pop.mp3",
+          "at": 0.52,
+          "volume": 0.32,
+          "name": "pop"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "start": 20717,
+      "dur": 120,
+      "media": {
+        "type": "motion",
+        "src": "media/83_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/83.wav",
+      "narration": "결국 관건은 설계도를 실제로 실행할 수 있느냐입니다.",
+      "words": [
+        {
+          "text": "결국",
+          "start": 0.0,
+          "end": 0.31
+        },
+        {
+          "text": "관건은",
+          "start": 0.31,
+          "end": 0.776
+        },
+        {
+          "text": "설계도를",
+          "start": 0.776,
+          "end": 1.397
+        },
+        {
+          "text": "실제로",
+          "start": 1.397,
+          "end": 1.863
+        },
+        {
+          "text": "실행할",
+          "start": 1.863,
+          "end": 2.328
+        },
+        {
+          "text": "수",
+          "start": 2.328,
+          "end": 2.483
+        },
+        {
+          "text": "있느냐입니다.",
+          "start": 2.483,
+          "end": 3.57
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.26,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "start": 20837,
+      "dur": 262,
+      "media": {
+        "type": "motion",
+        "src": "media/84_motion.mp4",
+        "motion": "none"
+      },
+      "audio": "audio/84.wav",
+      "narration": "그리고 유로는 여전히 달러 다음으로 세계 중앙은행들이 많이 쥐고 있는 통화입니다. 유럽의 저력이 사라진 건 아니라는 뜻입니다.",
+      "words": [
+        {
+          "text": "그리고",
+          "start": 0.0,
+          "end": 0.452
+        },
+        {
+          "text": "유로는",
+          "start": 0.452,
+          "end": 0.903
+        },
+        {
+          "text": "여전히",
+          "start": 0.903,
+          "end": 1.355
+        },
+        {
+          "text": "달러",
+          "start": 1.355,
+          "end": 1.656
+        },
+        {
+          "text": "다음으로",
+          "start": 1.656,
+          "end": 2.258
+        },
+        {
+          "text": "세계",
+          "start": 2.258,
+          "end": 2.559
+        },
+        {
+          "text": "중앙은행들이",
+          "start": 2.559,
+          "end": 3.463
+        },
+        {
+          "text": "많이",
+          "start": 3.463,
+          "end": 3.764
+        },
+        {
+          "text": "쥐고",
+          "start": 3.764,
+          "end": 4.065
+        },
+        {
+          "text": "있는",
+          "start": 4.065,
+          "end": 4.366
+        },
+        {
+          "text": "통화입니다.",
+          "start": 4.366,
+          "end": 5.269
+        },
+        {
+          "text": "유럽의",
+          "start": 5.269,
+          "end": 5.721
+        },
+        {
+          "text": "저력이",
+          "start": 5.721,
+          "end": 6.173
+        },
+        {
+          "text": "사라진",
+          "start": 6.173,
+          "end": 6.624
+        },
+        {
+          "text": "건",
+          "start": 6.624,
+          "end": 6.775
+        },
+        {
+          "text": "아니라는",
+          "start": 6.775,
+          "end": 7.377
+        },
+        {
+          "text": "뜻입니다.",
+          "start": 7.377,
+          "end": 8.13
+        }
+      ],
+      "cards": [],
+      "sfx": [
+        {
+          "src": "sfx/impact.mp3",
+          "at": 0.0,
+          "volume": 0.45,
+          "name": "impact"
+        },
+        {
+          "src": "sfx/marker.mp3",
+          "at": 0.47,
+          "volume": 0.32,
+          "name": "marker"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "start": 21099,
+      "dur": 256,
+      "media": {
+        "type": "footage",
+        "src": "footage/paris.mp4",
+        "motion": "zoom_in",
+        "startFrom": 304
+      },
+      "audio": "audio/85.wav",
+      "narration": "한때 세계의 부를 쥐었던 대륙이 다음 10년을 어떻게 맞을지, 앞으로도 계속 지켜보겠습니다. 시청해 주셔서 감사합니다.",
+      "words": [
+        {
+          "text": "한때",
+          "start": 0.0,
+          "end": 0.316
+        },
+        {
+          "text": "세계의",
+          "start": 0.316,
+          "end": 0.79
+        },
+        {
+          "text": "부를",
+          "start": 0.79,
+          "end": 1.107
+        },
+        {
+          "text": "쥐었던",
+          "start": 1.107,
+          "end": 1.581
+        },
+        {
+          "text": "대륙이",
+          "start": 1.581,
+          "end": 2.055
+        },
+        {
+          "text": "다음",
+          "start": 2.055,
+          "end": 2.371
+        },
+        {
+          "text": "10년을",
+          "start": 2.371,
+          "end": 3.003
+        },
+        {
+          "text": "어떻게",
+          "start": 3.003,
+          "end": 3.478
+        },
+        {
+          "text": "맞을지,",
+          "start": 3.478,
+          "end": 4.11
+        },
+        {
+          "text": "앞으로도",
+          "start": 4.11,
+          "end": 4.742
+        },
+        {
+          "text": "계속",
+          "start": 4.742,
+          "end": 5.058
+        },
+        {
+          "text": "지켜보겠습니다.",
+          "start": 5.058,
+          "end": 6.323
+        },
+        {
+          "text": "시청해",
+          "start": 6.323,
+          "end": 6.797
+        },
+        {
+          "text": "주셔서",
+          "start": 6.797,
+          "end": 7.272
+        },
+        {
+          "text": "감사합니다.",
+          "start": 7.272,
+          "end": 8.22
+        }
+      ],
+      "cards": [],
+      "sfx": []
+    }
+  ],
+  "bgm": {
+    "src": "audio/bgm.mp3",
+    "volume": 0.1
+  }
+}

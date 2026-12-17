@@ -1,0 +1,142 @@
+<!doctype html>
+<!--
+  news-line: 추세 선 그래프(뉴스영상자동화ai). registry mk-line-graph 연출(선이 그려지며 점이 팝, 값 라벨이
+  그리기 앞부분을 따라감)을 데이터 주입형으로 다시 만든 블록.
+
+  Variables:
+    title, subtitle, source (string)
+    labels      (json string[]) x축 이름. 예: ["2021","2022","2023","2024"]
+    values      (json number[]) 값
+    valueLabels (json string[]) 점 위 글자(없으면 숫자). 첫·마지막 점은 항상 표시, 5개 이하면 전부 표시
+  Envelope: 제목 0.05~0.65s → 축 0.5s → 선 0.9s 부터 1.6s 동안 그림(power2.inOut) → 마지막 점 강조 펄스 → HOLD
+-->
+<html
+  lang="ko"
+  data-composition-id="news-line"
+  data-composition-duration="6"
+  data-composition-variables='[
+    { "id": "title", "type": "string", "role": "content", "label": "제목", "default": "제목" },
+    { "id": "subtitle", "type": "string", "role": "content", "label": "부제", "default": "" },
+    { "id": "labels", "type": "json", "role": "content", "label": "x축", "default": ["A", "B", "C"] },
+    { "id": "values", "type": "json", "role": "content", "label": "값", "default": [10, 14, 20] },
+    { "id": "valueLabels", "type": "json", "role": "content", "label": "값 글자", "default": [] },
+    { "id": "source", "type": "string", "role": "content", "label": "출처", "default": "" }
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <title>News Line</title>
+  </head>
+  <body>
+    <template>
+      <div id="root" data-composition-id="news-line" data-duration="6" data-fps="30">
+        <style>
+          @font-face { font-family: "Black Han Sans"; src: url("assets/fonts/BlackHanSans-Regular.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 700; src: url("assets/fonts/GothicA1-Bold.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 900; src: url("assets/fonts/GothicA1-Black.ttf"); }
+          #root { position: relative; width: 100%; height: 100%; color: var(--fg, #f3f7f4);
+            font-family: var(--font-body, "Gothic A1", sans-serif); overflow: hidden; }
+          #root .nl-wrap { position: absolute; left: 10%; right: 10%; top: 7%; bottom: 26%; }
+          #root .nl-title { font-family: var(--font-display, "Black Han Sans", sans-serif); font-size: 76px;
+            line-height: 1.1; white-space: nowrap; clip-path: inset(0 100% 0 0); }
+          #root .nl-sub { margin-top: 14px; font-size: 34px; font-weight: 700; color: #a9c2b5; opacity: 0; }
+          #root .nl-svg { position: absolute; left: 0; right: 0; top: 190px; width: 100%; height: calc(100% - 250px); overflow: visible; }
+          #root .nl-grid { stroke: rgba(255,255,255,0.12); stroke-width: 1.5; opacity: 0; }
+          #root .nl-path { fill: none; stroke: var(--brand, #ff9b2f); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+          #root .nl-area { fill: var(--brand, #ff9b2f); opacity: 0; }
+          #root .nl-dot { fill: #f3f7f4; }
+          #root .nl-dot.last { fill: var(--brand, #ff9b2f); }
+          #root .nl-axis { font-size: 36px; font-weight: 700; fill: #d9e6df; text-anchor: middle; opacity: 0; }
+          #root .nl-val { font-family: var(--font-display, "Black Han Sans", sans-serif); font-size: 52px; fill: #fff; text-anchor: middle; opacity: 0; }
+          #root .nl-val.last { fill: var(--brand, #ff9b2f); font-size: 66px; }
+          #root .nl-source { position: absolute; left: 0; bottom: 0; font-size: 26px; color: #86a294; opacity: 0; }
+        </style>
+        <div class="nl-wrap">
+          <div class="nl-title"></div>
+          <div class="nl-sub"></div>
+          <svg class="nl-svg" viewBox="0 0 1536 520" preserveAspectRatio="xMidYMid meet">
+            <g class="nl-grids"></g>
+            <path class="nl-area" d="" />
+            <path class="nl-path" d="" />
+            <g class="nl-dots"></g>
+            <g class="nl-axes"></g>
+            <g class="nl-vals"></g>
+          </svg>
+          <div class="nl-source"></div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+        <script>
+          (function () {
+            "use strict";
+            var root = document.getElementById("root");
+            var vars = window.__hyperframes && window.__hyperframes.getVariables ? window.__hyperframes.getVariables() : {};
+            var arr = function (v) { if (Array.isArray(v)) return v; try { var p = JSON.parse(v); return Array.isArray(p) ? p : []; } catch (e) { return []; } };
+            var labels = arr(vars.labels), values = arr(vars.values).map(Number), vl = arr(vars.valueLabels);
+            var n = Math.max(2, Math.min(labels.length, values.length));
+            root.querySelector(".nl-title").textContent = vars.title || "";
+            root.querySelector(".nl-sub").textContent = vars.subtitle || "";
+            root.querySelector(".nl-source").textContent = vars.source || "";
+            var NS = "http://www.w3.org/2000/svg", W = 1536, BASE = 450, TOP = 70, PAD = 90;
+            var maxV = Math.max.apply(null, values), minV = Math.min.apply(null, values);
+            var lo = Math.max(0, minV - (maxV - minV) * 0.35), span = Math.max(1e-6, maxV - lo);
+            var xs = [], ys = [];
+            for (var i = 0; i < n; i++) {
+              xs.push(PAD + (i * (W - 2 * PAD)) / (n - 1));
+              ys.push(BASE - ((values[i] - lo) / span) * (BASE - TOP));
+            }
+            var d = "M " + xs[0] + " " + ys[0];
+            var len = 0;
+            for (var j = 1; j < n; j++) { d += " L " + xs[j] + " " + ys[j]; len += Math.hypot(xs[j] - xs[j - 1], ys[j] - ys[j - 1]); }
+            var path = root.querySelector(".nl-path");
+            path.setAttribute("d", d);
+            path.style.strokeDasharray = len; path.style.strokeDashoffset = len;
+            root.querySelector(".nl-area").setAttribute("d", d + " L " + xs[n - 1] + " " + BASE + " L " + xs[0] + " " + BASE + " Z");
+            var grids = root.querySelector(".nl-grids");
+            for (var g = 0; g <= 3; g++) {
+              var gy = BASE - (g * (BASE - TOP)) / 3, gl = document.createElementNS(NS, "line");
+              gl.setAttribute("x1", 0); gl.setAttribute("x2", W); gl.setAttribute("y1", gy); gl.setAttribute("y2", gy);
+              gl.setAttribute("class", "nl-grid"); grids.appendChild(gl);
+            }
+            var dots = [], axes = [], vals = [], showAll = n <= 5;
+            for (var k = 0; k < n; k++) {
+              var last = k === n - 1;
+              var c = document.createElementNS(NS, "circle");
+              c.setAttribute("cx", xs[k]); c.setAttribute("cy", ys[k]); c.setAttribute("r", 0);
+              c.setAttribute("class", "nl-dot" + (last ? " last" : "")); root.querySelector(".nl-dots").appendChild(c); dots.push(c);
+              var a = document.createElementNS(NS, "text");
+              a.setAttribute("x", xs[k]); a.setAttribute("y", BASE + 50); a.setAttribute("class", "nl-axis");
+              a.textContent = labels[k] == null ? "" : String(labels[k]); root.querySelector(".nl-axes").appendChild(a); axes.push(a);
+              if (showAll || k === 0 || last) {
+                var t = document.createElementNS(NS, "text");
+                t.setAttribute("x", xs[k]); t.setAttribute("y", ys[k] - 28); t.setAttribute("class", "nl-val" + (last ? " last" : ""));
+                t.textContent = vl[k] != null && vl[k] !== "" ? String(vl[k]) : Math.round(values[k]).toLocaleString("en-US");
+                root.querySelector(".nl-vals").appendChild(t); vals.push([k, t]);
+              }
+            }
+            var tl = gsap.timeline({ paused: true });
+            tl.to(root.querySelector(".nl-title"), { clipPath: "inset(0 0% 0 0)", duration: 0.6, ease: "power2.inOut" }, 0.05);
+            tl.to(root.querySelector(".nl-sub"), { opacity: 1, duration: 0.4 }, 0.45);
+            tl.to(root.querySelectorAll(".nl-grid"), { opacity: 1, duration: 0.4, stagger: 0.05 }, 0.5);
+            tl.to(axes, { opacity: 1, duration: 0.35, stagger: 0.05 }, 0.6);
+            var DRAW_AT = 0.9, DRAW = 1.6;
+            tl.to(path, { strokeDashoffset: 0, duration: DRAW, ease: "power2.inOut" }, DRAW_AT);
+            tl.to(root.querySelector(".nl-area"), { opacity: 0.14, duration: 0.6 }, DRAW_AT + DRAW * 0.6);
+            dots.forEach(function (dot, k) {
+              var at = DRAW_AT + (DRAW * k) / (n - 1);
+              tl.to(dot, { attr: { r: k === n - 1 ? 14 : 9 }, duration: 0.25, ease: "back.out(3)" }, at);
+            });
+            vals.forEach(function (p) {
+              var at = DRAW_AT + (DRAW * p[0]) / (n - 1) + 0.08;
+              tl.fromTo(p[1], { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, at);
+            });
+            tl.to(dots[n - 1], { attr: { r: 20 }, duration: 0.18, yoyo: true, repeat: 1, ease: "power2.out" }, DRAW_AT + DRAW + 0.1);
+            tl.to(root.querySelector(".nl-source"), { opacity: 1, duration: 0.4 }, DRAW_AT + DRAW + 0.2);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["news-line"] = tl;
+            tl.seek(0);
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

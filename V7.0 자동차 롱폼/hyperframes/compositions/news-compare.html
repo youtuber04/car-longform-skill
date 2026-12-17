@@ -1,0 +1,90 @@
+<!doctype html>
+<!--
+  news-compare: 두 수치 전후 비교(뉴스영상자동화ai). "51.9% → 42.9%" 같은 변화를 좌(이전, 회색) → 우(이후, 주황)로.
+  registry headline-slam 의 착지(scale→1, expo.out) 와 count-up 의 착지 펄스를 숫자 카드에 적용.
+
+  Variables (string): title, left_label, left_value, right_label, right_value, note
+  Envelope: 제목 0.05s → 왼쪽 값 0.5s 착지 → 화살표 1.0~1.6s 그림 → 오른쪽 값 1.6s 착지+펄스 → 메모 2.2s → HOLD
+-->
+<html
+  lang="ko"
+  data-composition-id="news-compare"
+  data-composition-duration="6"
+  data-composition-variables='[
+    { "id": "title", "type": "string", "role": "content", "label": "제목", "default": "제목" },
+    { "id": "left_label", "type": "string", "role": "content", "label": "왼쪽 이름", "default": "이전" },
+    { "id": "left_value", "type": "string", "role": "content", "label": "왼쪽 값", "default": "51.9%" },
+    { "id": "right_label", "type": "string", "role": "content", "label": "오른쪽 이름", "default": "이후" },
+    { "id": "right_value", "type": "string", "role": "content", "label": "오른쪽 값", "default": "42.9%" },
+    { "id": "note", "type": "string", "role": "content", "label": "메모", "default": "" }
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <title>News Compare</title>
+  </head>
+  <body>
+    <template>
+      <div id="root" data-composition-id="news-compare" data-duration="6" data-fps="30">
+        <style>
+          @font-face { font-family: "Black Han Sans"; src: url("assets/fonts/BlackHanSans-Regular.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 700; src: url("assets/fonts/GothicA1-Bold.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 900; src: url("assets/fonts/GothicA1-Black.ttf"); }
+          #root { position: relative; width: 100%; height: 100%; color: var(--fg, #f3f7f4);
+            font-family: var(--font-body, "Gothic A1", sans-serif); overflow: hidden; }
+          #root .nc-title { position: absolute; left: 0; right: 0; top: 110px; text-align: center; font-weight: 900;
+            font-size: 66px; white-space: nowrap; opacity: 0; }
+          #root .nc-row { position: absolute; left: 6%; right: 6%; top: 250px; height: 460px; display: flex;
+            align-items: center; justify-content: space-between; }
+          #root .nc-col { width: 40%; text-align: center; }
+          #root .nc-lab { font-size: 44px; font-weight: 700; color: #b9cdc2; margin-bottom: 18px; }
+          #root .nc-val { font-family: var(--font-display, "Black Han Sans", sans-serif); line-height: 1; white-space: nowrap; }
+          #root .nc-left .nc-val { font-size: 150px; color: #9fb6aa; }
+          #root .nc-right .nc-val { font-size: 190px; color: var(--brand, #ff9b2f);
+            text-shadow: 0 18px 60px rgba(255, 155, 47, 0.28); }
+          #root .nc-arrow { width: 20%; height: 120px; overflow: visible; }
+          #root .nc-arrow path { fill: none; stroke: #f3f7f4; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+          #root .nc-note { position: absolute; left: 0; right: 0; top: 730px; text-align: center; font-size: 42px;
+            font-weight: 700; color: #a9c2b5; white-space: nowrap; opacity: 0; }
+        </style>
+        <div class="nc-title"></div>
+        <div class="nc-row">
+          <div class="nc-col nc-left"><div class="nc-lab"></div><div class="nc-val"></div></div>
+          <svg class="nc-arrow" viewBox="0 0 300 120"><path class="nc-shaft" d="M 20 60 L 270 60" /><path class="nc-head" d="M 225 20 L 275 60 L 225 100" /></svg>
+          <div class="nc-col nc-right"><div class="nc-lab"></div><div class="nc-val"></div></div>
+        </div>
+        <div class="nc-note"></div>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+        <script>
+          (function () {
+            "use strict";
+            var root = document.getElementById("root");
+            var v = window.__hyperframes && window.__hyperframes.getVariables ? window.__hyperframes.getVariables() : {};
+            var q = function (s) { return root.querySelector(s); };
+            q(".nc-title").textContent = v.title || "";
+            q(".nc-left .nc-lab").textContent = v.left_label || "";
+            q(".nc-left .nc-val").textContent = v.left_value || "";
+            q(".nc-right .nc-lab").textContent = v.right_label || "";
+            q(".nc-right .nc-val").textContent = v.right_value || "";
+            q(".nc-note").textContent = v.note || "";
+            var shaft = q(".nc-shaft"), head = q(".nc-head");
+            shaft.style.strokeDasharray = 250; shaft.style.strokeDashoffset = 250;
+            head.style.strokeDasharray = 130; head.style.strokeDashoffset = 130;
+            var tl = gsap.timeline({ paused: true });
+            tl.fromTo(q(".nc-title"), { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.05);
+            tl.fromTo(q(".nc-left"), { opacity: 0, scale: 1.35 }, { opacity: 1, scale: 1, duration: 0.55, ease: "expo.out" }, 0.5);
+            tl.to(shaft, { strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut" }, 1.05);
+            tl.to(head, { strokeDashoffset: 0, duration: 0.25, ease: "power2.out" }, 1.4);
+            tl.fromTo(q(".nc-right"), { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.6, ease: "expo.out" }, 1.6);
+            tl.to(q(".nc-right .nc-val"), { scale: 1.07, duration: 0.16, ease: "power3.out" }, 2.2);
+            tl.to(q(".nc-right .nc-val"), { scale: 1, duration: 0.16, ease: "power2.out" }, 2.36);
+            tl.fromTo(q(".nc-note"), { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 2.3);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["news-compare"] = tl;
+            tl.seek(0);
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

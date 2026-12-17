@@ -1,0 +1,8 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+*.bak*
+node_modules/
+assets/vosk/
+assets/voice_ref/

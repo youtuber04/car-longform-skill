@@ -1,0 +1,27 @@
+{
+  "whoosh": {
+    "credit": "\"Whoosh\" by qubodup (https://freesound.org/people/qubodup/sounds/60013/), CC0",
+    "license": "CC0 1.0",
+    "from": "github Barty-Bart/motion-graphics sound-effects default_kit"
+  },
+  "pop": {
+    "credit": "\"POP SFX Neutral\" by ethernel0 (https://freesound.org/people/ethernel0/sounds/776016/), CC0",
+    "license": "CC0 1.0",
+    "from": "github Barty-Bart/motion-graphics sound-effects default_kit"
+  },
+  "tick": {
+    "credit": "\"Click / Tick\" by Squirrel_404 (https://freesound.org/people/Squirrel_404/sounds/683048/), CC0",
+    "license": "CC0 1.0",
+    "from": "github Barty-Bart/motion-graphics sound-effects default_kit"
+  },
+  "riser": {
+    "credit": "\"Cinematic Riser #3 subtle\" by BeaconStudio (https://freesound.org/people/BeaconStudio/sounds/859482/), CC0",
+    "license": "CC0 1.0",
+    "from": "github Barty-Bart/motion-graphics sound-effects default_kit"
+  },
+  "click": {
+    "credit": "\"Classic Click\" by adh.dreaming (https://freesound.org/people/adh.dreaming/sounds/671105/), CC0",
+    "license": "CC0 1.0",
+    "from": "github Barty-Bart/motion-graphics sound-effects default_kit"
+  }
+}

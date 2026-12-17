@@ -1,0 +1,15 @@
+# 구글 제미나이 배경음악 요청 문구 (V3.0 차량 리뷰 PiP 모드 기본 = 인터스텔라풍, 사용자 지시 2026-11-08)
+# 설정: gemini.google.com/app 입력창 아래 「음악」 모드 · 길이 「표준」(2~3분) · 보컬 「연주곡」
+# 15분 영상 = 6곡(곡당 2~3분, 앞뒤 조용한 부분 잘라 4초 디졸브로 잇는다). 모자라면 Part 7, 8 … 계속.
+# 영화·작곡가 이름(Interstellar, Hans Zimmer)과 브랜드·사건 단어는 넣지 않는다(거절·저작권). 소리 묘사로만.
+# 신나는 곡·드럼 금지. 실패("didn't generate", "temporary system limit")는 몇 분 뒤 같은 문구로 다시, 4분 넘게 생성 중이면 새로고침 후 다시.
+
+[1곡 — 첫 요청]
+Instrumental background score for a calm car technology documentary. Cinematic space ambient: slow, majestic pipe organ chords, a soft repeating piano motif, warm evolving synth pads and gentle low strings. Vast, emotional and luxurious but quiet, made to sit under a narrator's voice. A minor, about 60 BPM. Mostly sustained, no drums, no percussion, no vocals, no lyrics. Part 1 of 6: begins softly with the piano motif, slowly grows with organ swells.
+
+[2곡부터 — 같은 대화에 이어서]
+Part 2 of 6 for the same instrumental score: same style, same instruments (pipe organ, soft piano motif, synth pads, low strings), same A minor and about 60 BPM. Instrumental only, no vocals, no drums. This part: steady and thoughtful, a little more tension in the middle.
+Part 3 of 6 … This part: hopeful, the organ opens up wider, still calm.
+Part 4 of 6 … This part: quiet suspense, sparse piano notes over a low drone.
+Part 5 of 6 … This part: warm and reflective, gentle strings carry the melody.
+Part 6 of 6 … This part: calm resolution, ends softly on a long held organ chord.

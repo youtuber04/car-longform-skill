@@ -1,0 +1,29 @@
+# 구글 제미나이 배경음악 요청 문구 (V2.3·V3.0 차량 리뷰 기본 = 인터스텔라풍, 사용자 지시 2026-11-08)
+# 설정: gemini.google.com/app 입력창 아래 「음악」 모드 · 길이 「표준」(2~3분) · 보컬 「연주곡」
+# 15분 영상 = 6곡(곡당 2~3분, 앞뒤 조용한 부분 잘라 4초 디졸브로 잇는다). 모자라면 Part 7, 8 … 계속.
+# 영화·작곡가 이름(Interstellar, Hans Zimmer)과 브랜드·사건 단어는 넣지 않는다(거절·저작권). 소리 묘사로만.
+# 신나는 곡·드럼 금지. 실패("didn't generate", "temporary system limit")는 몇 분 뒤 같은 문구로 다시, 4분 넘게 생성 중이면 새로고침 후 다시.
+
+[1곡 — 첫 요청]
+Instrumental background score for a calm car technology documentary. Cinematic space ambient: slow, majestic pipe organ chords, a soft repeating piano motif, warm evolving synth pads and gentle low strings. Vast, emotional and luxurious but quiet, made to sit under a narrator's voice. A minor, about 60 BPM. Mostly sustained, no drums, no percussion, no vocals, no lyrics. Part 1 of 6: begins softly with the piano motif, slowly grows with organ swells.
+
+[2곡부터 — 같은 대화에 이어서]
+Part 2 of 6 for the same instrumental score: same style, same instruments (pipe organ, soft piano motif, synth pads, low strings), same A minor and about 60 BPM. Instrumental only, no vocals, no drums. This part: steady and thoughtful, a little more tension in the middle.
+Part 3 of 6 … This part: hopeful, the organ opens up wider, still calm.
+Part 4 of 6 … This part: quiet suspense, sparse piano notes over a low drone.
+Part 5 of 6 … This part: warm and reflective, gentle strings carry the melody.
+Part 6 of 6 … This part: calm resolution, ends softly on a long held organ chord.
+
+# ── 판매량·순위·랭킹 영상 = 신나는 곡 (사용자 지시 2026-11-10 "배경음악 너무 느려 신나는 음악으로"), 볼륨은 4% — gemini_bgm_mix.py --volume 0.04 (30%·10%도 너무 크다고 지적) ──
+[1곡]
+Instrumental background music for an upbeat car sales ranking video. Energetic, bright and positive modern electronic pop: punchy four-on-the-floor drums, groovy bass, funky guitar plucks, shiny synth chords and claps. Confident, exciting and fun, mixed to sit under a narrator's voice, no loud lead melody. C major, about 120 BPM. No vocals, no lyrics. Part 1 of 8: starts with a catchy synth hook and drives forward.
+[2곡부터 — "Part N of 8" 은 실패가 잦아 아래 형태로]
+Make another instrumental track in the same upbeat electronic pop style: punchy drums, groovy bass, funky guitar plucks, shiny synths and claps, C major, about 120 BPM, no vocals. This one is <bouncy groove with a playful synth riff | bright and driving with bigger chords, like a sunny highway cruise | funky and confident, with slap bass and guitar stabs | an energetic build with rising synths, then a fun dance groove | sunny and cheerful, with bouncy piano chords | modern and sleek, with a pulsing synth bass | a triumphant, positive finale that ends on a clean final hit>.
+
+# ── 차량 리뷰 롱폼(가격 비판·리뷰) = 영상마다 새로 만드는 신나는 곡, 볼륨 4% (사용자 지시 2026-11-12 GV90 영상) ──
+# 판매순위 승인곡을 재사용하지 말고 영상마다 새로 만든다. 한 계정에서 하루 4~5곡이 한도("music generation tool limit"·"Something went wrong") → 모자라면 앞 곡부터 반복되니 사용자에게 알리고 다음 날 보충.
+# 모델이 Flash-Lite 로 바뀌면 곡 없이 대답만 할 수 있다 → 모드 선택에서 Flash(또는 Pro)로 바꾸고 "Please generate the music track now:" 로 시작.
+[1곡]
+Instrumental background music for an upbeat car review video. Energetic, exciting driving music: modern synthwave mixed with light electronic rock, punchy drums, driving bassline, bright arpeggiated synths and crisp guitar chops. Confident and fun, like cruising a highway at night, mixed to sit under a narrator's voice with no loud lead melody. E minor, about 124 BPM. No vocals, no lyrics. Track 1: starts with a catchy synth arpeggio and builds into a steady driving groove.
+[2곡부터]
+Please generate the next music track: an instrumental in the same upbeat synthwave and light electronic rock style, punchy drums, driving bass, bright arpeggiated synths, crisp guitar chops, E minor, about 124 BPM, no vocals. <a bouncy groove with funky bass and bright synth stabs | a fast highway cruise with wide pads and a pulsing bassline | a gritty electronic rock groove with crunchy guitar chops and big drums | an uplifting build with rising synths, then a driving beat | a sleek night-city vibe | a triumphant finale>.

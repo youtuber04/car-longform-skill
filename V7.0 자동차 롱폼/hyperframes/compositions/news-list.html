@@ -1,0 +1,79 @@
+<!doctype html>
+<!--
+  news-list: 핵심 포인트 2~4개(뉴스영상자동화ai). 번호 배지 + 문구가 왼쪽에서 차례로 밀려 들어온다.
+  registry lt-stack-bars 의 와이프 바 + kinetic 계열 스태거를 목록용으로 조합.
+
+  Variables: title (string), items (json string[] 2~4개, 각 22자 안팎)
+  Envelope: 제목 와이프 0.05~0.65s → 항목 0.7s 부터 0.35s 간격(배지 팝 + 바 와이프 + 글자) → HOLD
+-->
+<html
+  lang="ko"
+  data-composition-id="news-list"
+  data-composition-duration="6"
+  data-composition-variables='[
+    { "id": "title", "type": "string", "role": "content", "label": "제목", "default": "제목" },
+    { "id": "items", "type": "json", "role": "content", "label": "항목", "default": ["첫째", "둘째", "셋째"] }
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <title>News List</title>
+  </head>
+  <body>
+    <template>
+      <div id="root" data-composition-id="news-list" data-duration="6" data-fps="30">
+        <style>
+          @font-face { font-family: "Black Han Sans"; src: url("assets/fonts/BlackHanSans-Regular.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 700; src: url("assets/fonts/GothicA1-Bold.ttf"); }
+          @font-face { font-family: "Gothic A1"; font-weight: 900; src: url("assets/fonts/GothicA1-Black.ttf"); }
+          #root { position: relative; width: 100%; height: 100%; color: var(--fg, #f3f7f4);
+            font-family: var(--font-body, "Gothic A1", sans-serif); overflow: hidden; }
+          #root .nli-title { position: absolute; left: 11%; top: 90px; font-family: var(--font-display, "Black Han Sans", sans-serif);
+            font-size: 76px; white-space: nowrap; clip-path: inset(0 100% 0 0); }
+          #root .nli-list { position: absolute; left: 11%; right: 11%; top: 250px; display: flex; flex-direction: column; gap: 34px; }
+          #root .nli-item { position: relative; display: flex; align-items: center; gap: 30px; height: 104px; }
+          #root .nli-bar { position: absolute; inset: 0; background: rgba(255, 255, 255, 0.07); border-left: 8px solid var(--brand, #ff9b2f);
+            border-radius: 10px; transform-origin: left center; }
+          #root .nli-num { position: relative; margin-left: 26px; width: 70px; height: 70px; border-radius: 50%; background: var(--brand, #ff9b2f);
+            color: #10221a; font-family: var(--font-display, "Black Han Sans", sans-serif); font-size: 44px; display: flex;
+            align-items: center; justify-content: center; opacity: 0; }
+          #root .nli-text { position: relative; font-size: 52px; font-weight: 900; white-space: nowrap; opacity: 0; }
+        </style>
+        <div class="nli-title"></div>
+        <div class="nli-list"></div>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+        <script>
+          (function () {
+            "use strict";
+            var root = document.getElementById("root");
+            var v = window.__hyperframes && window.__hyperframes.getVariables ? window.__hyperframes.getVariables() : {};
+            var items = Array.isArray(v.items) ? v.items : (function () { try { return JSON.parse(v.items); } catch (e) { return []; } })();
+            items = items.slice(0, 4);
+            root.querySelector(".nli-title").textContent = v.title || "";
+            var list = root.querySelector(".nli-list");
+            var rows = items.map(function (t, i) {
+              var it = document.createElement("div"); it.className = "nli-item";
+              it.innerHTML = '<div class="nli-bar"></div><div class="nli-num"></div><div class="nli-text"></div>';
+              it.querySelector(".nli-num").textContent = String(i + 1);
+              it.querySelector(".nli-text").textContent = String(t);
+              list.appendChild(it); return it;
+            });
+            // GSAP 가 transform 을 다루는 요소엔 CSS transform 금지 → 초기 상태는 gsap.set 으로
+            gsap.set(root.querySelectorAll(".nli-bar"), { scaleX: 0 });
+            var tl = gsap.timeline({ paused: true });
+            tl.to(root.querySelector(".nli-title"), { clipPath: "inset(0 0% 0 0)", duration: 0.6, ease: "power2.inOut" }, 0.05);
+            rows.forEach(function (it, i) {
+              var at = 0.7 + i * 0.35;
+              tl.to(it.querySelector(".nli-bar"), { scaleX: 1, duration: 0.45, ease: "power3.out" }, at);
+              tl.fromTo(it.querySelector(".nli-num"), { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.5)" }, at + 0.08);
+              tl.fromTo(it.querySelector(".nli-text"), { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, at + 0.15);
+            });
+            window.__timelines = window.__timelines || {};
+            window.__timelines["news-list"] = tl;
+            tl.seek(0);
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

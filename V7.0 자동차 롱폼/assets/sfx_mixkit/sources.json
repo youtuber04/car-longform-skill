@@ -1,0 +1,52 @@
+{
+  "whoosh": {
+    "query": "whoosh",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1489/1489-preview.mp3",
+    "license": "Mixkit License (free for commercial use, no attribution)"
+  },
+  "pop": {
+    "query": "pop",
+    "url": "https://assets.mixkit.co/active_storage/sfx/2358/2358-preview.mp3",
+    "license": "Mixkit License (free for commercial use, no attribution)"
+  },
+  "tick": {
+    "query": "clock",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1063/1063-preview.mp3",
+    "license": "Mixkit License (free for commercial use, no attribution)"
+  },
+  "ding": {
+    "query": "ding",
+    "url": "https://assets.mixkit.co/active_storage/sfx/3116/3116-preview.mp3",
+    "license": "Mixkit License (free for commercial use, no attribution)"
+  },
+  "impact": {
+    "query": "impact",
+    "url": "https://assets.mixkit.co/active_storage/sfx/2198/2198-preview.mp3",
+    "license": "Mixkit License (free for commercial use, no attribution)"
+  },
+  "marker": {
+    "query": "swoosh",
+    "url": "https://assets.mixkit.co/active_storage/sfx/166/166-preview.mp3",
+    "license": "Mixkit License (free for commercial use, no attribution)"
+  },
+  "riser": {
+    "query": "transition",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3",
+    "license": "Mixkit License (free for commercial use, no attribution)"
+  },
+  "bubble": {
+    "query": "bubbles",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1321/1321-preview.mp3",
+    "license": "Mixkit License (free for commercial use, no attribution)"
+  },
+  "crowd": {
+    "query": "crowd",
+    "url": "https://assets.mixkit.co/active_storage/sfx/424/424-preview.mp3",
+    "license": "Mixkit License (free for commercial use, no attribution)"
+  },
+  "type": {
+    "query": "typewriter",
+    "url": "https://assets.mixkit.co/active_storage/sfx/1368/1368-preview.mp3",
+    "license": "Mixkit License (free for commercial use, no attribution)"
+  }
+}
