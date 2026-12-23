@@ -207,7 +207,7 @@ def _main():
     ap.add_argument("--video", default=None)
     ap.add_argument("--privacy", choices=["private", "unlisted", "public"], default="unlisted")  # 차량 리뷰 스킬: 기본 일부공개(사용자 지시 2026-10-25)
     ap.add_argument("--publish-at", default=None, help="예약 공개 시각(ISO 8601, 예 2026-10-24T18:00:00+09:00)")
-    ap.add_argument("--category", default="24", help="카테고리 id (24=엔터테인먼트, 25=뉴스/정치)")
+    ap.add_argument("--category", default="2", help="카테고리 id (2=자동차·교통 — 자동차 영상 기본, 2026-12-22 사용자 지시 / 24=엔터테인먼트, 25=뉴스/정치)")
     ap.add_argument("--thumbnail", default=None)
     ap.add_argument("--channel", default=None, help="채널 별칭(채널마다 토큰 따로: youtube/token_<별칭>.json)")
     ap.add_argument("--dry-run", action="store_true")
