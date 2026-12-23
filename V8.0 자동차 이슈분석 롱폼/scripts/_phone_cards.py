@@ -48,7 +48,9 @@ for v in sorted((OUT / "footage").glob("nat_*.mp4")):
     tmp = v.with_suffix(".card.mp4")
     # 파형: 가운데 가로 1100×150, 흰-파랑, 오른쪽 아래 자막 자리 비움(y 800~950 은 자막과 겹치지 않게 760 위)
     fc = ("[1:a]apad,showwaves=s=1100x150:mode=cline:rate=30:colors=white:scale=sqrt:draw=full,format=rgba,colorchannelmixer=rr=0.55:gg=0.78:bb=1.0:aa=1.0[wv];"
-          "[0:v][wv]overlay=(W-w)/2:%d:shortest=0,format=yuv420p[v]" % (cy + D // 2 + 175))
+          "[0:v][wv]overlay=(W-w)/2:%d:shortest=0[cmp];"
+          "[cmp]scale=w='trunc(1920*min(1.10,1.02+0.006*t)/2)*2':h=-2:eval=frame,"
+          "crop=1920:1080:x='(in_w-1920)/2+10*sin(t/1.3)':y='(in_h-1080)/2',format=yuv420p[v]" % (cy + D // 2 + 175))  # 파형 포함 전체 확대(최대 1.1배)+좌우 살짝 → 정지 판정 방지
     subprocess.run([FF, "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-i", str(base), "-i", str(au),
                     "-filter_complex", fc, "-map", "[v]", "-t", "%.3f" % dur, "-an", "-c:v", "libx264", "-preset", "veryfast",
                     "-crf", "18", "-pix_fmt", "yuv420p", str(tmp)], check=True)
