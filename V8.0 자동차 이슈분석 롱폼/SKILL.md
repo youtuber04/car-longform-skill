@@ -62,7 +62,12 @@ description: 팡피디 V8.0 — 자동차·전기차 이슈/정책/판매 분석
 - **화면 오른쪽 위 '출처 @아이디' 표시 금지**(2026-11-29 폐지). 설명란에도 출처 금지.
 - **정지 0곳**(freeze_gate 3관문). 얼굴 0(facescan). 자막 한 줄.
 - 렌더 TEMP=`E:\tmp_<영상>`. C: 15GB+ 확인.
-- 썸네일 직접 합성(`_thumb_make.py`, 예시 scripts): 실차/주제 프레임 + 빨간 사선 배너 + 거대 글자(흰+빨강 그라데이션) + 실제 댓글/숫자 인셋.
+- **★ 썸네일 = 코덱스에게 시켜서 만든다(2026-12-29 사용자 지시 "썸네일은 너가 코덱스 시켜서 올려야 된다")** — Claude 가 직접 PIL 합성 금지·kie API 금지.
+  1) 참고 사진 준비: 주제 화면 프레임(footage/sNNN.mp4, 자막 없는 것) 1~2장(예: 칼럼 원문 카드 + FSD 주행).
+  2) `python scripts/thumb_codex.py <OUT>/_thumb_codex --ref a.jpg --ref b.jpg --top "빨간 띠 문구" --small "작은 회색 한 줄" --big1 "큰 1줄(흰)" --big2 "큰 2줄(노랑)" --scene "장면 설명"` → 코덱스(ChatGPT 계정, `AppData/Local/OpenAI/Codex/bin/<해시>/codex.exe` 최신 것 자동 탐색)가 샘플 양식(V7.0 assets/thumbnail_sample/sample_style_1.png) 그대로 1장 생성(약 1~2분) → `thumb_codex.png`.
+  3) **Claude 가 눈으로 확인**: 한글 오탈자·사람 얼굴·엉뚱한 로고 → 틀리면 다시 시킨다.
+  4) 업로드 때 `--thumbnail` 로 넣거나, 이미 올린 영상은 `python scripts/thumb_codex.py --set <영상ID> <썸네일> --channel 팡드라이브`(2MB 넘는 png 는 자동 jpg 변환).
+  - 확립: 김필수 칼럼 반박 0Uu1YR8wMxU(코덱스 77초, 문구 3줄 정확). `_thumb_make.py` 직접 합성은 코덱스가 계속 실패할 때만 마지막 수단.
 - **미리보기 승인 후 업로드**: 휴대폰용 먼저 보내고 사용자가 "업로드/올려" 하면 `youtube_upload.py --channel 팡드라이브 --category 2`(일부공개, **카테고리 = 자동차(2번)** — 2026-12-22 사용자 지시, 업로드 도구 기본값도 2). 유튜브 영상 삭제 금지. 타임라인은 type3d 챕터 시작 시각으로 다시 계산.
 - 사용자에게 보이는 글·진행·요약은 **전부 한국어**.
 - 완성 후 메모리에 프로젝트 기록(업로드 id·교훈).
@@ -73,3 +78,12 @@ description: 팡피디 V8.0 — 자동차·전기차 이슈/정책/판매 분석
 - **화면은 방송 화면 대신 전화 인터뷰 카드**: 검은 배경 + 가운데 인물 사진 + 이름·직함. **사진 출처는 화면에도 설명란에도 절대 넣지 않는다(2026-12-23 사용자 지시)** → 출처 표시가 필요 없는 **CC0·퍼블릭 도메인만** 쓴다(CC BY·BY-SA 는 출처 의무라 사용 금지). 찾는 법: 위키데이터 인물 항목(P373 공용 분류) → `Category:<분류>` 파일 목록 → 파일마다 extmetadata `LicenseShortName`·`AttributionRequired=false` 확인. 사진이 없으면 CC0 영상에서 정면 얼굴 프레임을 뽑아 원형으로 자른다(예: 박용진 = `File:Martial law park.webm` CC0, 3/12 지점 프레임). `_phone_cards.py --crop x0,y0,x1,y1` 로 얼굴 가운데 맞춤 + 아래 음성 파형(ffmpeg showwaves) → `footage/nat_NN.mp4` 를 덮어쓴다(`scripts/_phone_cards.py`, 길이는 원래 nat 영상과 같게).
 - 인용은 한 번에 5~25초, 영상 화면은 쓰지 않는다. 직함·권한은 사실대로(전직 의원이면 '부위원장', 승인 권한 기관 명시). 사용자 견해 문구는 최대한 그대로, 단 **틀린 사실(연도·직함·선거 일정·근거 없는 숫자)만 고치고 단정은 '제 견해로는'** — 고친 곳은 사용자에게 표로 알린다.
 - 외부 서비스(위키미디어 API 등) 요청 머리글에 사용자 이메일을 넣지 않는다(자동 권한 검사가 막음).
+
+
+## 8. 칼럼·기사 반박 모드 (2026-12-29 김필수 칼럼 반박 0Uu1YR8wMxU 에서 확립)
+- **칼럼 내용을 말하는 장면 = 칼럼 원문 카드**: 흰 종이 + 검은 글씨 + 핵심 구절 노란 형광펜(쓸기 애니메이션), 맨 위 '칼럼 원문' 빨간 태그 · 매체 · 연재명 · 날짜 · 제목. 인용문은 원문 그대로(… 생략만, 오탈자도 그대로).
+- **반박하는 장면 = HyperFrames 모션 카드**(남색 배경): `reb`(주장 빨간 취소선 → 사실 크게, 노란 강조) · `stat`(숫자 올라감) · `list`(틀린 근거 정리, 장면마다 한 줄씩 지움).
+- **드론·서류·도시 화면 금지**: 남은 일반 장면 subj 는 tesla/fsd/eu/us 만(make_scenes 에서 docs·gov·kr·factory·cn → tesla/fsd 로 바꿈), 표(spec)·숫자(bignum) 모션도 반박 카드로 대체.
+- 도구: `scripts/_hf_cards.py` + 프로젝트의 `_hf_cards.json`(예: `scripts/_hf_cards_example.json`; type col|reb|stat|list, scenes = 연속 장면 = 한 번 렌더 후 장면별로 잘라 덮어씀). `_run_clean.sh`/`_run_noassign.sh` 의 `_comment_cards.py` 다음 줄에 `python _hf_cards.py "$PWD"` 추가.
+- **정지 방지 필수**: 카드에 흐르는 격자 배경(backgroundPosition 이동) + 종이 좌우 이동·확대. 확대만 넣으면 정지 87곳(YDIF<1.2).
+- 렌더 크롬 = `뉴스영상자동화ai/remotion/.../chrome-headless-shell.exe`(HYPERFRAMES_BROWSER_PATH), 폰트 = Pretendard(_hf/assets/fonts 로 자동 복사).

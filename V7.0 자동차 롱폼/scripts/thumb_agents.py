@@ -10,7 +10,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SAMPLE = HERE.parent / "assets" / "thumbnail_sample" / "sample_style_1.png"
-CODEX = Path.home() / "AppData/Local/OpenAI/Codex/bin/c38161ad8494f88c/codex.exe"
+import glob
+_cx = glob.glob(str(Path.home() / "AppData/Local/OpenAI/Codex/bin/*/codex.exe"))   # 업데이트마다 해시 폴더가 바뀜 → 최신 것
+CODEX = Path(max(_cx, key=lambda q: Path(q).stat().st_mtime)) if _cx else Path("codex_not_found")
 AGY = Path.home() / "AppData/Local/agy/bin/agy.exe"
 
 args = sys.argv[1:]
