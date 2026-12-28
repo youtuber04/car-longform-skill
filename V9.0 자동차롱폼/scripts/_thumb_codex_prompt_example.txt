@@ -1,0 +1,7 @@
+Use the built-in image generation tool to make ONE YouTube thumbnail, 16:9 landscape. Generate exactly one image. Do not write code, do not edit other files. After generating, copy the result to ./thumb.png in the current folder and stop.
+Scene: photorealistic, cinematic, very high contrast. A white Tesla Model Y (current facelift design, full-width thin light bar) drives straight toward the camera on a German autobahn, slightly right of center, glowing blue autonomous-driving path line on the road ahead of it. The Brandenburg Gate and a large waving German flag (black-red-gold) are in the background under a dramatic bright sky. Nobody visible in the car. The attached images are frames from my own video, only for the mood of the Tesla cabin and the autobahn; ignore any text in them.
+Text: draw ONLY this Korean text, spelled exactly, in a very heavy bold Korean gothic font, huge and readable on a phone, thick black outline, on the left side, not covering the car's front:
+line 1 (white): 독일이 먼저 켰다
+line 2 (yellow, bigger): 테슬라 FSD
+small red box under it with white text: 한국은 언제?
+Keep all text at least 5% inside the edges and keep the bottom-right corner empty. No other letters anywhere, blank license plate, no watermark, no people.
