@@ -78,7 +78,7 @@ const S={
  s+=G(E(t,.3),card(130,390,430,280)+X(345,520,'다른 나라의',52)+X(345,600,'임시 승인',72,{w:900,f:BL}));
  s+=P(`M580 530C720 530 700 350 850 350`,GR,12,`opacity="${E(t,.7)}"`)+P(`M580 530C720 530 700 710 850 710`,z>0?BL:GR,z>0?18:12,`opacity="${E(t,.7)}" `);
  s+=G(E(t,.8),R(870,250,900,200,28,W,'filter="url(#sh)"')+X(1320,340,'유럽연합 전체 결정을 기다린다',56,{f:z>.3?'#8A98B3':INK})+X(1320,405,'표결 뒤에도 절차가 남음',40,{f:MU,w:600}));
- s+=G(q,R(870,600,900,220,28,z>0?BL:W,'filter="url(#sh)"')+X(1320,700,'우리나라에서 먼저 인정한다',62,{f:z>.3?W:INK,w:900})+X(1320,772,'독일이 고른 길',46,{f:z>.3?'#DCE8FF':MU,w:700}));return s},
+ s+=G(q,R(870,600,900,220,28,z>0?BL:W,'filter="url(#sh)"')+X(1320,700,'자기 나라에서 먼저 인정한다',62,{f:z>.3?W:INK,w:900})+X(1320,772,'독일이 고른 길',46,{f:z>.3?'#DCE8FF':MU,w:700}));return s},
 14:(t,T,c)=>{const g=(x,n,m,a,s1)=>{const p=E(t,a);let s=card(x-400,190,800,620)+X(x,290,s1,56,{f:MU,w:700})+X(x-40,520,N(L(1,n,E(t,a+.1,.9))),250,{w:900,f:BL,a:'middle'})+X(x+(n>9?130:90),520,'번째',64,{a:'start'});
   for(let i=0;i<n;i++){s+=C(x-300+(i%7)*100,640+Math.floor(i/7)*90,34*B(t,a+.2+i*.06,.3),i==n-1?RD:BL)}return G(p,s)};
   return g(500,13,27,.05,'유럽연합에서')+g(1420,14,0,c[1],'유럽 전체로는')},
@@ -139,5 +139,6 @@ const S={
 66:(t,T,c)=>{const b=(x,l1,l2,a,f,g)=>Z(x,480,B(t,a),R(-250,-200,500,400,32,f,'filter="url(#sh)"')+X(0,-20,l1,60,{f:g,w:800})+X(0,75,l2,74,{f:g,w:900}),E(t,a,.3));
  return H(t,'독일이 보여 준 방식')+b(330,'네덜란드','검증 인정',.2,W,INK)+G(E(t,c[1]-.2),X(645,515,'+',120,{f:MU}))+b(960,'독일만의','조건 추가',c[1],W,INK)+G(E(t,c[1]+.6),X(1275,515,'=',120,{f:MU}))+b(1590,'빠르게','배포 시작',c[1]+.8,BL,W)}
 };
+const bands=t=>{let s='';const o=(t*130)%420;for(let i=-3;i<7;i++){const x=i*420+o;s+=`<path d="M${x} 1080L${x+420} 0H${x+630}L${x+210} 1080Z" fill="#DFE9FB"/>`}return s};
 function frame(id,t,T,c){const d=(t*14)%60; // 배경 점이 계속 흐름 → 정지 화면 방지
- return `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="PT"><defs><filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#17305F" flood-opacity=".15"/></filter><pattern id="d" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="translate(${d} ${d})"><circle cx="30" cy="30" r="4.5" fill="#C9D6EC"/></pattern></defs><rect width="1920" height="1080" fill="#F2F6FC"/><rect width="1920" height="1080" fill="url(#d)"/><g transform="translate(960 500) scale(${1+.018*t/T}) translate(-960 -500)">${S[id](t,T,c)}</g></svg>`}
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="PT"><defs><filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#17305F" flood-opacity=".15"/></filter><pattern id="d" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="translate(${d} ${d})"><circle cx="30" cy="30" r="4.5" fill="#BFCEE8"/></pattern></defs><rect width="1920" height="1080" fill="#F2F6FC"/>${bands(t)}<rect width="1920" height="1080" fill="url(#d)"/><g transform="translate(960 500) scale(${1+.045*t/T}) translate(-960 -500)">${S[id](t,T,c)}</g></svg>`}

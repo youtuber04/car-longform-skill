@@ -126,3 +126,4 @@ description: 팡피디 V9.0 자동차롱폼 — 자동차·전기차 이슈/정�
 - 순서: `python _gfx.py times`(조각 시각 확인, 틀리면 `_gfx_times.json` 에 `{"37":[0,2.56,…]}` 로 지정) → `python _gfx.py sheet`(장면마다 두 장, `_check/gfx/`) → 겹친 글자 고치기 → `python _gfx.py render`(4개 동시) → `_run_noassign.sh` 가 조립 직전에 `_gfx_apply.py` 로 연결.
 - 디자인: 연한 배경 + 파랑(#2563EB) 강조, 경고만 빨강, 프리텐다드, 글자 40px 이상, 자막 자리(아래쪽 y 900 밑)는 비운다. 배경 점이 계속 흘러 정지 판정이 안 난다.
 - **문장을 고칠 때는 `make_scenes.py`·`scenes_tts.json`·`scenes.json`·`scenes_script.json` 네 곳을 모두** 바꾸고 그 문장만 `_google_tts.py --only` 로 다시 녹음한다. `scenes_tts.json` 을 빼먹으면 렌더가 옛 문장으로 되돌린다.
+- **그래픽 배경은 흐르는 빛 띠(`bands(t)`) 필수**: 글자가 다 나온 뒤 배경까지 멈추면 정지 검사에 걸린다(독일 편 39곳 → 빛 띠를 넣고 0곳).
